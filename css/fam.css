@@ -49,3 +49,6 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 .umzeile{padding:2px 0 10px}.umzeile .hakenzeile{margin-top:6px}.umzeile small{display:block;font-weight:400;font-size:.92rem;color:#5e5b57}.umzeile input[type=text]{margin-top:8px}
 .fotozeile{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #cfc9bb}.fotozeile img{width:96px;height:96px;object-fit:cover}.fotozeile input,.fotozeile select{margin-top:0;margin-bottom:8px;width:100%}.fotozeile .linkknopf{display:inline-block;margin:0 14px 0 0}
 #umsuche{margin-top:27px}#umsuche:disabled{opacity:.5}
+/* BlameTheDessert: Fälle mit Bild */
+.faelle{display:grid;gap:8px}.kachel.fall{flex-direction:row;justify-content:flex-start;gap:14px;text-align:left;padding:8px;hyphens:manual;overflow-wrap:normal}.fall [data-ding]{width:104px;flex:none;line-height:0}.fall [data-ding] svg{width:100%;height:auto;display:block}.fall b{display:block;font-size:1.08rem;margin-bottom:2px}.fall>span:last-child{font-weight:400;line-height:1.3}.fall small{display:block;margin-top:3px;font-size:.88rem;color:#5e5b57}.kachel.fall:has(input:checked) small{color:#1b1a1f}
+.gangfeld{display:block;margin-top:10px;font-size:.95rem}.gangfeld input{margin-top:4px}
