@@ -1,0 +1,44 @@
+# StayOnPaper
+
+> Welcome book for holiday rentals: welcome page, Wi-Fi with QR code, house rules, emergency numbers and local tips in one style. Free to design, print as PDF.
+
+- Type your details: Name, Wi-Fi, times, rules and tips. Every page starts with a suggestion you can change.
+- Pick style and pages: Coast, Mountains, Country, City or Plain. You only take the pages you need.
+- Print and lay out: As a PDF in A4 or US Letter. Put it in a folder or hang the Wi-Fi page on the wall.
+
+## Prices
+- Welcome book: €9.90 (All chosen pages as a PDF, A4 or US Letter)
+
+Orders are not open yet. Designing and the preview are free.
+
+## Questions
+
+### Which pages are in the book?
+Cover, welcome, Wi-Fi, arrival and departure, house rules, appliances, waste, emergency, tips and a guest book page. You choose the ones you need.
+
+### How does the Wi-Fi code work?
+The network name and the password become a QR code. Guests point their phone camera at it and are connected without typing.
+
+### Is my Wi-Fi password safe?
+It stays in your browser. The code is computed on your device and is not sent anywhere.
+
+### Can I change the book later?
+Yes. “Save details” stores your texts as a file on your device. Next time you load it and change only what is new.
+
+### Can the book be bilingual?
+The headings can appear in two languages, for example English and Spanish. You write your own texts the way your guests understand them.
+
+### Can I add my logo or a photo?
+Yes. It appears on the cover. The picture stays on your device. Only use pictures you have the rights to.
+
+### What happens if a text is too long?
+The list continues on a second page. Nothing is cut off.
+
+### How many places does one book cover?
+One rental. For each further place you design a separate book with its own Wi-Fi and rules.
+
+## Languages
+- English: https://nameyourframe.github.io/stayonpaper/
+- Deutsch: https://nameyourframe.github.io/stayonpaper/de.html
+- Español: https://nameyourframe.github.io/stayonpaper/es.html
+- Français: https://nameyourframe.github.io/stayonpaper/fr.html
