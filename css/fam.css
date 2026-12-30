@@ -34,3 +34,5 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 .held .los{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.famfilm{max-width:min(1100px,96vw);width:96vw}.famfilm>div{padding:12px}.famfilm video{display:block;width:100%;height:auto;max-height:76dvh;background:#1b1a1f;margin-bottom:12px}
 @media print{body>*{display:none!important}}
 .kacheln.drei label,.kacheln.drei span{padding-left:4px;padding-right:4px;hyphens:manual;overflow-wrap:normal}@media(min-width:1001px){.kacheln.drei{font-size:.94rem}}
+
+.wer{display:grid;gap:8px}.wer label{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:10px;align-items:center}.wer span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wer input{min-width:0;margin:0}
