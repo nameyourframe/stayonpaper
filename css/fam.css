@@ -52,3 +52,27 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 /* BlameTheDessert: Fälle mit Bild */
 .faelle{display:grid;gap:8px}.kachel.fall{flex-direction:row;justify-content:flex-start;gap:14px;text-align:left;padding:8px;hyphens:manual;overflow-wrap:normal}.fall [data-ding]{width:104px;flex:none;line-height:0}.fall [data-ding] svg{width:100%;height:auto;display:block}.fall b{display:block;font-size:1.08rem;margin-bottom:2px}.fall>span:last-child{font-weight:400;line-height:1.3}.fall small{display:block;margin-top:3px;font-size:.88rem;color:#5e5b57}.kachel.fall:has(input:checked) small{color:#1b1a1f}
 .gangfeld{display:block;margin-top:10px;font-size:.95rem}.gangfeld input{margin-top:4px}
+/* Kopierschutz: Vorschau verdeckt, Gutscheincode */
+.verdeckt :is(.blattfeld,.famgross,.filmrahmen) canvas{filter:blur(18px) saturate(.3)}.verdeckt :is(.famschau,.famgross) :is(.blattfeld,.filmrahmen,.rolle)::after{content:var(--vtext,"Vorschau verdeckt");position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--tinte);color:var(--gelb);font:400 1.05rem/1.2 Dela;padding:10px 18px;white-space:nowrap}
+:lang(en){--vtext:"Preview hidden"}:lang(es){--vtext:"Vista previa oculta"}:lang(fr){--vtext:"Aperçu masqué"}
+.gutschein{margin:0 0 14px}.gutschein label{display:block;font-weight:700;margin-bottom:6px}.gutschein>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}.gutschein input{min-width:0;min-height:48px;padding:9px 12px;border:2px solid var(--tinte);border-radius:0;font-size:1rem}.famdialog .meldung{margin:0 0 14px}
+/* Gestaltung wählen, Pakete */
+.kachel i.regenbogen{background:conic-gradient(#d8281c,#ffcf1a,#4fa35a,#2f6fb3,#c2308f,#d8281c)}.farbfeld{display:block;font-weight:700;margin-top:10px}.farbfeld input{display:block;width:100%;height:48px;margin-top:6px;padding:4px;border:2px solid var(--tinte);background:#fff;cursor:pointer}
+.famform input[type=time],.famform input[type=date]{width:100%;min-height:48px;padding:9px 12px;border:2px solid var(--tinte);border-radius:0;background:#fff;font-size:1rem}.nebenein{align-items:end}
+.pakete{border:0;margin:14px 0 0;padding:0}.pakete legend{font-weight:700;margin-bottom:8px}.pakete label{position:relative;display:grid;grid-template-columns:1fr auto;gap:2px 12px;border:2px solid var(--tinte);padding:10px 12px;margin-bottom:8px;cursor:pointer;line-height:1.35}.pakete input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.pakete strong,.paketsumme strong{font-family:Dela,sans-serif;font-weight:400;white-space:nowrap}.pakete span{grid-column:1/-1;font-size:.95rem}.pakete label:has(input:checked){background:var(--gelb);box-shadow:inset 0 0 0 2px var(--tinte)}.pakete label:focus-within{outline:3px solid var(--tinte);outline-offset:2px}
+.paketfall{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font-weight:700;margin-top:8px}.paketfall select{min-height:48px;padding:9px 12px;border:2px solid var(--tinte);border-radius:0;background:#fff;font-size:1rem;width:100%}.paketsumme{display:flex;justify-content:space-between;border-top:2px solid var(--tinte);padding:12px 0;margin:14px 0 4px;font-size:1.15rem}
+
+/* HideAndQuest: Gruppen, Ortswahl je Gegenstand, Knopf zum Erstellen */
+.unterkopf{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:16px 0 8px}
+.dingzeile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;align-items:center;margin:0 0 8px}
+.dingzeile b{overflow-wrap:anywhere}
+.machleiste{margin:22px 0 10px}.machleiste .knopf{margin-top:8px}.machleiste .knopf[disabled]{opacity:.45}
+
+/* BindYourChat: Fotos der Personen */
+.werzeile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:10px;align-items:center;margin:0 0 8px}.mitfotos .werzeile{grid-template-columns:52px minmax(0,1fr) minmax(0,1.2fr)}.werzeile span{overflow-wrap:anywhere;font-weight:700}
+.fotoknopf{display:none;width:52px;height:52px;border-radius:50%;border:2px dashed #1b1a1f;background:#fff;color:#1b1a1f;font:700 26px/1 Figtree,sans-serif;padding:0;overflow:hidden;cursor:pointer}.mitfotos .fotoknopf{display:block}.fotoknopf canvas{width:100%;height:100%;display:block}.nurrueck{display:none}.mitfotos .nurrueck{display:block}
+.nebenein>*{min-width:0}@media (max-width:360px){.nebenein{grid-template-columns:1fr}}
+
+/* StayOnPaper: Sprachen, Umkreis */
+.nebenein.drei{grid-template-columns:repeat(3,1fr)}@media (max-width:620px){.nebenein.drei{grid-template-columns:1fr}}.sprachreiter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;z-index:4;background:var(--papier,#fff);padding:10px 0;margin-top:20px;border-bottom:2px solid var(--tinte)}.sprachreiter[hidden]{display:none}.sprachreiter span{width:100%;font-weight:700}.sprachreiter .chip[aria-pressed=false]{background:#fff}
+.umfilter{width:100%;min-height:44px;padding:8px 12px;border:2px solid var(--tinte);border-radius:0;background:#fff;font:inherit;margin:4px 0 6px}.umzeile textarea{width:100%;min-height:0;margin-top:8px;padding:9px 12px;border:2px solid var(--tinte);border-radius:0;background:#fff;font:inherit;line-height:1.4;resize:vertical}#wwtipp{margin-top:10px}tr.an{background:var(--gelb)}

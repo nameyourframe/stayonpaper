@@ -7,7 +7,9 @@
 - Print and lay out: As a PDF in A4 or US Letter. Put it in a folder or hang the Wi-Fi page on the wall.
 
 ## Prices
-- Welcome book: €9.90 (All chosen pages as a PDF, A4 or US Letter)
+- One language: €9.90 (All chosen pages as a PDF, A4 or US Letter)
+- Two languages: €14.90 (Two complete books in one PDF)
+- Three languages: €20.00 (Three complete books in one PDF)
 
 Orders are not open yet. Designing and the preview are free.
 
@@ -16,8 +18,11 @@ Orders are not open yet. Designing and the preview are free.
 ### Which holiday regions are there?
 172 regions in all 16 German states. Baden-Württemberg: Bergstraße, Odenwald, Nordschwarzwald, Mittlerer Schwarzwald, Südschwarzwald, Kaiserstuhl, Markgräflerland, Ortenau, Kraichgau, Heidelberg und Kurpfalz, Taubertal, Hohenlohe, Heilbronner Land, Stuttgart und Umgebung, Schwäbischer Wald, Schwäbische Alb, Oberschwaben, Bodensee, Hegau, Allgäu; Bayern: Odenwald, Spessart, Rhön, Taubertal, Bodensee, Allgäu, Bayerisch-Schwaben, Zugspitzregion, Pfaffenwinkel, Fünfseenland, Tölzer Land, Tegernsee und Schliersee, Chiemsee und Chiemgau, Berchtesgadener Land, Inn-Salzach, München, Dachauer Land, Hallertau, Altmühltal, Fränkisches Seenland, Westliches Mittelfranken, Nürnberg, Fränkische Schweiz, Nürnberger Land und Frankenalb, Steigerwald, Haßberge, Fränkisches Weinland, Coburger Land, Bamberg und Obermain, Frankenwald, Fichtelgebirge, Oberpfälzer Wald, Regensburg und Bayerischer Jura, Bayerischer Wald, Passauer Land, Rottal-Inn; Berlin: Berlin; Brandenburg: Potsdam, Havelland, Prignitz, Ruppiner Seenland, Uckermark, Barnimer Land, Märkische Schweiz und Oderbruch, Oder-Spree-Seen, Dahme-Seen, Spreewald, Niederlausitz und Lausitzer Seen, Fläming, Elbe-Elster-Land; Bremen: Bremen, Bremerhaven; Hamburg: Hamburg; Hessen: Westerwald, Nordhessen, Waldecker Land, Werratal, Lahntal, Vogelsberg, Wetterau, Taunus, Rheingau, Frankfurt und Rhein-Main, Bergstraße, Odenwald, Spessart, Rhön; Mecklenburg-Vorpommern: Rügen, Hiddensee, Fischland, Darß und Zingst, Usedom, Vorpommern, Mecklenburgische Ostseeküste, Mecklenburgische Seenplatte, Mecklenburgische Schweiz, Schwerin und Westmecklenburg; Niedersachsen: Ostfriesische Inseln, Ostfriesland, Butjadingen und Jadebusen, Cuxhavener Küste, Altes Land, Teufelsmoor, Ammerland, Oldenburger Land, Oldenburger Münsterland, Emsland, Grafschaft Bentheim, Osnabrücker Land, Steinhuder Meer, Mittelweser, Weserbergland, Hannover, Hildesheimer Land, Braunschweiger Land, Lüneburger Heide, Wendland, Solling und Göttinger Land, Harz, Eichsfeld; Nordrhein-Westfalen: Münsterland, Teutoburger Wald, Sauerland, Siegerland-Wittgenstein, Bergisches Land, Ruhrgebiet, Niederrhein, Düsseldorf, Köln, Bonn und Siebengebirge, Aachen, Eifel, Westerwald; Rheinland-Pfalz: Eifel, Vulkaneifel, Ahrtal, Mosel, Hunsrück, Naheland, Mittelrheintal, Rheinhessen, Deutsche Weinstraße, Pfälzerwald, Pfälzer Bergland, Westerwald, Lahntal; Saarland: Saarschleife und Saargau, Sankt Wendeler Land, Bliesgau, Saarbrücken und Umgebung; Sachsen: Niederlausitz und Lausitzer Seen, Dresden, Sächsisches Elbland, Sächsische Schweiz, Erzgebirge, Oberlausitz, Zittauer Gebirge, Vogtland, Chemnitz und Zwickau, Leipzig, Leipziger Neuseenland, Muldental; Sachsen-Anhalt: Harz, Altmark, Magdeburg und Börde, Anhalt und Wittenberg, Halle und Mansfelder Land, Saale-Unstrut, Fläming; Schleswig-Holstein: Nordfriesland, Nordfriesische Inseln und Halligen, Dithmarschen, Helgoland, Flensburger Förde, Schlei und Angeln, Kieler Bucht, Fehmarn, Lübecker Bucht, Holsteinische Schweiz, Herzogtum Lauenburg, Mittelholstein; Thüringen: Harz, Rhön, Vogtland, Thüringer Wald, Eisenach und Hainich, Eichsfeld, Kyffhäuser, Erfurt, Weimarer Land, Saaleland und Jena, Thüringer Seen. For places in other countries you choose one of the five styles.
 
+### What is special about the Westerwald edition?
+It follows the design of Westerwald Touristik-Service and uses the data of the Westerwald app: treasures, sights, restaurants, events, nature events, gas stations, charging stations and bus stops, with address and contact where known.
+
 ### Where do the nearby suggestions come from?
-From OpenStreetMap, a free map whose data may also be used commercially. A small source line appears in the book. You tick the entries you want and can change every text.
+For restaurants, sights and more: from OpenStreetMap, a free map whose data may also be used commercially. For the Westerwald region the details come from the Westerwald app, and charging stations from the register of the German Bundesnetzagentur. Restaurants only appear with a complete address and phone number. All sources and licences are printed in the book.
 
 ### Which pages are in the book?
 Cover, welcome, Wi-Fi, arrival and departure, house rules, appliances, waste, emergency, tips, nearby places, photos and a guest book page. You choose the ones you need.
@@ -25,8 +30,8 @@ Cover, welcome, Wi-Fi, arrival and departure, house rules, appliances, waste, em
 ### Are the details about nearby places correct?
 Volunteers enter them, so entries may be missing or out of date. Check phone numbers and addresses before you print.
 
-### Are the region pictures official artwork?
-No. They are original drawings based on the landscape, buildings and typical features of each region. Logos and lettering of tourist boards are not used.
+### Where do the pictures of the regions come from?
+Every region has its own drawing. If you like, you can load a landscape photo from Wikimedia Commons. Only photos with licences that allow free commercial use are offered. Photographer, licence and source are printed in the book.
 
 ### How does the Wi-Fi code work?
 The network name and the password become a QR code. Guests point their phone camera at it and are connected without typing.
@@ -37,8 +42,8 @@ It stays in your browser. The code is computed on your device and is not sent an
 ### Can I change the book later?
 Yes. “Save details” stores your texts as a file on your device. Next time you load it and change only what is new.
 
-### Can the book be bilingual?
-The headings can appear in two languages, for example English and Spanish. You write your own texts the way your guests understand them.
+### In how many languages can I get the book?
+In up to three languages. You can choose from English, German, Spanish and French. You get a complete book for each language. Headings, notes and the emergency page are translated. Your own texts you write in each language.
 
 ### Can I add my logo or my own photos?
 Yes. A logo or photo goes on the cover. Up to twelve more photos fit on their own pages or next to a topic, such as a picture of the key box on the arrival page. The pictures stay on your device. Only use pictures you have the rights to.

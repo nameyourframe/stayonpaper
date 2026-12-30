@@ -875,7 +875,6 @@
 2954|Asuel|47.399|7.205|
 3000|Bern,Bern 6,Bern 31,Bern 5,Bern 16,Bern 15,Bern 9,Bern 60 UPD,Bern 14,Bern 22|46.948|7.447|
 3001|Bern|46.948|7.447|
-3002|Bern PostFinance|46.948|7.407|
 3003|Bern|46.948|7.447|
 3004|Bern|46.972|7.446|
 3005|Bern|46.941|7.449|
@@ -904,7 +903,6 @@
 3038|Kirchlindach|47.001|7.417|
 3039|Bern PF Operations Center,Bern PF OC|46.948|7.407|
 3040|Bern Verarbeitungszentrum,Bern Verarb.zentr.|46.948|7.407|
-3041|Bern UBS|46.948|7.407|
 3042|Ortschwaben|46.995|7.399|
 3043|Uettligen|46.987|7.383|
 3044|Innerberg|46.995|7.309|
@@ -913,7 +911,6 @@
 3047|Bremgarten b. Bern|46.976|7.435|
 3048|Worblaufen|46.980|7.463|
 3049|Säriswil|46.993|7.337|
-3050|Bern Swisscom|46.948|7.407|
 3052|Zollikofen|46.997|7.452|
 3053|Lätti,Diemerswil,Münchenbuchsee,Deisswil b. Münchenbuchsee,Wiggiswil|47.029|7.429|
 3054|Schüpfen|47.041|7.376|
@@ -1359,7 +1356,7 @@
 4031|Basel|47.562|7.583|
 4039|Basel SSF,Basel|47.558|7.594|
 4040|Basel|47.519|7.617|
-4041|Basel UBS,Basel|47.558|7.594|
+4041|Basel|47.558|7.594|
 4042|Basel PF OC,Basel PF Operations Center|47.519|7.617|
 4051|Basel|47.555|7.585|
 4052|Basel|47.546|7.610|
@@ -1597,15 +1594,11 @@
 4718|Holderbank SO|47.333|7.753|
 4719|Ramiswil|47.349|7.658|
 4800|Zofingen|47.286|7.946|
-4801|Zofingen,Zofingen Ringier AG|47.289|7.963|
+4801|Zofingen|47.289|7.963|
 4802|Strengelbach|47.281|7.929|
 4803|Vordemwald|47.275|7.901|
 4805|Brittnau|47.262|7.945|
 4806|Wikon|47.265|7.964|
-4807|Zofingen PF,Zofingen PostFinance|47.289|7.963|
-4808|Zofingen PF,Zofingen PostFinance|47.289|7.963|
-4809|Zofingen PF UBS Verarb.,Zofingen PF UBS,Zofingen PF,Zofingen Postfinance UBS|47.289|7.963|
-4810|Zofingen PF|47.289|7.963|
 4812|Mühlethal|47.302|7.976|
 4813|Uerkheim|47.304|8.021|
 4814|Bottenwil|47.286|8.006|

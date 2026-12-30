@@ -3,8 +3,9 @@ cinzel: Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/
 dela-gothic-one: Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
 figtree: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree) Figtree-Italic[wght].ttf: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
 montserrat: Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat) Montserrat-Italic[wght].ttf: Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+selawik: Copyright 2015, Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. All Rights Reserved. SIL Open Font License 1.1, https://github.com/microsoft/Selawik. Used as a subset under the internal name SOP Text.
 
-The fonts are subset to the characters needed and converted to WOFF2.
+The fonts are subset to the characters needed and converted to WOFF2. Subsets of fonts with a reserved font name carry a neutral internal name.
 
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------
