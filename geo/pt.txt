@@ -1,0 +1,750 @@
+1000|Lisboa|38.717|-9.133|
+1049|Lisboa|38.717|-9.133|
+1050|Lisboa|38.717|-9.133|
+1066|Lisboa|38.717|-9.133|
+1067|Lisboa|38.717|-9.133|
+1068|Lisboa|38.717|-9.133|
+1069|Lisboa|38.717|-9.133|
+1070|Lisboa|38.717|-9.133|
+1098|Lisboa|38.717|-9.133|
+1099|Lisboa|38.717|-9.133|
+1100|Lisboa|38.717|-9.133|
+1149|Lisboa|38.717|-9.133|
+1150|Lisboa|38.717|-9.133|
+1166|Lisboa|38.717|-9.133|
+1167|Lisboa|38.717|-9.133|
+1169|Lisboa|38.717|-9.133|
+1170|Lisboa|38.717|-9.133|
+1199|Lisboa|38.717|-9.133|
+1200|Lisboa|38.717|-9.133|
+1249|Lisboa|38.717|-9.133|
+1250|Lisboa|38.717|-9.133|
+1269|Lisboa|38.717|-9.133|
+1300|Lisboa|38.717|-9.133|
+1349|Lisboa|38.717|-9.133|
+1350|Lisboa|38.717|-9.133|
+1399|Lisboa|38.717|-9.133|
+1400|Lisboa|38.717|-9.133|
+1449|Lisboa|38.717|-9.133|
+1495|Algés,Miraflores,Cruz Quebrada,Dafundo|38.703|-9.236|
+1499|Cruz Quebrada,Miraflores,Algés,Dafundo|38.704|-9.241|
+1500|Lisboa|38.717|-9.133|
+1549|Lisboa|38.717|-9.133|
+1600|Lisboa|38.717|-9.133|
+1649|Lisboa|38.717|-9.133|
+1675|Pontinha|38.768|-9.199|
+1679|Pontinha|38.768|-9.199|
+1685|Caneças,Famões|38.800|-9.218|
+1689|Famões|38.788|-9.210|
+1700|Lisboa|38.717|-9.133|
+1748|Lisboa|38.717|-9.133|
+1749|Lisboa|38.717|-9.133|
+1750|Lisboa|38.717|-9.133|
+1769|Lisboa|38.717|-9.133|
+1800|Lisboa|38.717|-9.133|
+1849|Lisboa|38.717|-9.133|
+1885|Moscavide|38.779|-9.102|
+1886|Moscavide|38.779|-9.102|
+1900|Lisboa|38.717|-9.133|
+1949|Lisboa|38.717|-9.133|
+1950|Lisboa|38.717|-9.133|
+1959|Lisboa|38.717|-9.133|
+1990|Lisboa|38.717|-9.133|
+1998|Lisboa|38.717|-9.133|
+1999|Lisboa|38.717|-9.133|
+2000|Santarém,Ribeira de Santarém,Vale dos Zanigueiros,Vale do Grou,Juncal,Brava|39.284|-8.669|
+2004|Santarém|39.233|-8.683|
+2005|Zona Industrial,Vilgateira,Casais Nossa Senhora do Rosário,Quinta do Poço,Quinta de São Martinho,Quinta Mata-o-Demo|39.231|-8.706|
+2009|Santarém,Quinta da Marrafa|39.233|-8.683|
+2025|Amiais de Cima,Amiais de Baixo,Abrã,Canal,Cortiçal,Alcanede|39.418|-8.785|
+2040|Rio Maior,Alcobertas,Alqueidão,Barbines,Barreira da Mata,Casais Monizes|39.340|-8.930|
+2050|Azambuja,Aveiras de Baixo,Vale da Pedra,Aveiras de Cima,Vale do Paraiso,Vila Nova da Rainha|39.099|-8.888|
+2054|Vila Nova da Rainha,Azambuja|39.053|-8.901|
+2065|Alcoentre,Manique do Intendente,Vila Nova de São Pedro,Maçussa|39.209|-8.925|
+2070|Cartaxo,Alto do Padrão,Várzeas,Valverde,Casais Penedos,Casal da Laranjeira|39.154|-8.805|
+2080|Almeirim,Casal Monteiro,Casal Mota,Quinta da Gafaria,Tapada,Cortiçóis|39.184|-8.607|
+2090|Alpiarça,São João,Atela,Cabeço da Moeda,Casalinho,Charneca de Frade|39.258|-8.582|
+2100|Coruche,Latadas,Agolada,Alto Almoinha,Amoreira de Cima,Azervada de Baixo|38.956|-8.485|
+2120|Salvaterra de Magos,Arneiro da Preta,Escaroupim,Estação de Orizicultura,Lagoa das Eiras,Marecos|39.028|-8.793|
+2124|Salvaterra de Magos|39.028|-8.793|
+2125|Marinhais,Glória do Ribatejo,Herdade do Mirante,Quinta José Ventura,Quinta Ramalhães,Muge|39.060|-8.705|
+2130|Benavente,Ribasor,Cerrado das Águas,Fazendas Novas,Fonte das Sombras,Quinta da Saúde|38.954|-8.791|
+2135|Samora Correia,Bate Orelhas,Catapereiro,Fontaínhas,Porto Alto,Lagoa das Bruxas|38.932|-8.874|
+2139|Samora Correia|38.937|-8.872|
+2140|Chamusca,Casal da Lua,Casal de São Sebastião,Casal do Freixo,Ulme,Convento de Santo António|39.316|-8.453|
+2150|Azinhaga,Estação Caminho Ferro,Mato de Miranda,Quinta da Broa,Quinta da Cholda,Quinta da Melhorada|39.383|-8.505|
+2154|Golegã|39.405|-8.486|
+2200|Abrantes,Casal da Preta,Tapada do Chafariz,Alvariana,Azenha Nova,Barca do Pego|39.478|-8.198|
+2205|Abrantes,Cabrito,Fojo,Quinta de Santa Iria,Alvega,Areia de Baixo|39.427|-8.173|
+2230|Casal Pedro Maia,Casal Velho,Casos Novos,Chã Grande,Cimo dos Ribeiros,Fontelas|39.557|-8.167|
+2240|Barcai,Benfica,Besteiras,Camarinha,Carvalhal,Casal Novo|39.704|-8.310|
+2250|Constância,Quinta de Santa Bárbara,Cabeço,Lameirinho,Montalvo,Guardas|39.463|-8.314|
+2260|Atalaia,Casal da Lameira,Casal da Serra,Fonte Velha,Quinta de São João,Casal da Cre|39.472|-8.407|
+2300|Tomar,Balancho,Cardelas,Carril,Casal de São José,Casal do Arroz|39.599|-8.380|
+2305|Carvalhal da Póvoa,Casais Novos,Casal das Várzeas,Casas Velhas,Enxofreira,Fervença|39.594|-8.415|
+2330|Entroncamento,Casal Pipocas,Casal do Conde,Barreira da Fita,Casais Formigos,Casal do Bonito|39.466|-8.467|
+2334|Entroncamento|39.467|-8.467|
+2350|Torres Novas,Alcorochel,Casais Novos,Charneca de Alcorochel,Além da Ribeira,Alvorão|39.492|-8.544|
+2380|Marujo,Alcanena,Casal Penhores,Chões,Gouxaria,Ponte da Pedra|39.450|-8.684|
+2384|Alcanena,Marujo|39.459|-8.669|
+2395|Covão do Coelho,Minde,Vale Alto|39.525|-8.678|
+2400|Leiria,Quinta do Carrascal,Brogal,Carreira D'Água,Casal do Ralha,Cascaria|39.752|-8.815|
+2404|Leiria,Alcogulhe,Barreiros,Amor|39.752|-8.815|
+2405|A-do-Barbas,A-dos-Pretos,Vale da Gunha,Alcogulhe de Cima,Maceira,Arnal|39.688|-8.883|
+2410|Andreus,Leiria,Azabucho,Barreira,Campo Amarelo,Carvalhinha|39.741|-8.807|
+2414|Leiria|39.744|-8.807|
+2415|Bidoeira de Baixo,Bidoeira de Cima,Carriço,Casais Bidoeira,Mata da Bidoeira,Pega|39.761|-8.806|
+2419|Leiria,Ponte da Pedra,Chãs,Bidoeira de Cima|39.758|-8.804|
+2420|Arrabal,Cardosos,Casal Ferreiros,Freixial,Lagoa,Martinela|39.753|-8.737|
+2424|Soutocico,Agodim,Eira Velha,Barracão,Quintas do Sirol|39.810|-8.736|
+2425|Monte Real,Brejo,Granja,Serra Porto D'Urso,Segodim,Andrezes|39.840|-8.852|
+2430|Marinha Grande,Amieirinha,Amieira,Picassinos,Garcia,Ordem|39.794|-8.939|
+2434|Marinha Grande|39.748|-8.932|
+2435|Cacinheira,Casal dos Bernardos,Cova do Lobo,Salgueira de Baixo,Salgueira de Cima,Salgueira do Meio|39.710|-8.543|
+2440|Casal das Carvalhas,Arneiro,Cancelas,Canoeira,Casais dos Ledos,Casal do Arqueiro|39.659|-8.831|
+2445|Água de Madeiros,Alva de Pataias,Borda do Mar,Boubã,Burinhosa,Cabrela|39.680|-8.975|
+2450|Casais Baixo,Casal Mota,Estrada Serra da Pescaria,Macarca,Mata da Torre,Pescaria|39.602|-9.065|
+2460|Alcobaça,Cabeço de Deus,Ponte de Dom Elias,São Martinho do Porto,Casal da Costa,Moita do Poço|39.542|-9.009|
+2461|Alcobaça|39.552|-8.977|
+2475|Benedita,Algarão,Azambujeira,Bairro da Figueira,Cabecinha,Candeeiros|39.426|-8.972|
+2480|Amarela,Porto de Mós,Azoio,Casal da Fonte,Alcaria,Zambujal|39.592|-8.846|
+2484|Porto de Mós|39.602|-8.818|
+2485|Mira de Aire,Covão da Carvalha|39.560|-8.735|
+2490|Ourém,Alburitel,Alvega,Alveijar,Atouguia,Casal Novo|39.640|-8.592|
+2495|Fátima,Barreira de Água,Barreirinho Velho,Barreiro Grande,Casais de São Mamede,Casal do Gil|39.632|-8.676|
+2499|Quinta da Sardinha|39.682|-8.660|
+2500|Caldas da Rainha,A dos Francos,Casal da Pedra,Aramenha,Casais Gaiolas,Quinta de Sampaio|39.413|-9.126|
+2504|A dos Francos|39.323|-9.047|
+2510|Óbidos,A-Da-Gorda,Casais da Capeleira,Casais da Navalha,Casais do Fraldeu,Pinhal|39.344|-9.183|
+2520|Peniche,Baleal,Ferrel,Casais Baleal,Arquipélago das Berlengas,Vale Benfeito|39.359|-9.366|
+2525|Alto Foz,São Bernardino,Alto Veríssimo,Atouguia da Baleia,Carnide,Bolhos|39.328|-9.309|
+2530|Lourinhã,Atalaia,Casal do Labrusque,Montoito,Vale Bravo,Abelheira|39.235|-9.287|
+2540|Bombarral,Barreiras,Vale Covo,Barrocalvo,Camarão,Casal da Clarigueira|39.289|-9.168|
+2550|Cadaval,Adro,Alguber,Casais da Serra,Casais da Torre,Casal Biqueira|39.239|-9.077|
+2560|Torres Vedras,A dos Cunhados,Casal de São José,Casal das Sesmarias,Casal da Martinha,Boavista|39.108|-9.311|
+2565|Torres Vedras,Casal do Seixo,Casais da Lage,Cabeça Gorda,Casais do Rijo,Casal Vale de Olheiros|39.105|-9.221|
+2580|Ferraguda,Abrigada,Cabreira,Casal da Choça,Casal da Jacinta,Alenquer|39.085|-9.025|
+2581|Alenquer|39.053|-9.009|
+2584|Alenquer|39.053|-9.009|
+2590|Sobral de Monte Agraço,Pinheiro,Santo Quintino,Seramena,Casal do Pinheiro,Casal dos Belos Aires|39.014|-9.161|
+2594|Sobral de Monte Agraço,Seramena,Perna de Pau,Sapataria|39.012|-9.161|
+2600|Vila Franca de Xira,Mouchão da Póvoa,Mouchão das Garças,Mouchão de Alhandra,Mouchão do Eça,Mouchão do Tejo|38.956|-8.995|
+2601|Alhandra,Vila Franca de Xira,Castanheira do Ribatejo|38.951|-8.995|
+2605|Belas,Casal de Cambra,Casal da Barota,Idanha,Pego Longo,Tala|38.778|-9.270|
+2609|Belas,Idanha|38.776|-9.265|
+2610|Amadora|38.754|-9.231|
+2614|Amadora|38.754|-9.231|
+2615|Alverca do Ribatejo,Casal da Arroteia,Ginguelho,Casal Corvões,Casal Castelo Picão,Mato|38.905|-9.038|
+2616|Alverca do Ribatejo|38.899|-9.039|
+2619|Alverca do Ribatejo,Sobralinho|38.902|-9.037|
+2620|Olival Basto,Póvoa de Santo Adrião,Ramada|38.800|-9.183|
+2621|Póvoa de Santo Adrião|38.800|-9.167|
+2625|Póvoa de Santa Iria,Vialonga,Cabo de Vialonga,Forte da Casa,Fonte Santa,Mogos|38.867|-9.067|
+2626|Vialonga,Póvoa de Santa Iria,Forte da Casa|38.865|-9.066|
+2628|Póvoa de Santa Iria|38.861|-9.065|
+2629|Póvoa de Santa Iria|38.861|-9.065|
+2630|Arruda dos Vinhos,Arranhó,Alcareia,A-do-Barriga,Quinta da Serra,Lapão|38.977|-9.085|
+2634|Arruda dos Vinhos|38.984|-9.078|
+2635|Rio de Mouro,Vale Mourão,Albarraque,Rinchoa,Covas,Cabra Figa|38.773|-9.331|
+2639|Rio de Mouro,Albarraque,Talaíde|38.771|-9.331|
+2640|Mafra,Ribamar,Santo Isidoro,Ribeira de Ilhas,Safarujo,Bairro Alto|38.948|-9.341|
+2644|Mafra,Fontaínhas,Encarnação,Ribamar|38.965|-9.344|
+2645|Manique,Manique de Baixo,Linhó,Bicesse,Alcabideche,Amoreira|38.731|-9.396|
+2649|Manique,Alcabideche,Alcoitão,Amoreira,Carrascal de Manique|38.732|-9.402|
+2650|Amadora|38.754|-9.231|
+2654|Amadora|38.754|-9.231|
+2655|Ericeira,Fonte Boa da Brincosa,Barril,Pobral,Baleia,Valbom|38.956|-9.411|
+2659|Ericeira|38.963|-9.416|
+2660|Frielas,Santo Antão do Tojal,Bairro Mato do Antão,Bairro Moinho Cantigolas,Casais do Mato Redondo,Casal da Serra|38.835|-9.144|
+2664|Marl,São Julião do Tojal,Santo Antão do Tojal|38.857|-9.133|
+2665|Malveira,Azueira,Quinta da Sardinheira do Roque,Caneira Velha,Casais de Santa Cristina,Casal da Aroeira|38.941|-9.244|
+2669|Vila Franca do Rosário|38.974|-9.255|
+2670|Santo Antão do Tojal,Loures,Montemor,À-dos-Cãos,Ponte de Lousa,Pai Joanes|38.853|-9.164|
+2674|Loures,Vila de Rei,Bucelas|38.841|-9.160|
+2675|Odivelas|38.793|-9.184|
+2680|Camarate,Catujal,Apelação,Unhos,Catujal Velho|38.810|-9.128|
+2681|Camarate|38.804|-9.128|
+2685|Prior Velho,Sacavém,Portela|38.790|-9.114|
+2689|Portela,Prior Velho,Sacavém|38.790|-9.120|
+2690|Santa Iria de Azóia|38.819|-9.094|
+2691|Santa Iria de Azóia|38.819|-9.094|
+2694|Santa Iria de Azóia|38.819|-9.094|
+2695|Bobadela,São João da Talha,Vale de Figueira|38.817|-9.095|
+2699|Bobadela,São João da Talha|38.812|-9.096|
+2700|Amadora|38.754|-9.231|
+2704|Amadora|38.754|-9.231|
+2705|Azoia,Almoçageme,Rodízio,Praia das Maçãs,Mucifal,Eugaria|38.850|-9.426|
+2706|Terrugem|38.813|-9.356|
+2709|Terrugem,São João das Lampas|38.874|-9.398|
+2710|Sintra,Linhó,Campo Raso,Morelinho,Carrascal,Janas|38.797|-9.384|
+2714|Sintra,São Pedro,Abrunheira,Linhó|38.776|-9.372|
+2715|Fação,Pero Pinheiro,Sabugo,Morelena,Palmeiros,Granja do Marquês|38.846|-9.298|
+2719|Armés|38.813|-9.350|
+2720|Amadora|38.754|-9.231|
+2724|Amadora|38.754|-9.231|
+2725|Mem Martins,Algueirão,Mercês,Lourel|38.791|-9.341|
+2729|Mercês,Mem Martins,Algueirão|38.790|-9.341|
+2730|Tercena,Quinta da Moura,Queluz de Baixo,Valejas,Leceia,Barcarena|38.739|-9.276|
+2734|Queluz de Baixo,Barcarena|38.738|-9.274|
+2735|Agualva-Cacém,São Marcos,Vale Mourão|38.765|-9.298|
+2739|Agualva-Cacém,São Marcos|38.764|-9.298|
+2740|Vila Fria,Porto Salvo,Leião,Laje,Talaíde,Leceia|38.721|-9.300|
+2744|Porto Salvo,Leião|38.719|-9.298|
+2745|Queluz,Pego Longo|38.757|-9.255|
+2749|Queluz|38.757|-9.255|
+2750|Cascais,Quinta da Marinha,Torre,Aldeia de Juzo,Areia,Cobre|38.706|-9.431|
+2754|Cascais,Quinta da Marinha|38.698|-9.421|
+2755|Malveira da Serra,Murches,Alcabideche,Carrascal de Alvide,Amoreira,Zambujeiro|38.741|-9.429|
+2756|Alcabideche|38.734|-9.409|
+2760|Caxias,Laveiras,Murganhal|38.702|-9.272|
+2761|Caxias|38.703|-9.277|
+2765|Alcoitão,Alapraia,Atibá,Estoril,São Pedro do Estoril,Alto dos Gaios|38.708|-9.388|
+2769|São João do Estoril,Monte Estoril,Estoril|38.707|-9.392|
+2770|Paço de Arcos,Terrugem|38.698|-9.291|
+2774|Paço de Arcos|38.696|-9.291|
+2775|Rebelva,Madorna,Parede,Murtal,Penedo,Rana|38.696|-9.345|
+2779|Parede,Junqueiro,Carcavelos|38.693|-9.354|
+2780|Oeiras|38.691|-9.311|
+2784|Oeiras|38.691|-9.311|
+2785|Matos Cheirinhos,Madorna,Rebelva,Caparide,Trajouce,Cabeço de Mouro|38.718|-9.346|
+2789|Abóboda,Matos Cheirinhos,Tires,Outeiro de Polima,Trajouce,Cabeço de Mouro|38.722|-9.344|
+2790|Queijas,Carnaxide,Valejas,Linda-a-Pastora|38.724|-9.253|
+2794|Queijas,Carnaxide,Linda-a-Pastora|38.727|-9.247|
+2795|Carnaxide,Linda a Velha|38.715|-9.242|
+2799|Linda a Velha|38.715|-9.242|
+2800|Almada|38.679|-9.157|
+2804|Almada|38.679|-9.157|
+2805|Almada|38.679|-9.157|
+2809|Almada|38.679|-9.157|
+2810|Almada|38.679|-9.157|
+2814|Almada|38.679|-9.157|
+2815|Sobreda|38.650|-9.190|
+2819|Sobreda|38.650|-9.190|
+2820|Charneca de Caparica,Aroeira,Herdade da Aroeira|38.612|-9.188|
+2821|Charneca de Caparica|38.621|-9.191|
+2825|Charneca de Caparica,Monte de Caparica,Vila Nova de Caparica,Caparica,Lazarim,Funchalinho|38.653|-9.223|
+2829|Costa de Caparica,Trafaria,Monte de Caparica,Lazarim|38.650|-9.235|
+2830|Barreiro,Quinta da Lomba,Santo André,Coina,Covas de Coina,Palhais|38.652|-9.067|
+2834|Barreiro,Quinta da Lomba,Coina|38.656|-9.069|
+2835|Alhos Vedros,Baixa da Banheira,Vale da Amoreira,Lavradio,Vila Chã,Santo António da Charneca|38.649|-9.039|
+2839|Lavradio|38.668|-9.052|
+2840|Torre da Marinha,Paio Pires,Casal do Marco,Farinheiras,Foros da Catrapona,Arrentela|38.631|-9.098|
+2844|Arrentela|38.645|-9.092|
+2845|Santa Marta de Corroios,Cruz de Pau,Foros de Amora,Paivas,Amora,Fogueteiro|38.618|-9.124|
+2855|Miratejo,Corroios,Santa Marta do Pinhal,Marisol,Vale Boeiro,Pinhal do Vidal|38.630|-9.153|
+2860|Moita,Alhos Vedros,Barra Cheia,Cabeço Verde,Fonte do Feto,Penteado|38.653|-8.998|
+2864|Moita,Chão Duro|38.651|-8.990|
+2865|Fernão Ferro,Foros da Catrapona,Quinta das Laranjeiras,Marco Grilo,Pinhal de Frades,Pinhal General|38.556|-9.068|
+2870|Montijo,Bairro do Barrão,Samouco,Pau Queimado,Arce,Espinhosa|38.705|-8.968|
+2890|Alcochete,Cilha Queimada,Monte do Laranjo,Parque Industrial do Batel,Pinhal do Concelho,Pinheiro da Cozinha|38.747|-8.970|
+2894|Alcochete|38.755|-8.961|
+2900|Setúbal|38.524|-8.888|
+2904|Setúbal|38.524|-8.888|
+2910|Setúbal,Mitrena|38.524|-8.888|
+2914|Setúbal|38.524|-8.888|
+2925|Azeitão,Brejos de Azeitão,Oleiros,Vila Nogueira de Azeitão,Aldeia da Piedade,Aldeia de Irmãos|38.516|-9.019|
+2929|Vila Nogueira de Azeitão,Azeitão|38.517|-9.017|
+2950|Palmela,Palmela Gare,Brejos do Assa,Quinta do Anjo,Vale de Touros,Lagoínha|38.570|-8.921|
+2951|Parque Industrial de Carrascas|38.586|-8.924|
+2954|Palmela,Vale de Cantadores,Vale do Alecrim,Palmela Gare,Poços,Vila Amélia|38.568|-8.922|
+2955|Pinhal Novo,Courela dos Pegos,Carregueira,Fonte da Vaca,Lagoa da Palha,Monte Novo|38.632|-8.912|
+2959|Rio Frio|38.674|-8.860|
+2965|Aldeia Nova da Aroeira,Passarinhas,Agualva de Cima,Asseiceira,Carrasqueira,Lagameças|38.620|-8.713|
+2970|Aldeia de Gatos,Almoinha,Santana,Alfarim,Caixas,Aiana|38.467|-9.131|
+2975|Courelas da Brava,Casal do Sapo,Fontaínhas,Boa Água 3,Quinta do Conde,Boa Água 1|38.542|-9.054|
+2985|Canha,Foros da Boavista,Foros do Carrapatal,São Gabriel,Taipadas,Vale Pousado|38.687|-8.679|
+3000|Coimbra|40.206|-8.420|
+3004|Coimbra|40.206|-8.420|
+3020|Coimbra,Logo de Deus,Botão,Larçã,Mata de São Pedro,Outeiro do Botão|40.254|-8.421|
+3025|Coimbra,Andorinha,Casais de Vera Cruz,Ardazubre,Casal das Figueiras,Casal dos Carecos|40.225|-8.476|
+3030|Coimbra,Ceira,Sobral de Ceira,Vendas de Ceira,Cabouco,Eira Velha|40.201|-8.416|
+3034|Coimbra|40.206|-8.420|
+3040|Coimbra,Cruz dos Morouços,Moinho de Vento,Casa Meada,Abelheira,Almalaguês|40.167|-8.430|
+3044|Cernache|40.138|-8.469|
+3045|Coimbra,Ameal,Arzila,Vila Pouca do Campo,Lameira,Ribeira de Frades|40.201|-8.462|
+3049|Taveiro,Coimbra|40.205|-8.462|
+3050|Mealhada,Antes,Barcouço,Adões,Cavaleiros,Ferraria|40.363|-8.441|
+3054|Mealhada|40.378|-8.450|
+3060|Cantanhede,Ançã,Granja de Ançã,Manga da Granja,Gândara,Ameixoeira|40.350|-8.604|
+3064|Cantanhede|40.347|-8.594|
+3070|Arneiro,Carromeu,Casal de São Tomé,Cavadas,Cential,Colmeal|40.432|-8.739|
+3074|Mira|40.429|-8.738|
+3080|Figueira da Foz,Vais,Estremeira,Porto Sabroso,Tavarede,Casal da Robala|40.171|-8.861|
+3084|Figueira da Foz|40.151|-8.862|
+3090|Marinha das Ondas,Gala,Cova,Zona Industrial da Figueira da Foz,Caceira de Baixo,Caceira de Cima|40.144|-8.806|
+3094|Cova,Marinha das Ondas|40.068|-8.837|
+3100|Pombal,Casal da Rosa,Calvarias,Abelheira,Boiças,Casal da Fontinha|39.886|-8.613|
+3104|Pombal|39.917|-8.629|
+3105|Barros da Paz,Reis,Almagreira,Assanha da Paz,Barbas Novas,Bonitos|39.922|-8.701|
+3130|Alfarelos,Casal do Redinho,Colónia de Arnes,Granja do Ulmeiro,Brunhós,Casais São Jorge|40.064|-8.618|
+3140|Carapinheira,Abrunheira,Carril,Presalves,Reveles,Amieiro|40.205|-8.644|
+3144|Montemor-o-Velho|40.173|-8.686|
+3150|Condeixa-A-Nova,Alvogadas,Anobra,Caneira,Casal Carrito,Casal da Amieira|40.113|-8.503|
+3154|Condeixa-A-Nova|40.116|-8.498|
+3200|Lousã,Casal de Ermio,Alçaperna,Areias Novas,Barreiros,Cabeço|40.134|-8.241|
+3220|Miranda do Corvo,Quinta da Morada,Azenha,Casais de São Clemente,Casais de São Clememte,Cerdeiras|40.108|-8.333|
+3230|Bouça,Cabeça Redonda,Caneve,Casal Novo,Cavadas,Cumeeira|40.046|-8.376|
+3234|Penela|40.033|-8.383|
+3240|Ansião,Casal das Sousas,Brejo,Águas Férreas,Além da Ponte,Anacos|39.920|-8.430|
+3250|Almoster,Fonte Escusa,Castalejo,Aldeia Nova,Ariques,Azenha|39.832|-8.387|
+3254|Alvaiázere|39.823|-8.380|
+3260|Figueiró dos Vinhos,Abrunheira,Aguda,Além da Ribeira,Almofala de Baixo,Almofala de Cima|39.905|-8.287|
+3270|Adega,Altardo,Atalaia Cimeira,Atalaia Fundeira,Carvalheira Grande,Carvalheira Pequena|39.923|-8.171|
+3280|Valongo,Castanheira de Pêra,Sarzedas Vasco,Sarzedas de São Pedro,Gestosa Fundeira,Casal|40.004|-8.211|
+3300|Arganil,Alagoa,Aveleira,Barroca da Borralheira,Cadavais,Carvalhas|40.223|-8.067|
+3305|Anceriz,Barril de Alva,Quinta do Pau,Benfeita,Deflores,Dreia|40.253|-7.952|
+3320|Cabril,Foz Ribeiro,Malhou,Porto Égua,Praçais,Ribeiros|40.066|-7.931|
+3330|Góis,Sandinha,Tarrastal,Cabreira,Cadafaz,Candosa|40.130|-8.104|
+3334|Góis|40.157|-8.110|
+3350|Arrifana,Balteiro,Carvalho,Casais,Casal das Adegas,Ervideira|40.214|-8.245|
+3360|Espinheira,Ameal,Aveledo,Caldures,Capitorno,Carvalhais|40.289|-8.264|
+3400|Oliveira do Hospital,Biqueiro,Catraia de São Paio,Gavinhos de Baixo,Vendas de Gavinhos,Gavinhos de Cima|40.332|-7.863|
+3404|Oliveira do Hospital|40.362|-7.860|
+3405|Bobadela,Fiais da Beira,Ervedal da Beira,Póvoa de São Cosme,Quinta dos Amiais,Quinta dos Cortinhais|40.411|-7.867|
+3420|Tábua,Azere,Espadanal,Lageosa,Vila Seca,Candosa|40.344|-8.015|
+3430|Carregal do Sal,Fiais da Telha,Vila Meã,Oliveira do Conde,Matilreira,Póvoa de Arnosa|40.449|-7.985|
+3440|Santa Comba Dão,Nova Foz do Dão,Bairro dos Patricios,Cagido,Chamadouro,Lameiras|40.411|-8.113|
+3450|Crafuncho,Almaça,Alcordal,Cercosa,Galhardo,Vale da Linhaça|40.401|-8.251|
+3460|Tondela,Molelos,Canas,Canas de Santa Maria,Casainho,Casal do Rei|40.527|-8.065|
+3464|Tondela,Molelos,Senhor dos Aflitos|40.516|-8.084|
+3465|Amieira,Arnosa,Barreiro de Besteiros,Borralhal,Corveira,Marruge|40.560|-8.132|
+3475|Paranho de Arca,Arca,Areal de Arca,Covelo de Arca,Póvoa de Arca,Monte Teso|40.568|-8.187|
+3500|São João de Lourosa,Viseu,Bairro da Bela Vista,Casal Jusão,Casal Meão,Falorca|40.658|-7.910|
+3504|Viseu,São João de Lourosa|40.661|-7.910|
+3505|Brufe,Coucinheiro,Casal,Mata,Travasso,Vila Nova|40.687|-7.861|
+3510|Viseu,Boa Aldeia,Couto de Baixo,Dade,Mosteirinho,Portela|40.655|-7.941|
+3514|Viseu,Fonte Arcada|40.662|-7.914|
+3515|Viseu,Travanca da Bodiosa,Oliveira de Baixo,Queirela,Aval,Bodiosa a Nova|40.694|-7.931|
+3519|Viseu|40.661|-7.910|
+3520|Nelas,Algeraz,Folhadal,Caldas de Felgueiras,Póvoa da Roçada,Casal Sancho|40.545|-7.859|
+3525|Canas de Senhorim,Caldas da Felgueira,Póvoa de Santo António,Urgeiriça,Vale de Madeiros,Carvalhal Redondo|40.502|-7.904|
+3530|Abrunhosa-a-velha,Gouveia Gare,Vila Mendo de Tavares,Aldeia de Carvalho,Casal Mendo,Casal Sandinho|40.603|-7.753|
+3534|Mangualde,Moimenta de Maceira Dão|40.602|-7.767|
+3550|Penalva do Castelo,Antas,Miuzela,Rosela,Aldeia das Posses,Aldeia de Souto de Vide|40.676|-7.680|
+3560|Sátão,Águas Boas,Avelal,Barra,Decermilo,Aldeia Nova|40.740|-7.713|
+3570|Açores,Aguiar da Beira,Coja,Fonte Arcadinha,Fumadinha,Quinta da Estrada|40.813|-7.542|
+3600|Castro Daire,Almofala,Bustelo,Alva,Boa Vista,Carvalha de Alva|40.905|-7.951|
+3610|Tarouca,Boavista,Costa,Dalvares,Outeiro,Perlonga|41.017|-7.779|
+3620|Moimenta da Beira,Aldeia de Nacomba,Alvite,Espinheiro,Porto da Nave,Arcozelo da Torre|40.984|-7.640|
+3624|Moimenta da Beira|40.984|-7.618|
+3630|Antas,Beselga,Castainço,Granja,Minas do Ouro,Moutinho|41.003|-7.399|
+3640|Sernancelhe,Arnas,Cimo de Aldeia,Lugar,Lugarinho,Quinta de Pisões|40.916|-7.490|
+3650|Alhais,Alhais de Baixo,Fráguas,Escaleira,Pendilhe,Profadeira|40.867|-7.741|
+3660|Costeiras,Igreja,Lagea,Outeiro,Picoto,Quinta Nova|40.798|-8.062|
+3670|Zona Industrial Monte Cavalo,Mouta de Baixo,Abelheira,Agros,Cabo Vila,Casais|40.692|-8.121|
+3680|Arcozelo das Maias,Borralhais,Cadavais,Chão do Vintém,Feitalinho,Fornelo|40.721|-8.210|
+3684|Vilarinho|40.711|-8.181|
+3700|São João da Madeira,Cavadas,Cruz,Barbeito,Fajões,Cruzeiro|40.903|-8.481|
+3701|São João da Madeira|40.902|-8.490|
+3720|Alto da Fábrica,Oliveira de Azeméis,Carreira,Paçô,São Martinho,Vermoim|40.852|-8.482|
+3730|Vale de Cambra,Arões,Cabrum,Campo de Arca,Carvalhal do Chão,Casal Velide|40.852|-8.394|
+3740|Zona Industrial de Padrões,Bouça,Bouço,Carrazedo do Vouga,Quinta Nova,Cedrim|40.733|-8.372|
+3744|Sever do Vouga,Vale da Anta|40.735|-8.367|
+3750|Zona Industrial En 1 Norte,Alcafaz,Caselho,Corga da Serra,Bertufo,Foz|40.584|-8.447|
+3754|Águeda|40.577|-8.444|
+3770|Recamonde,Azurveira,Barreira,Cabeço,Picada de Bustos,Póvoa|40.519|-8.532|
+3774|Oliveira do Bairro|40.515|-8.494|
+3780|Anadia,Amoreira da Gândara,Grou,Madureira,Madureirinha,Portouro|40.453|-8.461|
+3800|Aveiro,Monte do Paço,Cabeço,Cacia,Póvoa do Paço,Quintã do Loureiro|40.645|-8.620|
+3804|Aveiro|40.644|-8.646|
+3810|Aveiro,Nariz,Verba,Vessada,Mamodeiro,Póvoa do Valado|40.626|-8.628|
+3814|Aveiro|40.644|-8.646|
+3830|Gafanha da Encarnação,Ervosas,Gafanha da Boavista,Gafanha de Aquém,Ílhavo,Vista Alegre|40.615|-8.698|
+3840|Vagos,Cabecinhas,Choca do Mar,Calvão,Canto,Junco do Bico|40.518|-8.687|
+3850|Albergaria-A-Velha,Sobreiro,Zona Industrial de Albergaria-A-Velha,Frias,Frias de Baixo,Frias de Cima|40.685|-8.504|
+3860|Estarreja,Avanca,Veiros,Pardilhó,Eco Parque Empresarial de Estarreja|40.781|-8.594|
+3864|Estarreja|40.757|-8.572|
+3865|Canelas,Fermelã,Salreu|40.727|-8.555|
+3870|Agro,Breja Baixo,Breja Cima,Touregas,Casal,Celeiro|40.751|-8.657|
+3880|Ovar,São João,Sobral,Válega,Salgueiral de Cima,São Vicente de Pereira Jusã|40.857|-8.600|
+3884|Ovar,São João|40.860|-8.622|
+3885|Arada,Cortegaça,Esmoriz,Maceda|40.943|-8.619|
+4000|Porto|41.150|-8.611|
+4049|Porto|41.150|-8.611|
+4050|Porto|41.150|-8.611|
+4099|Porto|41.150|-8.611|
+4100|Porto|41.150|-8.611|
+4149|Porto|41.150|-8.611|
+4150|Porto|41.150|-8.611|
+4169|Porto|41.150|-8.611|
+4199|Porto|41.150|-8.611|
+4200|Porto|41.150|-8.611|
+4249|Porto|41.150|-8.611|
+4250|Porto|41.150|-8.611|
+4269|Porto|41.150|-8.611|
+4300|Porto|41.150|-8.611|
+4349|Porto|41.150|-8.611|
+4350|Porto|41.150|-8.611|
+4369|Porto|41.150|-8.611|
+4400|Vila Nova de Gaia|41.134|-8.617|
+4404|Vila Nova de Gaia|41.134|-8.617|
+4405|Vila Nova de Gaia|41.134|-8.617|
+4409|Vila Nova de Gaia|41.134|-8.617|
+4410|Arcozelo,Serzedo,São Félix da Marinha,Canelas|41.057|-8.620|
+4414|Canelas,Serzedo,São Félix da Marinha|41.067|-8.608|
+4415|Grijó,Perosinho,Seixezelo,Pedroso,Sermonde,Carvalhos|41.053|-8.547|
+4420|São Pedro da Cova,Gondomar,Valbom|41.140|-8.544|
+4424|Gondomar|41.145|-8.532|
+4425|Maia|41.236|-8.620|
+4430|Vila Nova de Gaia,Avintes|41.130|-8.601|
+4434|Vila Nova de Gaia,Avintes|41.130|-8.604|
+4435|Rio Tinto,Baguim do Monte|41.186|-8.553|
+4440|Campo,Valongo,Sobrado,Couce|41.195|-8.484|
+4445|Ermesinde,Alfena|41.228|-8.543|
+4450|Matosinhos|41.182|-8.689|
+4454|Matosinhos|41.182|-8.689|
+4455|Lavra,Perafita,Santa Cruz do Bispo|41.240|-8.704|
+4459|Perafita|41.227|-8.700|
+4460|Guifões,Senhora da Hora,Custóias|41.194|-8.649|
+4464|Senhora da Hora|41.186|-8.652|
+4465|São Mamede de Infesta,Leça do Balio|41.200|-8.602|
+4470|Maia|41.236|-8.620|
+4471|Maia|41.236|-8.620|
+4474|Maia|41.236|-8.620|
+4475|Maia|41.236|-8.620|
+4477|Maia|41.236|-8.620|
+4479|Maia|41.236|-8.620|
+4480|Vila do Conde,Touguinhó,Arcos,Árvore,Azurara,Retorta|41.363|-8.718|
+4484|Touguinha|41.375|-8.716|
+4485|Guilhabreu,Aveleda,Fornelo,Mindelo,Canidelo,Fajozes|41.305|-8.682|
+4486|Mindelo,Modivas,Macieira da Maia,Vilar do Pinheiro,Vilar|41.303|-8.683|
+4490|Póvoa de Varzim,Argivai,Bom Sucesso|41.383|-8.760|
+4495|Póvoa de Varzim,Navais,Amorim,Terroso|41.399|-8.754|
+4500|Espinho,Nogueira da Regedoura|41.007|-8.633|
+4504|Espinho|41.008|-8.641|
+4505|Argoncilhe,Fiães,Lobão,Barreiro,Cavadas,Gândara|41.003|-8.518|
+4510|Jovim,Fânzeres,São Pedro da Cova|41.150|-8.514|
+4515|Covelo,Foz Sousa,Lomba,Medas,Melres|41.071|-8.421|
+4520|Roligo,Escapães,Além do Rio,Espargo de Baixo,Barracão,Espargo|40.919|-8.541|
+4525|Vilares,Mosteiro,Canedo,Sobreda,Rebordelo,Barreiro|40.997|-8.455|
+4535|Lourosa,Mozelos,Paços de Brandão,Santa Maria de Lamas,Oleiros|40.980|-8.568|
+4540|Arouca,Albergaria da Serra,Castanheira,Mizarela,Ribeira,Cabaços|40.927|-8.321|
+4550|Castelo de Paiva,Bairros,Carreiros,Feirão,São Martinho de Sardoura,Santa Maria de Sardoura|41.038|-8.282|
+4560|Penafiel,Galegos,Abragão,Bustelo,Irivo,Capela|41.194|-8.306|
+4564|Penafiel,Paço de Sousa|41.202|-8.291|
+4570|Balazar,Rates,Estela,Laundos|41.429|-8.687|
+4575|Eja,Alpendorada e Matos,Boelhe,Cabeça Santa,Canelas,Capela|41.111|-8.289|
+4580|Mouriz,Paredes,Duas Igrejas,Vilela,Beire,Cristelo|41.226|-8.367|
+4585|Aguiar de Sousa,Baltar,Vandoma,Gandra,Recarei,Parada de Todeia|41.189|-8.407|
+4590|Paços de Ferreira,Carvalhosa,Lamoso,Codessos,Figueiró,Freamunde|41.290|-8.353|
+4594|Paços de Ferreira|41.277|-8.376|
+4595|Arreigada,Frazão,Seroa,Eiriz,Meixomil,Sanfins|41.279|-8.401|
+4599|Seroa|41.265|-8.429|
+4600|Amarante,Aboadela,Aboim,Ansiães,Bustelo,Canadelo|41.268|-8.080|
+4605|Vila Meã,Mancelos,Bacelo,Boucinhas,Calçada,Freixieiro|41.264|-8.180|
+4610|Felgueiras,Caramos,Friande,Jugueiros,Lagares,Moure|41.369|-8.202|
+4614|Felgueiras|41.368|-8.194|
+4615|Alto da Lixa,Guardinhas,Água Nova,Arrifana,Boavista,Boca|41.313|-8.155|
+4620|Lousada,Santa Eulália,Casais,Alvarenga,Aveleda,Boim|41.284|-8.265|
+4624|Lousada|41.278|-8.280|
+4625|Ariz,Penha Longa,Favões,Paços de Gaiolo,Vila Boa do Bispo,Magrelos|41.113|-8.190|
+4630|Marco de Canaveses,Avessadas,Manhuncelos,Paredes de Viadores,Maureles,Soalhães|41.169|-8.148|
+4634|Marco de Canaveses|41.184|-8.149|
+4635|Banho e Carvalhosa,Constance,Tabuado,Folhada,Santo Isidoro,Sobretâmega|41.209|-8.146|
+4640|Baião,Ancede,São Tomé de Covelas,Lage,Vinha de Rechão,Frende|41.141|-8.007|
+4650|Torno,Aião,Airães,Barrosas,Lordelo,Pedreira|41.333|-8.227|
+4660|Resende,Adega,Bairral,Areeiro,Caldas de Aregos,Pousada|41.088|-7.945|
+4664|Resende|41.106|-7.966|
+4690|Cinfães,Alhões,Bustelo,Arrabalde de Bouças,Bouça,Bouças|41.044|-8.084|
+4700|Braga,Palmeira,Padim da Graça,Parada de Tibães,São Paio Merelim,São Pedro Merelim|41.562|-8.431|
+4704|Braga,São Pedro Merelim|41.551|-8.421|
+4705|Arentim,Sequeira,Esporões,Braga,Aveleda,Ruílhe|41.524|-8.439|
+4709|Celeirós,Braga,Aveleda,Sequeira,Ruílhe|41.530|-8.451|
+4710|Braga,Crespos,Santa Lucrécia de Algeriz,Adaúfe,Navarra,Pousada|41.566|-8.406|
+4714|Braga|41.550|-8.420|
+4715|Braga,Outeiro,Pedralva,São Mamede de Este,Sobreposta|41.553|-8.406|
+4719|Braga|41.550|-8.420|
+4720|Vilela,Seramil,Torre,Rendufe,Prozelo,Amares|41.642|-8.368|
+4730|Vila Verde,Cervães,Fonte Mulhe,Poça da Carvalha,Real,Terreiro|41.639|-8.456|
+4740|Esposende,Azevedo,Estrada,Guilheta,Igreja,Monte|41.521|-8.769|
+4745|Alvarelhos,São Mamede Coronado,Guidões,Muro,São Romão do Coronado|41.297|-8.590|
+4750|Barcelos,Abade de Neiva,Tamel (São Pedro Fins),Aborim,Oliveira,Tamel|41.563|-8.612|
+4754|Barcelos|41.539|-8.615|
+4755|Adães,Lages,Covelo,Rio Covo,Areias de Vilar,Alvelos|41.501|-8.613|
+4760|Vila Nova de Famalicão,Balaida,Poço,Brufe,Gondifelos,Ribeirão|41.401|-8.534|
+4763|Ribeirão|41.361|-8.568|
+4764|Vila Nova de Famalicão|41.408|-8.520|
+4765|Bairro,Oliveira São Mateus,Carreira,Delães,Pedome,Santa Maria Oliveira|41.393|-8.396|
+4770|Abade de Vermoim,Mouquim,São Paio de Seide,São Miguel Seide,Vale de São Martinho,Cruz|41.419|-8.467|
+4775|Chavão,Cambeses,São Miguel da Carreira,Fonte Coberta,Grimancelos,Minhotães|41.459|-8.563|
+4780|Santo Tirso,Areias,Burgães,Santa Cristina Couto,São Miguel Couto,Lama|41.348|-8.473|
+4785|São Martinho Bougado,Covelas,Santiago do Bougado|41.302|-8.550|
+4795|Vila das Aves,Roriz,Rebordões,São Mamede de Negrelos,São Martinho do Campo,São Salvador do Campo|41.353|-8.388|
+4800|Guimarães,Atães,Gominhães,Gonça,Gondomar,Rendufe|41.466|-8.279|
+4804|Guimarães|41.444|-8.296|
+4805|Balazar,Barco,Brito,Caldas das Taipas,Ronfe,Ponte|41.475|-8.354|
+4809|Sande São Lourenço,Barco,Brito,Ponte,Briteiros Santa Leocádia,Ronfe|41.460|-8.360|
+4810|Guimarães,Calvos,Pinheiro,Abação de São Tomé,Gémeos,Infantas|41.428|-8.277|
+4814|Guimarães,Serzedo|41.442|-8.292|
+4815|São Faustino,Moreira de Cónegos,Vizela,Lordelo,Conde,Ínfias|41.386|-8.311|
+4820|Fafe,Aboim,Agrela,Antime,Ardegão,Chã da Porta|41.458|-8.174|
+4824|Fafe|41.454|-8.168|
+4825|Agrela,Água Longa,Lamelas,Carreira,Guimarei,Monte Córdova|41.294|-8.475|
+4830|Póvoa de Lanhoso,Águas Santas,Ajude,Brunhais,Sobradelo da Goma,Calvos|41.587|-8.268|
+4835|Guimarães,Gondar,Tabuadelo,Nespereira,Gandarela|41.436|-8.307|
+4839|Nespereira,Guimarães|41.437|-8.301|
+4840|São Pantaleão,Quintães,Piconço,Pena,Levandeira,Esposende|41.691|-8.267|
+4845|Lijó,Coutinho,Outeiro,Pedreirinha,Torre,Cadaval|41.666|-8.250|
+4850|Vieira do Minho,Anissó,Cernados,Fundevila,Outeiro,Portelas|41.613|-8.151|
+4860|Refojos de Basto,Abadim,Ponte da Ranha,Ponte Nova,Porto D'Olho,Torrinheiras|41.529|-7.983|
+4870|Alvadia,Favais,Lamas,Alijó,Canedo,Penalonga|41.496|-7.801|
+4880|Atei,Anta,Bilhó,Bobal,Cavernelhe,Covelo|41.405|-7.923|
+4890|Celorico de Basto,Arnoia,Suarribas,Afães,Alvarães,Assento|41.393|-8.031|
+4900|Viana do Castelo,Afife,Carreço|41.697|-8.834|
+4904|Viana do Castelo|41.693|-8.833|
+4905|Aldreu,Balugães,Barroselas,Durrães,Fragoso,Palme|41.648|-8.701|
+4910|Caminha,Âncora,Sobral,Arga de Baixo,Coutada,Varziela|41.836|-8.841|
+4914|Caminha|41.877|-8.839|
+4920|Campos,Candemil,Cornes,Covas,Gondar,Gondarém|41.943|-8.734|
+4924|Vila Nova de Cerveira|41.941|-8.742|
+4925|Viana do Castelo,Meixedo,Outeiro,Amonde,Cardielos,Freixieiro de Soutelo|41.724|-8.775|
+4930|Gandra,Arão,Boivão,Cerdal,Cubos,Fervença|42.007|-8.619|
+4935|Viana do Castelo,Neiva,Vila Nova de Anha,Mazarefes,Castelo do Neiva,Chafé|41.672|-8.787|
+4939|Neiva|41.642|-8.770|
+4940|Agualonga,Cabanas,Cambeiro,Carreira,Carvalhido,Casanova|41.921|-8.572|
+4944|Paredes de Coura|41.910|-8.561|
+4950|Monção,Talho,Touroa,Chorente,Lage,Além|42.045|-8.457|
+4960|Vila,Souto,Charneca,Granja,Canda,Água Levada|42.059|-8.239|
+4964|Vila|42.030|-8.159|
+4970|Aboim,Barral,Bouças,Choças (Aboim),Costa do Monte,Lavandeira|41.885|-8.442|
+4974|Arcos de Valdevez,Casas Novas - Giela,Ribeirinho,Monte Aval,Ataúde|41.846|-8.452|
+4980|Coto,Caçapedro,Cachagoe,Cambão,Cartõe,Casal|41.804|-8.439|
+4990|Ponte de Lima,Antepaço - Arcozelo,Arco da Geia - Arcozelo,Armada - Arcozelo,Barrosas - Arcozelo,Boavista - Arcozelo|41.753|-8.581|
+5000|Vila Real,Vilarinho de Tanha,Magalhã,Estalagem,Senhor do Bom Caminho,Quinta da Prelada|41.300|-7.741|
+5004|Vila Nova de Cima,Vila Real|41.301|-7.744|
+5030|Alvações do Corgo,Avidagos,Azinheira,Bairrel,Balcão,Cabo da Vila|41.242|-7.793|
+5040|Teixeira,Teixeiró,Caldinhas,Casas Novas,Toqueira,Barqueiros|41.176|-7.880|
+5050|Peso da Régua,Muro,Amendoeira,Covelinhas,Fontelas,Galafura|41.174|-7.782|
+5054|Peso da Régua|41.165|-7.787|
+5060|Calvário,Celeirós,Abrecovo,Gouvinhas,Ordonho,Quinta da Carpinteira|41.269|-7.596|
+5070|Alijó,Granja,Presandães,Quinta da Carcuda,Quinta da Carregal,Quinta da Caveira de Baixo|41.278|-7.475|
+5085|Cruz,Casal de Loivos,Pinhão,Quinta do Corval,Quinta do Bonfim,Vale de Mendiz|41.197|-7.564|
+5090|Candedo,Martim,Monfebres,Porrais,Sobreira,Carva|41.414|-7.449|
+5100|Lamego,Agra,Balsemão,Baúves,Candedo,Cantudo|41.097|-7.815|
+5110|Barroca,Aldeia de Baixo,Aldeia de Cima,Barracão,Calvário,Couto|41.094|-7.699|
+5114|Barroca,Armamar|41.108|-7.691|
+5120|Tabuaço,Adorigo,Serra,Quinta do Valongo,Buraco de Água,Ferrão|41.090|-7.579|
+5130|Castanheiro do Sul,Quinta das Aranhas,Ervedosa do Douro,Bateiras,Casais do Douro,Cruz de Ventuzelo|41.147|-7.428|
+5140|Carrazeda de Ansiães,Amedo,Areias,Beira Grande,Quinta dos Canais,Saínça|41.237|-7.303|
+5150|Almendra,Caldeira,Castelo Melhor,Orgal,Chãs,Muxagata|41.046|-7.120|
+5155|Cedovim,São Mamede,Custóias,Freixo de Numão,Horta,Vale da Teja|41.072|-7.259|
+5160|Torre de Moncorvo,Quinta da Silveira,Sequeiros,Quinta do Constancio,Açoreira,Póvoa|41.182|-7.039|
+5164|Torre de Moncorvo|41.175|-7.054|
+5180|Fornos,Freixo de Espada à Cinta,Lagoaça,Quinta Simões,Minas da Fonte Santa,Ligares|41.121|-6.794|
+5200|Mogadouro,Azinhoso,Sampaio,Viduedo,Bemposta,Cardal do Douro|41.333|-6.619|
+5210|Miranda do Douro,Cicouro,Constantim,Cércio,Duas Igrejas,Quinta do Cordeiro|41.510|-6.298|
+5225|Atenor,Teixeira,Águas Vivas,Palaçoulo,Prado Gatão,Barrocal do Douro|41.398|-6.428|
+5230|Vimioso,Vale de Algoso,Algoso,Angueira,Argozelo,Ferradal|41.595|-6.569|
+5300|Bragança,Quinta da Seara,Samil,Moinho dos Padres,Quinta do Paiote,Quinta da Granja|41.779|-6.755|
+5301|Bragança|41.806|-6.757|
+5320|Vinhais,Alvaredos,Celas,Mós,Negreda,São Cibrão|41.847|-7.027|
+5335|Agrochão,Aboá,Candedo,Espinhoso,Curopos,Palas|41.748|-7.139|
+5340|Macedo de Cavaleiros,Ala,Brinco,Carrapatinha,Meles,Amendoeira|41.544|-6.956|
+5350|Valtelheiro,Alfândega da Fé,Portela,Castelo,Agrobom,Felgueiras|41.347|-6.955|
+5360|Assares,Benlhevai,Candoso,Carvalho de Egas,Folgares,Freixiel|41.304|-7.157|
+5370|Mirandela,Abambres,Vale de Juncal,Vale de Martinho,Abreiro,Milhais|41.484|-7.187|
+5374|Mirandela|41.487|-7.187|
+5385|Aguieiras,Casario,Chairos,Cimo de Vila,Corriça,Fonte Maria Gins|41.643|-7.179|
+5400|Chaves,Abobeleira,Cando,Fonte do Leite,Santa Cruz,Valongo|41.743|-7.463|
+5425|Anelhe,Rebordondo,Souto Velho,Arcossó,Loivos,Seixo|41.633|-7.553|
+5430|Valpaços,Fonte Mercê,Água Revês,Brunhais,Carreiro Martinho,Crasto|41.644|-7.306|
+5445|Argeriz,Midões,Pereiro,Ribas,Vale de Espinho,Cabanas|41.575|-7.429|
+5450|Vila Pouca de Aguiar,Castanheiro,Brangada,Silveira,Lagedo,Barreiras|41.516|-7.628|
+5460|Alturas do Barroso,Boticas,Atilho,Vilarinho Seco,Ardãos,Beça|41.680|-7.704|
+5470|Montalegre,Azevedo,Bosto Chão,Vila,Cavalos,Chãos|41.773|-7.838|
+6000|Castelo Branco,Almaceda,Lameirinha,Martim Branco,Padrão,Paiágua|39.830|-7.523|
+6004|Castelo Branco|39.822|-7.491|
+6005|Alcains,Escalos de Baixo,Escalos de Cima,Bairro das Flores,Caminho do Tanque,Fonte Catarina|39.993|-7.495|
+6030|Vila Velha de Ródão,Monte da Coutada,Sarnadas-Gare,Carepa,Fratel,Gardete|39.666|-7.686|
+6040|Atalaia,Alvisquer,Areia,Arriacha Cimeira,Arriacha Fundeira,Belver|39.461|-7.925|
+6050|Alpalhão,Carvalhal,Barragem do Fratel,Albarrol,Alto da Taipa,Amieira do Tejo|39.494|-7.673|
+6060|Idanha-A-Nova,Alcafozes,Aldeia de Santa Margarida,Idanha-a-Velha,Medelim,Proença-a-Velha|39.904|-7.139|
+6090|Penamacor,Águas,Aldeia do Bispo,Aldeia de João Pires,Aranhas,Bemposta|40.132|-7.177|
+6100|Sertã,Ameixoeira,Arrifana,Bailão,Barcoila,Cabeçudo|39.827|-8.092|
+6110|Abrunheiro Grande,Abrunheiro Pequeno,Cabeça do Poço,Fonte das Eiras,Fouto,Fundada|39.678|-8.141|
+6120|Mação,Alpalhão,Avessada,Barca da Amieira,Barragem da Pracana,Carrascal|39.569|-8.001|
+6150|Proença-a-Nova,Alvito da Beira,Cerejeira,Daspera,Herdade,Mó|39.750|-7.894|
+6160|Oleiros,Vale dos Vascos,Álvaro,Bichinheira,Corujeira,Frazumeira|39.927|-7.908|
+6185|Bogas de Baixo,Urgueiro,Maxial da Ladeira,Renjeiro,Janeiro de Cima,Pisoria|40.026|-7.799|
+6200|Covilhã,Tortosendo,Aldeia do Souto,Dominguizo,Ferro,Quinta Jamures|40.285|-7.496|
+6201|Covilhã|40.286|-7.504|
+6215|Barco,Bouça,Cortes de Baixo,Cortes do Meio,Ourondinho,Erada|40.215|-7.620|
+6225|Aldeia São Francisco de Assis,Barroca Grande,Casegas,Cambões,Casal de Santa Terezinha,Minas da Panasqueira|40.171|-7.735|
+6230|Fundão,Alcaide,Estação de Alcaide,Fonte das Lages,Ponte de São Macário,Quinta de Adenouro|40.139|-7.504|
+6250|Belmonte,Alto São João,Belmonte Gare,Fonte Soldado,Gaia,Ginjal|40.350|-7.337|
+6260|Avesseira,Caldas de Manteigas,Fonte Santa,Manteigas,Outeiro,Santo Antonio|40.403|-7.536|
+6264|Manteigas|40.403|-7.540|
+6270|Seia,Aguincho,Alvoco da Serra,Outeiro da Vinha,Vasco Esteves de Cima,Vasco Esteves de Baixo|40.397|-7.714|
+6274|Seia|40.415|-7.709|
+6285|Teixeira,Teixeira de Baixo,Abitureira,Assentada do Chão Novo,Baiol,Balocas|40.286|-7.775|
+6290|Gouveia,Aldeias,Alrote,São Cosmado,Eiras,Arcozelo da Serra|40.501|-7.600|
+6294|Gouveia|40.496|-7.593|
+6300|Guarda,Quinta dos Pombais,Catraia,Adão,Albardo,Aldeia do Bispo|40.535|-7.263|
+6301|Guarda,Vila Cortês do Mondego|40.543|-7.270|
+6320|Sabugal,Águas Belas,Espinhal,Quinta do Clérigo,Vale Mourisco,Aldeia do Bispo|40.360|-7.045|
+6324|Cerdeira,Sabugal,Quinta da Costa,Rapoula do Côa|40.374|-7.083|
+6350|Aldeia Nova,Azinhal,Junça,Leomil,Ansul,Malpartida|40.721|-6.907|
+6355|Vilar Formoso,Ade,Monte da Velha,Amoreira,Cabreira,Aldeia São Sebastião|40.608|-6.850|
+6360|Açores,Aldeia Rica,Quinta do Pomar,Estrada de Açores,Baraçal,Cortegada|40.634|-7.375|
+6370|Algodres,Furtado,Rancozinho,Quinta do Ródão,Casal Vasco,Ramirão|40.636|-7.530|
+6400|Pinhel,Abadia,Cheiras,Miragaia,Trocheiros,Pínzio|40.761|-7.080|
+6420|Trancoso,São Martinho,Alcudra,Aldeia Nova,Aldeia Velha,Quintã|40.769|-7.334|
+6424|Trancoso|40.783|-7.350|
+6430|Marialva,Aveloso,Barreira,Gateira,Carvalhal,Casteição|40.963|-7.261|
+6440|Figueira Castelo Rodrigo,Algodres,Almofala,Castelo Rodrigo,Convento de Santa Maria de Aguiar,Nave Redonda|40.901|-6.938|
+7000|Évora,Nossa Senhora Graça do Divor,Foros da Carvalhas,Freguises,Nossa Senhora da Boa Fé,Casas Novas|38.566|-7.903|
+7004|Évora|38.567|-7.900|
+7005|Évora,São Manços,Monte Paços Saraiva,Monte das Romeiras,Monte do Seixinho,Monte da Sousa|38.564|-7.870|
+7009|Évora|38.567|-7.900|
+7040|Arraiolos,Monte da Amendoeira,São Gregório,Horta do Chaveiro,Horta dos Mosqueiros,Ilha da Boavista|38.785|-7.966|
+7050|Montemor-O-Novo,Almografes,Amoreira da Torre,Basilio e Escudeiro,Foros da Adua,Cavaleiros|38.630|-8.257|
+7080|Vendas Novas,Afeiteira,Bairro Lino de Carvalho,Bombel,Courela do Outeiro,Courela do Pinhal|38.677|-8.458|
+7090|Alcáçovas,Estrada da Cruzinha,Horta Rossio do Pinheiro,Monte Chão da Casinha,Monte da Várzea,Monte Dois Moinhos|38.367|-8.060|
+7100|Estremoz,Arcos,Monte da Vinha Grande,Monte dos Alens,Monte da Herdadinha,Monte do Montinho|38.847|-7.590|
+7150|Borba,Nora,Cova do Vento,Azenha da Quinta,Azenha dos Mós,Horta do Rézio|38.812|-7.468|
+7160|Vila Viçosa,Bencatel,Aldeia da Freira,Azenha da Catucha,Cavaleira,Mercês|38.766|-7.416|
+7170|Redondo,Foros da Fonte Seca,Vinhas,Santa Susana,Monte Branco,Freixo|38.650|-7.549|
+7200|Reguengos de Monsaraz,Aldeia da Venda,Aldeia das Pias,Monte da Gaga,Monte da Defesa da Pedra Alçada,Monte Vale Pereiro|38.427|-7.513|
+7220|Portel,Alqueva,Amieira,Monte Figueira,Monte do Trigo,Monte do Peral|38.298|-7.682|
+7230|Barrancos,Monte da Viadeira,Arrancadas,Ponte das Russianas,Parque Empresarial de Barrancos|38.135|-6.976|
+7240|Baldio da Granja,Granja,Monte de Câncer,Monte de Galeana,Luz,Monte da Julioa|38.371|-7.335|
+7244|Mourão|38.384|-7.342|
+7250|Montes das Ferrarias,Monte da Bentinha,Monte da Chameira,Monte da Palmeira,Monte da Boa Vista,Monte Chapim|38.687|-7.373|
+7300|Portalegre,Monte Frei Álvaro,Ribeira de Nisa,Boi de Água,Alagoa,Alegrete|39.293|-7.427|
+7301|Portalegre|39.294|-7.431|
+7320|Póvoa e Meadas,Fragosa,Quinta da Bela Vista,Quinta do Bispo,Castelo de Vide,Amieira|39.421|-7.458|
+7330|Barretos,Beirã,Bica,Cabril,Chorilhas,Fonte Salgueiro|39.394|-7.363|
+7340|Arronches,Casas Novas,Granja do Peral,Monte da Falagueira,Monte das Furadas,Santa Luzia|39.148|-7.264|
+7350|Elvas,Casas Novas,Pedras Negras,Horta da Taça de Prata,Horta das Alcaçarias,Horta de São Cristovão|38.886|-7.167|
+7354|Elvas|38.882|-7.163|
+7370|Campo Maior,Godinha,Monte do Pelica,Monte do Tiago,Monte do Poejo,Salto do Lobo|39.018|-7.065|
+7374|Campo Maior|39.018|-7.065|
+7400|Ponte de Sor,Galveias,Ribeira das Vinhas,Arneiro,Pinheiro,Torre das Vargens|39.237|-7.991|
+7425|Abertas de Baixo,Abertas de Cima,Peta,Carvalhoso,Gavião,Terra Preta|39.130|-8.196|
+7430|Aldeia da Mata,Crato,Pisão,Monte da Velha,Flor da Rosa,Gáfete|39.336|-7.680|
+7440|Alter do Chão,Alter Pedroso,Coudelaria,Herdade da Lameira,Herdade da Murtosa,Herdade Papaleite|39.199|-7.673|
+7450|Monforte,Assumar,Monte Grande,Monte das Naves,Monte dos Mosqueteiros,Monte das Canas|39.056|-7.441|
+7460|Fronteira,Cabeço de Vide,Sulfurea,Vale da Seda,Vale Maceiras|39.086|-7.626|
+7470|Sousel,Cano,Herdade da Macabra,Horta da Comenda,Horta do Negrinho,Monte da Rossa|38.956|-7.736|
+7480|Caliço,Courela das Almas,Covões,Gracia Vaz,Marcolos,Monte da Igreja|39.063|-7.878|
+7490|Mora,Brotas,Cabeção,Vale de Pegas,Quinta de São Julião,Vale da Bica|38.929|-8.110|
+7500|Vila Nova de Santo André,Aldeia de Santo André,Azinhal,Bairro Novo,Brescos,Cascalheira|38.086|-8.766|
+7520|Zona Industrial Ligeira 2,Sines,Afeiteira,Alagoínha,Anorgirinho,Bairro Novo da Provença|37.945|-8.850|
+7540|Santiago do Cacém,Abela,Estalagem Velha,Monte Vale da Cruz,Monte Sobrado,Monte Peral de Baixo|38.008|-8.667|
+7555|Abertas,Aldeia do Cano,Ameixeiras,Courela do Poço,Areal,Barqueiro|37.808|-8.670|
+7565|Alvalade,Fábrica Orisul,Monte da Ameira,Monte Vale de Santiago,Várzea de São Romão,Monte do Sapa|37.964|-8.403|
+7570|Grândola,Azinheira dos Barros,Herdade do Azinhal,Lousal,Monte da Tapada,Monte de Mascarenhas|38.184|-8.589|
+7580|Alcácer do Sal,Arez,Foros de Albergaria,Santa Catarina dos Sítimos,Vale de Guiso,Alberge|38.371|-8.544|
+7595|Batão,Cortes da Venda,Herdade Garcia Freire,Monte da Casa Branca,Monte da Herdade dos Frades,Monte da Janela|38.287|-8.236|
+7600|Aljustrel,Carregueiro,Corte Vicente Anes,Estação Caminhos de Ferro,Focinho de Cão,Monte da Manteira|37.894|-8.171|
+7630|Odemira,A de Mateus,Alcaria do Alto,Algoceira,Almograve,Amiais da Rocha|37.631|-8.621|
+7645|Águas Ferrenhas,Alagoachos,Aldeamento Moinho da Asneira,Ameiralinho,Bogaga,Brejo da Zimbreira|37.743|-8.757|
+7665|Corte Sevilha,Está Bem,Estômbar,João Martins,Vale Piteiras,Vale Porco|37.492|-8.490|
+7670|Alcarias,Conceição,Carvalheiras,Funcheira,Garvão,Monte Arzil|37.672|-8.269|
+7700|Almodôvar,Cerca da Portela,Cerca da Pedreira,Cerca da Oliveira,Cerca do Marcelino,Monte Belo|37.518|-8.079|
+7750|Mértola,Água Salgada,Aipo,Alcaria Ruiva,Algodor,Amendoeira de Cima|37.643|-7.687|
+7754|Mértola|37.643|-7.661|
+7780|Castro Verde,Aivados,Casével,Estação de Ourique,Monte Novo do Visconde,Beringelinho|37.694|-8.042|
+7800|Beja,Monte do Bailabem,Quinta da Saudade,Horta da Corna,Monte do Guizo,Monte do Saraminheiro|38.015|-7.871|
+7801|Beja|38.015|-7.863|
+7830|Serpa,Aldeia do Pinto,Californias Novas,Crespo,Monte da Charneca,Monte da Cunca|37.972|-7.511|
+7860|Moura,Ladeira Branca,Barragem de Alqueva,Pomarinho das Cinco Oliveiras,Horta da Bica do Leão,Horta do Cano|38.140|-7.449|
+7864|Moura|38.140|-7.449|
+7875|Monte da Fonte dos Arcos,Monte Vale Vinagrinho,Safara,Herdade da Negrita,Herdade da Pereira,Herdade das Tesas|38.074|-7.226|
+7885|Amareleja,Póvoa de São Miguel,Azeiteira,Bombas,Bracieira,Choças|38.219|-7.279|
+7900|Ferreira do Alentejo,Alfundão,Peroguarda,Monte da Amendoeira,Monte da Barrada,Monte da Casa Branca|38.115|-8.175|
+7920|Alvito,Quinta do Poço Novo,Quinta da Venância,Fábrica valameiros,Monte do Gamito,Monte Bento da Serra|38.269|-8.011|
+7924|Alvito|38.256|-7.992|
+7940|Cuba,Rossio Novo da Bica,Horta da Romeira,Quinta da Marquesa,Horta das Manteigas,Horta de Vale de Rocim|38.197|-7.903|
+7960|Vidigueira,Marmelar,Monte do Peso de Baixo,Monte Peso de Cima,Pedrógão do Alentejo,Alcaria da Serra|38.190|-7.779|
+8000|Faro,Zona Industrial do Bom João,Moinho José Grelha|37.019|-7.932|
+8004|Faro|37.019|-7.932|
+8005|Conceição,Montenegro,Faro,Horta das Figuras,Gambelas,Senhora da Saúde|37.047|-7.926|
+8009|Campinas,Lejana de Cima,Faro,Perna de Pau,Areal Gordo,Bela Salema|37.036|-7.928|
+8100|Loulé,Águas Frias,Alcaria do João,Alte,Arneiro,Assumadas|37.172|-8.041|
+8104|Loulé|37.138|-8.020|
+8125|Quarteira,Quatro Estradas,Arrochelas,Baceladas,Barrocal,Barros da Fonte Santa|37.075|-8.105|
+8135|Além,Caliços,Escanxinas,Esteval,Ferrarias,Fonte Coberta - Lameiro|37.078|-8.030|
+8136|Vale de Lobo|37.051|-8.056|
+8150|São Brás de Alportel,Alcaria,Alfarrobeira Tumba,Almargens,Bicas da Serra,Alportel|37.160|-7.889|
+8200|Tavagueira,Albufeira,Sesmarias,Olhos D'Água,Quinta da Balaia,Forte de São João|37.104|-8.250|
+8201|Paderne,Vale Verde,Albufeira,Guia,Alpouvar,Vale de Parra|37.105|-8.248|
+8300|Almarjão,Arrochela,Caixa de Água,Bairro da Corticeira Amorim,Barradas,Barragem|37.192|-8.433|
+8365|Alcantarilha,Quinta dos Reis,Aldeia de Tunes,Aldeia dos Alvaledes,Algoz,Baiãs|37.130|-8.339|
+8375|Aldeia Ruiva,Amorosa,Arrodeiro,Azinhalinho,Bica Baixa,Abrutiais|37.288|-8.319|
+8400|Lagoa,Presa dos Mouros,Estombar,Calvário,Corredoras,Mexilhoeira da Carregação|37.132|-8.472|
+8401|Lagoa|37.135|-8.453|
+8500|Portimão,Alagoas,Alvor,Rossio Grande,Marachique,Amoreira|37.141|-8.550|
+8501|Portimão|37.139|-8.538|
+8550|Alferce,Alto de Baixo,Alto de Cima,Azenha,Barreiras Ruivas,Boavista|37.317|-8.582|
+8600|Lagos,Vale de Coitos,Aguilhadas,Azoia,Barão de São João,Catalão|37.110|-8.688|
+8601|Lagos|37.102|-8.674|
+8604|Lagos|37.102|-8.674|
+8650|Barão de São Miguel,Pego do Menino,Areias,Monte Rui Vaz,Quinta das Furnas,Vale Água|37.066|-8.864|
+8670|Aljezur,Igreja Nova,Abris,Alcaria,Cerca dos Pomares,Aldeia Nova|37.316|-8.803|
+8700|Olhão,Fuseta,Moncarapacho,Alfandanga,Areias,Arte Nova|37.037|-7.828|
+8800|Tavira,Alcarias Baixas,Almarginho,Amoreira,Seixo,Monte do Cravo|37.140|-7.664|
+8801|Tavira|37.127|-7.649|
+8804|Tavira|37.127|-7.649|
+8900|Vila Real de Santo António,Sítio das Areias,Arrancada,Rodeio,Bairro Social,Beco|37.188|-7.456|
+8950|Horta Nova,Almada de Ouro,Amendoeira,Azinhal,Alcarias Grandes,Corte Gago|37.263|-7.483|
+8954|Castro Marim|37.221|-7.444|
+8970|Afonso Vicente,Álamo,Balurcos de Baixo,Balurcos de Cima,Casa Branca,Cercado|37.420|-7.645|
+9000|Funchal,Selvagem Grande,Selvagem Pequena|32.633|-16.900|
+9004|Funchal|32.633|-16.900|
+9020|Funchal|32.633|-16.900|
+9024|Funchal|32.633|-16.900|
+9030|Curral das Freiras|32.720|-16.970|
+9050|Funchal|32.633|-16.900|
+9054|Funchal|32.633|-16.900|
+9060|Funchal|32.633|-16.900|
+9064|Funchal|32.633|-16.900|
+9100|Gaula,Santa Cruz,Salão,Palmeira,Achada do Curral,Vereda da Achada|32.675|-16.803|
+9125|Caniço|32.677|-16.823|
+9135|Camacha,Poiso,Casais de Além,Igreja,Rochão|32.679|-16.845|
+9200|Machico,Bemposta,Banda da Silva,Banda de Além,Barro,Caniçal|32.723|-16.778|
+9225|Achada,Achadinha,Casas Próximas,Vila Porto da Cruz,Cova do Til,Cruz|32.706|-16.842|
+9230|Arco de São Jorge,Arco Pequeno,Cabanas,Casais,Igreja,Lagoa|32.766|-16.886|
+9240|Achada da Madeira,Achada do Castanheiro,Achada do Pereiro,Achada Grande,Achadinha,Baia - Fajã da Areia|32.755|-17.012|
+9270|Achada da Arruda,Achada do Crasto,Lombo da Igreja,Pinheiro,Achadas da Cruz,Fazenda|32.818|-17.152|
+9300|Câmara de Lobos,Quinta Grande|32.661|-17.016|
+9304|Câmara de Lobos|32.661|-17.016|
+9325|Estreito Câmara de Lobos,Jardim da Serra|32.681|-16.988|
+9350|Campanário,Calçada,Chapim,Tranqual,Igreja,Rodes|32.696|-17.024|
+9360|Ponta do Sol,Canhas,Madalena do Mar|32.708|-17.102|
+9370|Arco da Calheta,Calheta,Estreito Calheta,Fajã da Ovelha,Jardim do Mar,Paúl do Mar|32.745|-17.199|
+9374|Calheta|32.739|-17.189|
+9385|Corujeira,Lombadinha,Lombo,Lombo Queimado,Pedregal,Ribeira da Vaca|32.809|-17.245|
+9400|Porto Santo,Barroca,Casinhas|33.060|-16.334|
+9500|Ponta Delgada,Fajã de Cima,Arrifes,Covoada,Fajã de Baixo,São Roque|37.750|-25.667|
+9504|Ponta Delgada,Arrifes,Fajã de Baixo|37.747|-25.667|
+9545|Ajuda,João Bom,Pilar,Capelas,Aflitos,Farropo|37.847|-25.698|
+9555|Canadas,Candelária,Canto Redondo,Lomba D'Água,Lomba da Cruz,Ribeira do Ferreiro|37.852|-25.817|
+9560|Lagoa,Atalhada,Água de Pau,Cabouco,Remédios,Ribeira Chã|37.731|-25.548|
+9580|Vila do Porto,Almagreira,Bom Despacho,Brasil,Brejo de Baixo,Brejo de Cima|36.957|-25.116|
+9600|Ribeira Grande,Calhetas,Pico da Pedra,Rabo de Peixe,Santa Bárbara,Ribeira Seca|37.809|-25.552|
+9625|Casa do Monte,Fenais da Ajuda,Ribeira Funda,Burguete,Lomba da Maia,Lomba de São Pedro Baixo|37.831|-25.375|
+9630|Achada,Achadinha,São Pedro,Lomba da Cruz,Lomba da Fazenda,Nordeste|37.829|-25.211|
+9650|Povoação,Água Retorta,Fajã do Calhau,Faial da Terra,Sanguinho,Lomba do Alcaide|37.755|-25.217|
+9675|Furnas,Lagoa das Furnas,Beira Mar,Fogo,Ribeira Quente|37.765|-25.300|
+9680|Ribeira Seca,Vila Franca do Campo,Água de Alto,Praia,Ponta Garça,Ribeira das Taínhas|37.717|-25.416|
+9684|Vila Franca do Campo|37.717|-25.433|
+9700|Angra do Heroísmo,São Mateus,Feteira,São Sebastião,Altares,Cinco Ribeiras|38.668|-27.231|
+9701|Terra Chã,Angra do Heroísmo|38.651|-27.218|
+9760|Praia da Vitória,Agualva,São Brás,Biscoitos,Porto Martins,Cabo da Praia|38.745|-27.104|
+9800|Velas,Cabo das Manadas,Fajã das Almas,Manadas,Porto,Terreiros|38.659|-28.167|
+9804|Velas|38.682|-28.209|
+9850|Alcaçarias,Biscoitos,Fajã Grande,Calheta,Calrinhas,Carvalho|38.602|-28.000|
+9875|Boeiro,Cabeção,Cabeço de São Tomé,Cancelinha,Cruzal,Fajã de São João|38.649|-28.126|
+9880|Santa Cruz da Graciosa,Guadalupe,Barro Branco,Vitória,Brasileira,Courelas|38.657|-28.129|
+9900|Horta,Canadinhas,Areeiro,Capelo,Alto dos Cavacos,Canto|38.540|-28.640|
+9901|Horta|38.533|-28.633|
+9904|Horta|38.533|-28.633|
+9930|Boca das Canadas,Calheta de Nesquim,Canadas,Cruz da Calheta,Fetais da Calheta,Feteira|38.416|-28.178|
+9934|Lajes do Pico|38.395|-28.252|
+9940|Baía de Canas,Prainha de Cima,Canto da Areia,Prainha de Baixo,Santa Luzia,Alto da Cruz|38.507|-28.288|
+9944|São Roque do Pico|38.516|-28.308|
+9950|Madalena,Bandeiras,Cachorro,Candelária,Biscoitos,Campo Raso|38.489|-28.488|
+9960|Assumada,Courelas,Fajã Grande,Fontinha,Ponta da Faja Grande,Quada|39.398|-31.201|
+9970|Santa Cruz das Flores,Caveira,Cedros,Miradouro,Ponta Ruiva,Casas do Concelho|39.476|-31.160|
+9980|Corvo,Cancela,Maranhão,Outeiro,Travessinha|39.675|-31.111|

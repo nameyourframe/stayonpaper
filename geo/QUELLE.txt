@@ -1,0 +1,4 @@
+Orte und Postleitzahlen: GeoNames (https://www.geonames.org/), Lizenz CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Geändert: gekürzt, je Postleitzahl zusammengefasst, Koordinaten gerundet.
+
+Places and postcodes: GeoNames, CC BY 4.0. Changes: shortened, grouped by postcode, coordinates rounded.

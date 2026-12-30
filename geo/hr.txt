@@ -1,0 +1,309 @@
+10000|Zagreb-Trnje,Zagreb-Donji Grad,Zagreb-Gornji Grad- Medveščak,Zagreb-Črnomerec,Zagreb-Podsljeme,Zagreb-Maksimir,Sljeme (Medvednica-Tomislavac)|45.831|15.980|
+10010|Zagreb-Novi Zagreb-istok,Veliko Polje,Velika Mlaka,Buzin|45.750|16.000|
+10020|Zagreb-Novi Zagreb-zapad,Botinec,Odranski Obrež,Strmec,Gornji Čehi,Mala Mlaka,Hrašće Turopoljsko,Donji Čehi,Odra|45.730|15.961|
+10040|Zagreb-Donja Dubrava,Zagreb-Gornja Dubrava|45.768|15.964|
+10090|Zagreb-Stenjevec,Zagreb-Podsused-Vrapče|45.809|15.883|
+10104|Zagreb-Trešnjevka-jug|45.793|15.946|
+10105|Zagreb-Donji Grad dio|45.793|15.946|
+10110|Zagreb-Trešnjevka-sjever|45.793|15.946|
+10135|Zagreb-Pešćenica-Žitnjak|45.793|15.946|
+10250|Ježdovec,Lučko|45.783|15.850|
+10255|Gornji Stupnik,Donji Stupnik,Stupnički Obrež|45.753|15.843|
+10257|Gornji Dragonožec,Zadvorsko,Drežnik Brezovički,Goli Breg,Desprim,Kupinečki Kraljevec,Gornji Trpuci,Hrvatski Leskovac,Grančari,Starjak|45.690|15.902|
+10290|Lužnica,Marija Magdalena,Hruševec Pušćanski,Donja Pušća,Jablanovec,Bregovljana,Dubrava Pušćanska,Gornja Pušća,Žlebec Pušćanski,Hrebine|45.910|15.778|
+10291|Prudnice,Hrastina,Oplaznik,Prigorje Brdovečko,Žlebec Gorički,Brdovec,Kraj Gornji,Celine Goričke,Trstenik,Javorje|45.892|15.739|
+10292|Rozga,Pologi,Vučilčevo,Donji Čemehovec,Donji Laduč,Gornji Laduč,Ključ Brdovečki,Lugarski Breg,Kraj Gornji,Lukavec Sutlanski|45.908|15.717|
+10295|Kupljenovo,Merenje,Hruševec Kupljenski|45.929|15.806|
+10297|Jakovlje,Pluska,Krajska Ves,Luka,Kraljev Vrh,Igrišće,Žejinci,Vadina|45.936|15.856|
+10298|Oborovo Bistransko,Novaki Bistranski,Donja Bistra,Bukovje Bistransko,Gornja Bistra,Poljanica Bistranska|45.900|15.870|
+10310|Zaklepica,Ivanić-Grad,Bešlinec,Kloštar Ivanić,Posavski Bregi,Čemernica Lonjska,Tarno,Krišci,Zelina Breška,Gornja Obreška|45.700|16.350|
+10315|Okešinec,Širinec,Konšćani,Mala Hrastilnica,Križ,Razljev,Vezišće,Velika Hrastilnica,Gornji Prnjarovec,Bunjani|45.635|16.534|
+10340|Potočec,Gornjaki,Graberšćak,Negovec,Poljanski Lug,Samoborec,Cerik,Mlaka,Žunci,Slatina|45.883|16.467|
+10342|Kunđevac,Ivančani,Pehardovac,Brezje,Zetkan,Farkaševac,Žukovec,Donji Marinkovac,Zgališće,Stari Glog|45.852|16.570|
+10360|Šimunčevec,Ivanja Reka,Dobrodol,Kućanec,Budenec,Vuger Selo,Vugrovec Gornji,Soblinec,Hrušćica,Goranec|45.852|16.127|
+10361|Trstenik Nartski,Cerje,Otok Nartski,Čista Mlaka,Sop,Drenčec,Otok Svibovski,Svibje,Struga Nartska,Novaki Nartski|45.813|16.187|
+10362|Prepuštovec,Prekvršje,Planina Donja,Paruževina,Blaguša,Kučilovina,Planina Gornja,Gajec,Vurnovec,Kašinska Sopnica|45.900|16.133|
+10363|Moravče,Glavnica Gornja,Jesenovec,Belovar,Glavnica Donja,Adamovec,Lužan|45.933|16.167|
+10370|Nart Savski,Lupoglav,Andrilovec,Štakorovec,Donja Greda,Prikraj,Velika Ostrna,Črnec Dugoselski,Tedrovec,Obedišće Ježevsko|45.756|16.198|
+10380|Hrnjanec,Marinovec Zelinski,Selnica Psarjevačka,Pretoki,Prepolno,Obrež Zelinski,Kalinje,Kladešćica,Sveti Ivan Zelina,Bukevje|45.917|16.200|
+10410|Prvonožina,Donja Lomnica,Čret Posavski,Strmec Bukevski,Cerovski Vrh,Bapča,Suša,Petina,Ribnica,Velika Gorica|45.693|16.100|
+10413|Čakanec,Opatija 37-91,Šiljakovina,Ključić Brdo,Podvornica,Mala Buna,Velika Buna,Kozjača,Pustike,Barbarići Kravarski|45.598|16.046|
+10414|Roženica,Pokupsko,Lukinić Brdo,Cerje Pokupsko,Lijevi Degoj,Opatija 1-36,Auguštanovec,Šestak Brdo,Hotnja,Zgurić Brdo|45.533|15.988|
+10430|Veliki Lipovec,Bregana,Kostanjevec Podvrški,Noršić Selo,Višnjevec Podvrški,Velika Jazbina,Slapnica,Medsave,Tisovac Žumberački,Vrbovec Samoborski|45.767|15.633|
+10431|Orešje,Brezje,Rakitje,Svetonedeljski Breg,Jagnjić Dol,Bestovje,Kerestinec,Strmec,Srebrnjak,Sveta Nedelja|45.816|15.803|
+10435|Klake,Falašćak,Podgrađe Podokićko,Dolec Podokićki,Galgovo,Drežnik Podokićki,Sveti Martin pod Okićem,Konšćica|45.756|15.715|
+10436|Kalinovica,Rakov Potok,Žitarka,Horvati|45.767|15.783|
+10450|Orešje Okićko,Rastoki,Plešivica,Čabdin,Pavlovčani,Gorica Svetojanska,Beter,Crna Mlaka,Donja Purgarija,Petkov Breg|45.688|15.652|
+10451|Dvoranci,Velika Jamnička,Lijevo Sredičko,Pisarovina,Gradec Pokupski,Bregana Pisarovinska,Lučelnica,Selsko Brdo,Bratina,Topolovec Pisarovinski|45.567|15.883|
+10454|Veliki Vrh,Kostel Pribićki,Krnežići,Drašći Vrh,Rude Pribićke,Jezernice,Careva Draga,Hrženik,Bukovica Prekriška,Kurpezova Gorica|45.714|15.476|
+20000|Dubrovnik|42.648|18.092|
+20207|Mlini,Čibača,Brašina,Mandaljena,Makoše,Donji Brgat,Gornji Brgat,Soline,Srebreno,Buići|42.623|18.207|
+20210|Zvekovica,Šilješki,Brotnice,Cavtat,Uskoplje,Duba Konavoska,Stravča,Jasenice|42.577|18.239|
+20215|Zastolje,Radovčići,Dunave,Mikulići,Lovorno,Pločice,Komaji,Drvenik,Pridvorje,Vitaljina|42.524|18.400|
+20221|Koločep|42.676|18.010|
+20222|Lopud|42.693|17.947|
+20223|Suđurađ,Šipanska Luka|42.729|17.867|
+20225|Kozarica,Babino Polje,Sobra,Ropa,Blato|42.776|17.464|
+20226|Goveđari,Maranovići,Korita,Pomena,Okuklje,Saplunara,Prožurska Luka,Prožura,Polače|42.783|17.367|
+20230|Smokovljani,Topolo,Doli,Ošlje,Točionik,Luka,Trnovica,Česvinica,Mali Ston,Boljenovići|42.865|17.771|
+20232|Gromača,Kliševo,Trnova,Mravnica,Dubravica,Podgora,Banići,Kručica,Brsečine,Majkovi|42.728|18.015|
+20235|Trsteno,Orašac,Zaton|42.715|17.977|
+20236|Čajkovići,Prijevor,Lozica,Petrovo Selo,Donje Obuljeno,Čajkovica,Sustjepan,Komolac,Mokošica,Šumet|42.670|18.116|
+20240|Oskorušno,Trpanj,Duba Pelješka,Gornja Vrućica,Donja Vrućica,Donja Banda|42.984|17.307|
+20244|Pijavičino,Potomje,Trstenik,Kuna Pelješka|42.940|17.370|
+20246|Tomislavovac,Janjina,Putniković,Sreser,Žuljana,Brijesta,Dubrava,Dančanje,Osobjava,Drače|42.864|17.522|
+20250|Podgorje,Podobuče,Lovište,Kučište,Orebić,Viganj,Nakovanj,Stanković|42.987|17.136|
+20260|Lumbarda,Korčula,Račišće,Žrnovo|42.923|17.167|
+20270|Vela Luka,Potirna|42.963|16.723|
+20271|Smokvica,Blato|42.931|16.896|
+20274|Čara,Pupnat|42.938|16.935|
+20290|Pasadur,Zaklopatica,Sušac,Uble,Glavat,Skrivena Luka,Lastovo|42.766|16.823|
+20340|Staševica,Rogotin,Komin,Banja,Šarić Struga,Peračko Blato,Desne,Baćina,Ploče,Plina Jezero|43.139|17.426|
+20350|Dobranje,Vidonje,Bijeli Vir,Badžula,Krvavac II,Dubravica,Nova Sela,Brečići,Kula Norinska,Mislina|42.984|17.698|
+20355|Buk-Vlaka,Opuzen,Duba,Duboka,Vlaka,Lovorje,Lučina,Klek,Zavala,Pižinovac|42.977|17.529|
+21000|Split,Kamen|43.509|16.439|
+21203|Zelovo,Pribude,Donji Muć,Ramljane,Sutina,Crivac,Bračević,Velika Milešina,Neorić,Gornje Ogorje|43.731|16.539|
+21204|Korušce,Dugopolje,Brštanovo,Radošić,Veliki Bročanac,Srijane,Konjsko,Prugovo,Nisko,Putišići|43.620|16.394|
+21210|Mravince,Solin,Kučine,Blaca,Vranjic|43.533|16.522|
+21212|Kaštel Sućurac|43.550|16.426|
+21214|Kaštel Gomilica,Kaštel Kambelovac,Kaštel Lukšić|43.550|16.400|
+21217|Kaštel Novi,Kaštel Štafilić,Kaštel Stari|43.550|16.333|
+21220|Seget Vranjica,Primorski Dolac,Trogir,Mastrinka,Plano,Prgomet,Trolokve,Labin,Slatine,Seget Gornji|43.510|16.187|
+21222|Najevi,Vrsine,Gustirna,Poljica,Sevid,Blizna Gornja,Vinovac,Svinca,Blizna Donja,Vinišće|43.535|16.103|
+21225|Drvenik Veliki,Drvenik Mali|43.450|16.150|
+21230|Karakašica,Suhač,Jasensko,Sinj,Radošić,Glavice,Brnaze,Turjaci,Čitluk,Lučane|43.735|16.637|
+21232|Sušci,Osoje,Sičane,Krušvar,Prisoje,Bisko,Kraj,Ercegovci|43.641|16.568|
+21233|Rumin,Zelovo,Hrvace,Zasiok,Maljkovo,Gornji Bitelić,Satrić,Potravlje,Vučipolje,Donji Bitelić|43.776|16.637|
+21236|Otišić,Podosoje,Maovice,Laktac,Vinalić,Ježević,Kosore,Vrlika,Koljane,Garjak|43.855|16.455|
+21238|Grab,Gljev,Otok,Korita,Ruda,Udovičić,Gala,Krivodol,Vrabač,Ovrlje|43.647|16.761|
+21240|Strmendolac,Budimiri,Vrpolje,Rože,Košute,Strizirep,Tijarica,Čačvina,Vinine,Jabuka|43.611|16.772|
+21250|Nova Sela,Blato na Cetini,Kučiće,Grabovac,Kreševo,Medovdolac,Podašpilje,Slime,Kostanje,Seoca|43.527|16.773|
+21256|Studenci,Cista Velika,Cista Provo,Opanci,Svib,Aržano,Dobranje,Lovreć,Ljut,Kamensko|43.531|17.031|
+21260|Glavina Gornja,Podosoje,Donji Proložac,Drum,Zmijavci,Šumet,Medvidovića Draga,Grubine,Kamenmost,Poljica|43.463|17.213|
+21270|Rašćane,Rastovac,Rašćane Gornje,Mijaca,Krstatice,Župa Srednja,Zagvozd,Slivno,Biokovsko Selo,Župa|43.342|17.173|
+21276|Vrgorac,Vlaka,Stilja,Dragljane,Umčani,Banja,Vina,Kozica,Draževitići,Kotezi|43.206|17.371|
+21292|Čisla,Gata,Ostrvica,Naklice,Tugare,Zvečanje,Srinjine,Smolonje,Dubrava|43.462|16.733|
+21300|Makarska,Tučepi,Veliko Brdo|43.297|17.018|
+21310|Čelina,Borak,Zakučac,Lokva Rogoznica,Duće,Mimice,Omiš,Stanići,Pisak,Marušići|43.411|16.742|
+21311|Podstrana,Donje Sitno,Gornje Sitno,Stobreč,Žrnovnica|43.487|16.550|
+21315|Jesenice,Dugi Rat|43.462|16.602|
+21320|Krvavica,Brela,Baška Voda,Bast,Promajna|43.326|16.987|
+21327|Gornje Igrane,Živogošće,Podgora,Drašnice,Igrane|43.235|17.157|
+21330|Drvenik,Zaostrog,Podaca,Gradac,Brist|43.156|17.248|
+21400|Mirca,Donji Humac,Škrip,Dračevica,Supetar,Sutivan,Nerežišća|43.378|16.523|
+21405|Milna,Ložišća,Bobovišća|43.327|16.451|
+21410|Dol,Postira,Splitska|43.349|16.622|
+21412|Gornji Humac,Pučišća,Pražnica|43.296|16.721|
+21420|Murvica,Bol|43.266|16.593|
+21425|Povlja,Selca,Sumartin,Novo Selo|43.334|16.840|
+21430|Nečujam,Srednje Selo,Donje Selo,Gornje Selo,Maslinica,Grohote,Stomorska,Rogač|43.385|16.328|
+21450|Zaraće,Malo Grablje,Hvar,Velo Grablje,Milna,Brusje|43.150|16.517|
+21460|Rudina,Selca kod Starog Grada,Svirče,Stari Grad,Dol,Vrbanj|43.201|16.590|
+21465|Pitve,Jelsa,Jagodna,Gromin Dolac,Sveta Nedjelja,Vrisnik,Zavala,Vrboska,Ivan Dolac,Humac|43.152|16.669|
+21469|Sućuraj,Selca kod Bogomolja,Zastražišće,Poljica,Gdinj,Bogomolje|43.125|17.186|
+21480|Plisko Polje,Podselje,Rogačić,Žena Glava,Duboka,Podhumlje,Milna,Marinje Zemlje,Rukavac,Borovik|43.072|16.329|
+21485|Oključna,Komiža,Biševo,Palagruža,Sveti Andrija|43.068|16.113|
+22000|Jadrtovac,Krapanj,Lepenica,Gaćelezi,Grebaštica,Žaborić,Mravnica,Zaton,Slivno,Bilice|43.676|15.951|
+22202|Zatoglav,Ražanj,Dvornica,Jarebinjak,Kanica,Sapina Doca,Vezac,Oglavci,Rogoznica,Kruševo|43.551|15.991|
+22211|Vodice,Tribunj,Srima|43.761|15.783|
+22213|Kašić,Čista Mala,Žažvić,Putičanje,Lađevci,Pirovac,Krković,Međare,Cicvare,Čista Velika|43.872|15.681|
+22222|Gradina,Bribir,Velika Glava,Ždrapanj,Skradinsko Polje,Dubravice,Lozovac,Ićevo,Bratiškovci,Gorice|43.767|15.983|
+22232|Zlarin|43.697|15.836|
+22233|Prvić Luka|43.726|15.801|
+22234|Prvić Šepurine|43.733|15.789|
+22235|Kaprije|43.691|15.712|
+22236|Žirje|43.657|15.653|
+22240|Dazlina,Dubrava kod Tisna,Tisno,Jezera|43.867|15.717|
+22243|Betina,Kornati,Murter|43.824|15.605|
+22300|Ervenik,Polača,Cetina,Uzdolje,Zvjerinac,Krnjeuve,Potkonje,Riđane,Štikovo,Zečevo|44.099|15.945|
+22320|Mratovo,Širitovci,Kadina Glavica,Bobodol,Gradac,Trbounje,Žitnić,Razvođe,Karalić,Čavoglave|43.959|16.043|
+22323|Unešić,Čvrljevo,Donje Vinovo,Donje Utore,Mirlović Zagora,Cera,Podumci,Brnjica,Koprno,Pokrovnik|43.741|16.190|
+23000|Zadar,Murvica Gornja,Crno,Petrčane,Briševo,Murvica,Babindub,Kožino|44.120|15.242|
+23205|Bibinje|44.073|15.284|
+23206|Gorica,Sukošan,Glavica,Debeljak|44.041|15.413|
+23210|Lišane Tinjske,Sveti Filip i Jakov,Drage,Turanj,Gornje Raštane,Donja Jagodnja,Sikovo,Vrana,Kakma,Pakoštane|44.029|15.480|
+23212|Mrljane,Kraj,Tkon,Pašman|43.950|15.367|
+23222|Zemunik Donji,Zemunik Gornji,Galovac,Smoković|44.107|15.381|
+23223|Prkos,Škabrnja,Zagrad,Nadin|44.081|15.428|
+23232|Poljica-Brig,Ninski Stanovi,Nin,Zaton,Grbe,Žerava|44.225|15.208|
+23233|Privlaka|44.267|15.133|
+23234|Vir|44.303|15.085|
+23235|Poljica,Vrsi|44.219|15.285|
+23241|Rupalj,Dračevac Ninski,Gornji Poličnik,Suhovare,Lovinac,Visočane,Poličnik|44.184|15.414|
+23242|Ždrilo,Podgradina,Islam Latinski,Slivnica,Paljuv,Posedarje,Grgurice,Vinjerac|44.209|15.473|
+23244|Starigrad,Rovanjska,Tribanj,Seline|44.296|15.439|
+23248|Jovići,Radovin,Ražanac,Ljubač,Krneza,Rtina|44.241|15.397|
+23250|Pag,Košljun,Dinjiška,Vlašići,Povljana,Gorica,Smokvica,Kolan,Miškovići,Mandre|44.445|15.057|
+23271|Dobropoljana,Ždrelac,Neviđane,Banj,Kukljica|43.992|15.318|
+23273|Ugljan,Preko,Poljana,Lukoran,Ošljak,Sutomišćica,Kali|44.131|15.103|
+23281|Zaglav,Luka,Sali,Žman|43.956|15.137|
+23283|Rava|44.022|15.067|
+23284|Mali Iž,Veli Iž|44.023|15.155|
+23286|Božava,Dragove|44.141|14.904|
+23287|Brbinj,Soline,Veli Rat,Verunić,Savar|44.072|15.000|
+23291|Zverinac,Rivanj,Sestrunj|44.164|14.917|
+23292|Zapuntel,Molat,Brgulje|44.247|14.814|
+23293|Ist|44.274|14.765|
+23294|Premuda|44.343|14.601|
+23295|Silba|44.374|14.696|
+23296|Olib|44.375|14.782|
+23312|Novigrad,Pridraga|44.184|15.554|
+23420|Korlat,Popovići,Donji Kašić,Zapužane,Donji Lepuri,Kožlovac,Gornje Biljane,Donje Ceranje,Gornje Ceranje,Šopot|44.086|15.553|
+23422|Radašinovci,Prović,Kolarina,Velim,Vukšić,Stankovci,Bila Vlaka,Crljenik,Banjevci,Pristeg|43.924|15.696|
+23440|Vranik,Kom,Gubavčevo Polje,Prljevo,Otrić,Zrmanja,Duboki Dol,Sveti Rok,Ličko Cerje,Ričice|44.278|15.923|
+23450|Komazeci,Kruševo,Nadvoda,Golubić,Donji Karin,Krupa,Jasenice,Gornji Karin,Bogatnik,Obrovac|44.120|15.836|
+31000|Sarvaš,Tvrđavica,Podravlje,Osijek,Nemetin|45.527|18.837|
+31200|Višnjevac,Petrova Slatina,Paulin Dvor,Šodolovci,Ivanovac,Ernestinovo,Koprivna,Briješće,Josipovac,Divoš|45.569|18.614|
+31207|Palača,Ada,Silaš,Korog,Tenja,Klisa,Laslovo|45.411|18.720|
+31226|Bijelo Brdo,Aljmaš,Erdut,Dalj|45.517|18.871|
+31300|Čeminac,Zmajevac,Kamenac,Tikveš,Novi Bolman,Kozjak,Topolje,Karanac,Bolman,Kneževo|45.686|18.668|
+31326|Kopačevo,Mece,Vardarac,Lug,Švajcarnica,Podunavlje,Bilje,Uglješ,Darda|45.602|18.786|
+31400|Musić,Selci Đakovački,Ovčara,Gorjani,Borojevci,Levanjska Varoš,Čenkovo,Paljevina,Forkuševci,Svetoblažje|45.290|18.173|
+31431|Čepin,Vuka,Livana,Vladislavci,Lipovac Hrastinski,Hrastin,Hrastovac,Široko Polje,Čepinski Martinci,Čokadinci|45.524|18.563|
+31500|Lipine,Donja Motičina,Ceremošnjak,Kelešinka,Lađanska,Seona,Ostrošinci,Poganovci,Topoline,Londžica|45.579|18.145|
+31511|Bokšić,Ličko Novo Selo,Krčevina,Bokšić Lug,Pribiševci,Gabrilovac,Šaptinovci,Beljevina,Našičko Novo Selo,Gazije|45.588|18.032|
+31540|Golinci,Čamagajevci,Cret Viljevski,Rakitovica,Malinovac,Sveti Đurađ,Beničanci,Blanje,Podravska Moslavina,Ivanovo|45.689|18.166|
+31550|Satnica,Cret Bizovački,Harkanovci,Cerovac,Marjančaci,Selci,Samatovci,Gorica Valpovačka,Novaki Bizovački,Ladimirevci|45.614|18.490|
+31551|Kitišanci,Marjanski Ivanovci,Marijanci,Belišće,Gat,Bistrinci,Kunišinci,Črnkovci,Veliškovci,Baranjsko Petrovo Selo|45.698|18.359|
+32000|Ludvinci,Lipovača,Grabovo (Vukovar),Borovo,Pačetin,Trpinja,Bršadin,Ćelije,Vera,Petrovci|45.403|18.827|
+32100|Karadžićevo,Podrinje,Tordinci,Marinci,Mirkovci,Mlaka Antinska,Nuštar,Vinkovci,Andrijaševci,Gaboš|45.333|18.686|
+32236|Lovas,Mohovo,Ilok,Bapska,Opatovac,Šarengrad|45.226|19.171|
+32242|Orolik,Mikluševci,Tompojevci,Novi Jankovci,Čakovci,Svinjarevci,Stari Jankovci,Berak,Slakovci,Srijemske Laze|45.215|18.985|
+32249|Tovarnik,Ilača|45.165|19.152|
+32252|Komletinci,Lipovac,Banovci,Podgrađe,Donje Novo Selo,Vinkovački Banovci,Otok,Apševci,Đeletovci,Nijemci|45.150|18.949|
+32257|Strošinci,Đurići,Gunja,Račinovci,Rajevo Selo,Drenovci,Posavski Podgajci,Vrbanja,Soljani|44.916|19.065|
+32270|Bošnjaci,Babina Greda,Županja,Štitar|45.050|18.756|
+32272|Šiškovci,Gradište,Cerna|45.199|18.647|
+32284|Vođinci,Stari Mikanovci,Đurđanci,Mrzović,Novi Mikanovci,Vrbica|45.276|18.610|
+33000|Vukosavljevica,Špišić Bukovica,Brezik,Okrugljača,Podgorje,Rit,Lukač,Rezovac,Jasenaš,Katinka|45.878|17.232|
+33405|Dinjevac,Kladare,Sedlarica,Starogradački Marof,Otrovanec,Turnašica,Velika Črešnjevica,Mala Črešnjevica,Pitomača,Stari Gradac|45.950|17.183|
+33410|Lipovac,Pčelić,Trnava Cabunska,Rušani,Žiroslavlje,Orešac,Gradina,Novi Gradac,Naudovac,Velika Trapinska|45.650|17.700|
+33515|Novo Petrovo Polje,Prekoračani,Bankovci,Krasković,Dolci,Karlovac Feričanački,Žabnjača,Breštanovci,Zokov Gaj,Obradovci|45.594|17.878|
+33520|Dobrić,Nova Bukovica,Brezik,Sekulinci,Kozice,Vraneševci,Donja Bukovica,Donje Kusonje,Bakić,Noskovci|45.600|17.600|
+34000|Nova Lipa,Markovac,Crkveni Vrhovci,Kunovci,Požega,Ozdakovci,Završje,Rasna,Klisa,Novo Zvečevo|45.361|17.615|
+34310|Kadanovci,Vrčin Dol,Knežci,Mihaljevići,Zarilac,Kalinić,Bzenica,Svilna,Lakušija,Ratkovica|45.261|17.828|
+34340|Nova Ljeskovica,Djedina Rijeka,Bjeliševac,Kutjevo,Vlatkovac,Podgorje,Ferovac,Paka,Kneževac,Stojčinovac|45.384|18.029|
+34550|Ploštine,Strižičevac,Stari Majur,Pakrac,Badljevina,Mali Banovac,Klisa,Veliki Banovac,Gornji Grahovljani,Donja Obrijež|45.483|17.117|
+34551|Antunovac,Gaj,Brekinska,Marino Selo,Bujavica,Subocka,Bjelanovac,Poljana,Livađani,Brezine|45.457|17.045|
+35000|Tomica,Donja Vrba,Glogovica,Brodski Zdenci,Kaniža,Rastušje,Donji Slatinik,Brodski Varoš,Dubovik,Stupnički Kuti|45.196|18.043|
+35212|Trnjani,Trnjanski Kuti,Bicko Selo,Garčin,Poljanci,Selna,Korduševci,Vrhovina,Šušnjevci,Klokočevik|45.188|18.142|
+35214|Sredanci,Sapci,Stružani,Prnjavor,Donji Andrijevci,Vrpolje,Zoljani,Velika Kopanica,Kupina,Divoševci|45.155|18.285|
+35220|Kruševica,Slavonski Šamac|45.078|18.483|
+35222|Sikirevci,Gundinci,Beravci,Jaruge|45.109|18.464|
+35250|Pričac,Oriovac,Slavonski Kobaš,Kujnik,Živike,Radovanje,Bečic,Lužani,Ciglenik,Malino|45.136|17.674|
+35252|Stari Slatinik,Brđani,Lovčić,Grgurevići,Gornji Andrijevci,Krajačići,Jakačina Mala,Završje,Ravan,Sibinj|45.179|17.847|
+35400|Davor,Giletinci,Mašić,Šagovina Cernička,Medari,Dolina,Prvča,Donji Bogićevci,Gorice,Nova Gradiška|45.115|17.516|
+35410|Siče,Gornji Lipovac,Bili Brig,Batrina,Donji Lipovac,Srednji Lipovac,Pavlovci,Dragovci,Nova Kapela,Seoce|45.161|17.621|
+35420|Gornji Crnogovci,Komarnica,Laze,Vrbova,Bodovaljci,Tisovac,Oštri Vrh,Staro Petrovo Selo,Gunjavci,Vladisovo|45.214|17.492|
+35430|Ratkovac,Trnava,Bodegraj,Bobare,Cage,Žuberkovac,Okučani,Gređani,Donji Varoš,Donji Rogolji|45.262|17.217|
+40000|Totovec,Celine,Dragoslavec,Dragoslavec Selo,Frkanovec,Parag,Mali Mihaljevec,Knezovec,Piškorovec,Pretetinec|46.340|16.442|
+40313|Banfi,Praporčan,Vrhovljan,Čestijanec,Leskovec,Gradiščak,Bukovec,Štrigova,Železna Gora,Jurovčak|46.496|16.351|
+40315|Vratišinec,Gornji Kraljevec,Peklenica,Štrukovec,Križovec,Mursko Središće,Ferketinec,Miklavec|46.478|16.458|
+40320|Donji Hrašćan,Palinovec,Donji Kraljevec,Hodošan,Donji Mihaljevec,Kotoriba,Goričan,Sveta Marija,Donja Dubrava,Donji Vidovec|46.412|16.625|
+40323|Hemuševec,Sveti Križ,Sveti Juraj u Trnju,Cirkovljan,Donji Pustakovec,Čehovec,Otok,Čukovec,Draškovec,Oporovec|46.354|16.671|
+42000|Gojanec,Budislavec,Poljana Biškupečka,Kućan Marof,Gornji Kućan,Vidovec,Varaždin,Donji Kućan,Jalkovec,Zamlača|46.288|16.303|
+42202|Jalžabet,Štefanec,Trnovec,Leštakovec,Novakovec,Bartolovec,Kelemen,Žabnik,Zamlaka,Pihovec|46.261|16.475|
+42204|Kaštelanec,Jakopovec,Križanec,Turčin,Krušljevec,Žigrovec,Črešnjevo,Beletinec,Sveti Ilija,Varaždin Breg|46.252|16.423|
+42208|Mali Lovrečan,Križovljan Radovečki,Malo Gradišće,Natkrižovljan,Veliki Lovrečan,Otok Virje,Jarki,Radovec Polje,Babinec,Gornje Vratno|46.367|16.083|
+42220|Rakovec,Jarek Bisaški,Oštrice,Visoko,Ljubelj,Čanjevo,Podvorec,Borenec,Gornje Makojišće,Đurinovec|46.128|16.315|
+42223|Boričevec Toplički,Lovrentovec,Varaždinske Toplice,Jarki Horvatićevi,Drenovec,Leskovec Toplički,Hrastovec Toplički,Gornja Poljana,Martinkovec,Jalševec Svibovečki|46.213|16.463|
+42230|Martinić,Martijanec,Mali Bukovec,Sudovčina,Vrbanovec,Luka Ludbreška,Priles,Sigetec Ludbreški,Veliki Bukovec,Sveti Petar|46.246|16.707|
+42240|Radovan,Vuglovec,Lovrečan,Rijeka Voćanska,Vukovoj,Tužno,Cerje Tužno,Goranec,Ivanečko Naselje,Ivanečki Vrhovec|46.245|16.153|
+42243|Maruševec,Goruševnjak,Pešćenica Vinička,Čalinec,Vinica Breg,Selnik,Vinica,Biljevec,Brodarovec,Donje Vratno (Petrijanec)|46.289|16.183|
+42250|Pleš,Crkovec,Zlogonje,Šinkovica Šaška,Gornja Višnjica,Šinkovica Bednjanska,Donja Višnjica,Sveti Josip,Šaša,Rinkovec|46.249|15.959|
+43000|Vrbica,Bjelovar,Kolarevo Selo,Malo Trojstvo,Samarica,Podgorci,Rajić,Prgomelje,Šandrovac,Donji Mosti|45.950|16.983|
+43240|Dapci,Marčani,Donji Lipovčani,Blatnica,Donji Miklouš,Čazma,Starine,Bosiljevo,Milaševac,Gornja Šušnjara|45.760|16.645|
+43270|Sasovac,Nevinac,Donja Kovačica,Orlovac,Topolovica,Međurača,Mala Pisanica,Ribnjačka,Babinac,Drljanovac|45.769|16.929|
+43280|Novo Selo Garešničko,Uljanički Brijeg,Hercegovac,Ilovski Klokočevac,Šimljanik,Hrastovac,Zdenčac,Nova Ploščica,Uljanik,Mala Bršljanica|45.615|16.932|
+43290|Lončarica,Velika Dapčevica,Veliki Zdenci,Turčević Polje,Mala Jasenovača,Munije,Velika Jasenovača,Gornja Rašenica,Rastovac,Mala Barna|45.755|17.307|
+43500|Donji Daruvar,Batinjani,Donji Borki,Nova Krivaja,Daruvarski Brestovac,Kip,Drlež,Pakrani,Veliki Bastaji,Šibovac|45.614|17.231|
+44000|Budaševo,Sisak,Desno Željezno,Lijeva Luka,Stari Brod,Lijevo Trebarjevo,Pokupsko Vratečko,Palanjek,Strelečko,Martinska Ves|45.475|16.437|
+44010|Novo Pračno,Madžari,Novo Selo,Klobučak,Donje Komarevo,Gornje Komarevo,Letovanci,Crnac,Staro Selo,Blinjski Kut|45.396|16.416|
+44210|Donji Hrastovac,Radonja Luka,Pobrđani,Kostreši Šaški,Bestrma,Gornja Letina,Slovinci,Sjeverovac,Brđani Kosa,Bobovac|45.327|16.565|
+44250|Žažina,Mačkovo Selo,Križ Hrastovački,Nebojan,Jabukovac,Brest Pokupski,Pešćenica,Vratečko,Donja Bačuga,Petrovec|45.504|16.243|
+44317|Okoli,Gornja Gračenica,Vidrenjak,Ludinica,Velika Ludina,Donja Vlahinička,Stružec,Potok,Podbrđe,Mustafina Klada|45.592|16.523|
+44320|Mišinka,Krajiška Kutinica,Kutinica,Mikleuška,Selište,Brinjani,Zbjegovača,Čaire,Ciglenica,Repušnica|45.491|16.822|
+44330|Kraljeva Velika,Jasenovac,Drenov Bok,Rajčići,Tanac,Bročice,Puska,Plesmo,Borovac,Trebež|45.392|16.847|
+44400|Gornje Taborište,Skela,Majske Poljane,Donji Klasnić,Ravno Rašće,Brestik,Vlahović,Brubno,Majski Trtnik,Bijele Vode|45.425|16.008|
+44410|Dugo Selo Lasinjsko,Trepča,Kozarac,Brnjavac,Crevarska Strana,Šljivovac,Gornja Trstenica,Gornja Čemernica,Podgorje,Golinja|45.481|15.881|
+44430|Kostrići,Majur,Rosulje,Kostreši Bjelovački,Malo Krčevo,Gornji Hrastovac,Gornji Cerovljani,Stubalj,Hrvatska Dubica,Umetić|45.257|16.558|
+44440|Unčani,Komora,Grabovica,Ostojići,Gage,Struga Banska,Kosna,Gornja Stupnica,Volinja,Javornik|45.128|16.410|
+47000|Ivančići Pokupski,Sračak,Donji Sjeničak,Kablar,Brežani,Ivanković Selo,Koritinja,Udbinja,Lipje,Popović Brdo|45.506|15.558|
+47220|Mala Crkvina,Mlakovac,Kupljensko,Velika Crkvina,Gornji Budački,Koranski Brijeg,Brdo Utinjsko,Vojišnica,Gornji Skrad,Krivaja Vojnićka|45.280|15.687|
+47240|Nova Kršlja,Gornji Lađevac,Glinice,Arapovac,Lumbardenik,Marindolsko Brdo,Kuk,Cvitović,Gojkovac,Stojmerić|45.001|15.739|
+47250|Gornji Poloj,Petrakovo Brdo,Pećurkovo Brdo,Mrežnički Novaki,Radočaji,Podvožić,Točak Perjasički,Gornji Zvečaj,Srednji Poloj,Fratrovci|45.267|15.467|
+47280|Brašljevica,Brlog Ozaljski,Mali Vrh Kamanjski,Bratovanci,Goršćaki Ozaljski,Grandić Breg,Belinsko Selo,Boševci,Donji Oštri Vrh Ozaljski,Dvorišće Ozaljsko|45.639|15.404|
+47300|Međeđak,Istočni Trojvrh,Gerovo Tounjsko,Lička Jesenica,Hreljin Ogulinski,Skradnik,Zdenac,Begovac,Gornje Dubrave,Trošmarija|45.180|15.318|
+48000|Mala Rijeka,Herešin,Kunovec Breg,Rijeka Koprivnička,Koprivnički Ivanec,Veliki Botinovac,Mali Poganac,Paunovac,Koprivnički Bregi,Veliki Poganac|46.142|16.737|
+48214|Cepidlak,Brezovljani,Trema,Sveti Petar Čvrstec,Predavec Križevački,Hrsovo,Cirkvena,Markovac Križevački,Kuštani,Brdo Cirkvensko|45.974|16.691|
+48260|Piškovec,Orehovec,Majurec,Pofuki,Borje,Kalnik,Kostanjevec Riječki,Lemeš,Pavlovec Ravenski,Guščerovec|46.053|16.501|
+48316|Antolovec,Peteranec,Drnje,Kutnjak,Mali Otok,Đelekovec,Hlebine,Selnica Podravska,Komatnica,Zablatje|46.269|16.772|
+48331|Ždala,Gola,Gotalovo,Novačka,Otočka|46.167|17.145|
+48350|Plavšinac,Molve,Srdinac,Brodić,Budrovac,Čingi-Lingi,Čepelovac,Virje,Grkine,Severovci|46.093|16.916|
+49000|Bregi Radobojski,Mala Pačetina,Pretkovec,Vidovec Krapinski,Vidovec Petrovski,Gredenec,Mihaljekov Jarek,Radoboj,Krapina,Lazi Krapinski|46.133|15.900|
+49210|Mrzlo Polje,Martinišće,Repovec,Pavlovec Zabočki,Bregi Zabočki,Strmec,Hum Zabočki,Bračak,Lug Zabočki,Vižovlje|46.014|15.866|
+49216|Stara Ves Košnička,Grohot,Jelenjak,Klanječno,Škalić Zagorski,Turnišće Desinićko,Ivanić Košnički,Turnovo,Šimunci,Velika Horvatska|46.123|15.684|
+49217|Klupci,Slivonja Jarek,Čret,Klokovec,Maturovec,Gregurovec,Hršak Breg,Jasenovac Zagorski,Selno,Vrtnjakovec|46.083|15.827|
+49218|Marinec,Pavlovec Pregradski,Bregi Kostelski,Bušin,Cigrovec,Gorjakovo,Gornja Plemenšćina,Benkovo,Stipernica,Sopot|46.166|15.744|
+49221|Lug Poznanovečki,Kebel,Lug Orehovički,Zadravec,Brestovec Orehovički,Križanče,Grabe,Židovinjak,Belovar Zlatarski,Veliki Komor 150-159|46.058|15.994|
+49223|Galovec Začretski,Mirkovec,Završje Začretsko,Dukovec,Brezova,Sekirišće,Kotarice,Vrankovec,Donja Pačetina,Štrucljevo|46.074|15.908|
+49225|Ravninsko,Koprivnica Zagorska,Donji Macelj,Lužani Zagorski,Đurmanec,Goričanovec,Gornji Macelj,Hlevnica,Prigorje,Hromec|46.200|15.830|
+49231|Druškovec Gora,Druškovec Humski,Grletinec,Brezno Gora,Lastine,Poredje,Rusnica,Hum na Sutli,Zalug,Klenovec Humski|46.203|15.686|
+49240|Hum Stubički,Strmec Stubički,Pila,Repićevo Selo,Dobri Zdenci,Orehova Gorica,Modrovec,Gusakovec,Jakšinec,Karivaroš|46.007|16.089|
+49243|Oroslavje,Stubička Slatina,Krušljevo Selo,Mokrice,Andraševec|45.997|15.915|
+49246|Globočec,Selnica,Veleškovec,Podgrađe,Hum Bistrički,Zlatar-Bistrica,Poljanica Bistrička,Ervenik Zlatarski 1-5 i 37-118,Laz Stubički,Opasanjek|46.011|16.095|
+49250|Donja Batina 1-215,Stari Golubovec,Petruševec,Vojnovec Loborski,Martinšćina,Donja Selnica,Juranšćina,Završje Belečko,Mali Bukovec,Veliki Bukovec|46.121|16.081|
+49252|Velika Veternička,Sutinske Toplice,Kuzminec,Novi Golubovec,Gora Veternička,Veternica,Očura,Frkuljevec Mihovljanski,Gregurovec,Mihovljan|46.141|16.020|
+49282|Kosovečko,Krapina Selo,Galovec,Maretić,Gornja Konjščina,Konjščina,Donja Batina 217-258,Donja Konjščina,Bočaki,Bočadir|46.067|16.180|
+49284|Gornjaki,Prepuštovec,Pokojec,Pomperovec,Sveti Križ,Trgovišće,Jarek Habekov,Marigutić,Donji Kraljevec,Gornji Kraljevec|46.120|16.191|
+49290|Bratovski Vrh,Kumrovec,Trsteno,Movrač,Novi Dvori Klanječki,Kladnik,Glogovec Zagorski,Kačkovec,Tuheljske Toplice,Kapelski Vrh|46.053|15.713|
+51000|Rijeka,Kostrena|45.327|14.442|
+51211|Male Mune,Matulji,Rukavac,Pobri,Mali Brgud,Brešca,Brdce,Bregi,Kućeli,Veli Brgud|45.456|14.164|
+51215|Kastav|45.375|14.349|
+51216|Mladenići,Marinići,Sroki,Viškovo,Marčelji,Kosi,Saršoni|45.379|14.389|
+51217|Škalnica,Klana,Lisac,Studena,Breza|45.444|14.337|
+51218|Lukeži,Buzdohanj,Mavrinci,Baštijani,Lopača,Podkilavac,Brnelići,Grobnik,Drastin,Čavle|45.380|14.452|
+51224|Plosna,Krasica,Ponikve,Kukuljanovo,Škrljevo|45.347|14.544|
+51226|Praputnjak,Hreljin|45.299|14.574|
+51250|Bile,Novi Vinodolski,Gornji Zagon,Klenovica,Donji Zagon,Crno,Krmpotske Vodice,Breze,Bater,Zabukovac|45.065|14.894|
+51260|Dramalj,Crikvenica,Grižane-Belgrad,Jadranovo,Selce,Tribalj|45.193|14.668|
+51262|Drivenik,Bakarac,Križišće,Bakar,Bakar (Rijeka),Mali Dol,Veli Dol,Šmrika,Kraljevica|45.240|14.651|
+51280|Supetarska Draga,Palit,Banjol,Mundanije,Kampor,Rab,Lopar,Barbat na Rabu|44.797|14.725|
+51300|Belo Selo,Planina Skradska,Homer,Zlobin,Kočičin,Brezje Dobransko,Požar,Belski Ravan,Turke,Veliko Selce|45.329|14.739|
+51306|Mali Lug,Mandli,Vode,Prhutova Draga,Selo,Ravnice,Vrhovci,Gerovski Kraj,Gorači,Ferbežari|45.529|14.658|
+51326|Matići,Gomirje,Nove Hiže,Liplje,Šimatovo,Vrbovsko,Razdrto,Tići,Podgorani,Lokvica|45.426|15.084|
+51410|Ika,Mala Učka (Mošćenička Draga),Opatija,Vela Učka,Ičići,Mala Učka (Opatija),Poljane,Veprinac|45.304|14.282|
+51415|Lovran,Liganj,Dobreć,Oprič,Tuliševica,Lovranska Draga,Medveja|45.292|14.274|
+51417|Martina,Brseč,Kraj,Sveti Anton,Golovik,Sučići,Mošćenička Draga,Sveta Jelena,Grabrova,Kalac|45.189|14.225|
+51500|Brusići,Lakmartin,Risika,Brzac,Garica,Skrbčići,Krk,Žgaljići,Kornić,Poljica|45.065|14.514|
+51511|Malinska,Milčetići,Soline,Klanice,Županje,Dobrinj,Njivice,Strilčići,Barušići,Bogovići|45.124|14.528|
+51523|Draga Bašćanska,Batomalj,Jurandvor,Baška|44.998|14.713|
+51550|Nerezine,Vele Srakane,Male Srakane,Belej,Ćunski,Sveti Jakov,Ustrine,Osor,Punta Križa,Veli Lošinj|44.657|14.393|
+51552|Ilovik|44.460|14.545|
+51556|Grmov,Vidovići,Martinšćica,Stivan,Miholašćica|44.813|14.364|
+51557|Cres,Loznati,Vodice,Stanić,Filozići,Važminež,Orlec,Sveti Petar,Porozina,Predošćica|44.961|14.412|
+51561|Susak|44.510|14.303|
+51562|Unije|44.635|14.248|
+52000|Duričići,Gologorički Dol,Pazin,Muntrilj,Jakačići,Tinjan,Kringa,Kršikla,Mandalenčići,Heki|45.262|13.934|
+52100|Ližnjan - Lisignano,Valbandon,Šišan - Sissano,Fažana - Fasana,Jadreški - Giadreschi,Pomer,Pješčana uvala,Muntić - Monticchio,Medulin,Vodnjan - Dignano|44.877|13.883|
+52207|Koromani,Grandići,Peruški,Marčana,Orbanići,Rojnići,Barban,Vadreš,Prhati,Šajini|45.096|13.996|
+52210|Golaš,Rovinjsko Selo,Rovinj - Rovigno,Krmed,Bale - Valle|45.081|13.769|
+52220|Štrmac,Rabac,Veli Turini,Frančići,Skvaranska,Zagorje,Labin,Brovinje,Trget,Drenje|45.118|14.130|
+52333|Purgarija Čepić,Krbune,Kožljak,Polje Čepić,Nova Vas,Šušnjevica,Zatka Čepić,Zankovci,Lanišće,Zajci|45.233|14.126|
+52341|Matohanci,Marići,Debeljuhi,Juršići,Sošići,Matijaši,Kurili,Orbanići,Šivati,Režanci|45.112|13.759|
+52420|Semić,Sovinjak,Erkovčići,Škuljari,Kajini,Kosoriga,Buzet,Pračana,Rimnjak,Selca|45.369|14.111|
+52424|Bartolići,Novaki Motovunski,Krti,Škropeti,Kaldir - Caldier,Livade - Levade,Ipši - Ipsi,Rakotule,Golubići - Golobici,Zamaski Dol|45.357|13.868|
+52440|Radići,Rogovići,Ribarići,Dekovići,Cerjani,Čuki,Cvitani,Danci,Deklići,Čehići|45.230|13.719|
+52460|Sveta Lucija - S. Lucia,Oprtalj - Portole,Kaštel - Castelvenere,Oskoruš - Oscurus,Zrenj - Stridone (Sdregna),Brič - Briz,Gamboci - Gambozzi,Sveti Ivan - S. Giovanni,Krasica - Crassiza,Bibali - Bibali|45.401|13.719|
+52466|Antenal - Antenal,Dajla - Daila,Karigador -Carigador,Mareda - Mareda,Brtonigla - Verteneglio,Novigrad - Cittanova,Nova Vas - Villanova,Bužinija - Businia,Fiorini - Fiorini|45.316|13.590|
+52470|Zambratija - Zambrattia,Finida - Finida,Vilanija - Villania,Bašanija - Bassania,Babići - Babici,Seget - Seghetto,Umag - Umago,Savudrija - Salvore,Radini - Radini,Čepljani - Ceppiani|45.474|13.514|
+53000|Rastoka,Debelo Brdo I,Debelo Brdo II,Donje Pazarište,Bilaj,Lički Ribnik,Barlete,Žabica,Klanac,Ostrvica|44.598|15.286|
+53202|Perušić,Bakovac Kosinjski,Konjsko Brdo,Kosa Janjačka,Mlakva,Donji Kosinj,Klenovac,Kaluđerovac,Studenci,Gornji Kosinj|44.649|15.383|
+53220|Drenov Klanac,Turjanski,Otočac,Krasno,Glavace,Prozor,Gorići,Doljani,Podum,Ramljani|44.940|15.190|
+53230|Plitvički Ljeskovac,Korenica,Plitvička Jezera,Novo Selo Koreničko,Zaklopača,Ponor Korenički,Bunić,Jezerce,Šalamunić,Poljanak|44.845|15.603|
+53234|Komić,Srednja Gora,Mutilić,Breštane,Gornja Ploča,Poljice,Podlapača,Čojluk,Tolić,Krbava|44.456|15.727|
+53250|Zaklopac,Doljani,Kupirovo,Gornji Lapac,Birovača,Donji Lapac,Begluci,Brotnja,Gajine,Nebljusi|44.574|15.986|
+53260|Vodoteč,Brinje,Lipice,Stajnica,Vratnik,Rapain Klanac,Melnice,Vrzići,Žuta Lokva,Križ Kamenica|45.050|15.100|
+53270|Alan,Senjska Draga,Senj,Velike Brisnice,Sveti Juraj,Stinica,Pijavica,Klada,Veljun Primorski,Volarice|45.069|14.933|
+53288|Kućišta Cesarička,Staništa,Barić Draga,Konjsko,Ravni Dabar,Lukovo Šugarje,Cesarica,Crni Dabar,Ledenik Cesarički,Došen Dabar|44.552|15.095|
+53291|Kustići,Potočnica,Novalja,Caska,Lun,Kolanjski Gajac,Zubovići,Vidalići,Jakišnica,Stara Novalja|44.531|14.967|

@@ -1,0 +1,59 @@
+/* StayOnPaper – Ort, öffentliche Nummern und Umgebung.
+   Orte und Postleitzahlen: GeoNames, CC BY 4.0. Umgebung: © OpenStreetMap-Mitwirkende, ODbL, abgefragt über overpass.private.coffee.
+   Regeln des Dienstes: eine Anfrage je Knopfdruck, nie von selbst wiederholen, nach einer Absage warten, keine persönlichen Angaben senden. */
+(function (W) {
+  'use strict';
+  const LAENDER = 'DE AT CH LI LU FR BE NL IT ES PT DK SE NO FI PL CZ SK HU SI HR GB IE US CA AU NZ'.split(' ');
+  // ---------- Öffentliche Nummern: [Kennung, Nummer], Beschriftung in vier Sprachen über worte.num
+  const GIFT = { BE: '030 19240', BB: '030 19240', NW: '0228 19240', MV: '0361 730730', SN: '0361 730730', ST: '0361 730730', TH: '0361 730730', BW: '0761 19240', HB: '0551 19240', HH: '0551 19240', NI: '0551 19240', SH: '0551 19240', RP: '06131 19240', HE: '06131 19240', SL: '06131 19240', BY: '089 19240' };
+  const NUM = { DE: [['notruf', '112'], ['polizei', '110'], ['arzt', '116117'], ['apotheke', '0800 0022833'], ['gift', GIFT]], AT: [['notruf', '112'], ['polizei', '133'], ['rettung', '144'], ['feuer', '122'], ['arztnur', '141'], ['gesund', '1450'], ['gift', '01 4064343'], ['berg', '140']], CH: [['notruf', '112'], ['polizei', '117'], ['rettung', '144'], ['feuer', '118'], ['gift', '145'], ['luft', '1414']], FR: [['notruf', '112'], ['rettung', '15'], ['polizei', '17'], ['feuer', '18']], IT: [['notruf', '112'], ['rettung', '118'], ['feuer', '115']], NO: [['polizei', '112'], ['feuer', '110'], ['rettung', '113']], GB: [['notruf', '999'], ['arztnur', '111']], US: [['notruf', '911'], ['gift', '1-800-222-1222']], CA: [['notruf', '911']], AU: [['notruf', '000'], ['gift', '13 11 26']], NZ: [['notruf', '111']] };
+  const HAUPT = { GB: '999', US: '911', CA: '911', AU: '000', NZ: '111' };
+  const haupt = l => HAUPT[l] || '112';
+  const nummern = (l, bl) => (NUM[l] || [['notruf', '112']]).map(([k, n]) => [k, typeof n === 'string' ? n : n[bl] || '']).filter(q => q[1] && !(q[0] === 'notruf' && q[1] === haupt(l)));
+
+  // ---------- Orte
+  const glatt = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').replace(/\b(sankt|saint|sainte|ste)\b/g, 'st').trim();
+  const orte = {}; const lade = (l, holen) => orte[l] || (orte[l] = holen('geo/' + l.toLowerCase() + '.txt').then(t => t.split('\n').map(z => { const [c, n, a, o, s] = z.split('|'); return { c, n: n.split(','), la: +a, lo: +o, bl: s || '' }; })).catch(e => { delete orte[l]; throw e; }));
+  // „57586 Weitefeld“, „Weitefeld“ oder „57586“: erst Postleitzahl, dann Name am Anfang, dann irgendwo
+  const suche = (liste, t, n = 8) => { const m = String(t).trim(); if (m.length < 2) return []; const q = glatt(m), w = q.split(' '), code = /\d/.test(w[0]) ? w[0] : '', name = (code ? w.slice(1) : w).join(' '), aus = [], da = new Set(); const rein = (e, o, r) => { const k = e.c + o; if (!da.has(k)) { da.add(k); aus.push({ c: e.c, ort: o, la: e.la, lo: e.lo, bl: e.bl, r }); } };
+    for (const e of liste) { const ec = glatt(e.c).replace(/ /g, ''); if (code && !ec.startsWith(code.replace(/ /g, ''))) { if (!(name === '' && w.length === 1)) continue; if (!ec.startsWith(code)) continue; } for (const o of e.n) { if (!name) { rein(e, o, ec === code ? 0 : 1); continue; } const g = glatt(o); if (g === name) rein(e, o, 0); else if (g.startsWith(name)) rein(e, o, 1); else if (name.length > 3 && g.includes(name)) rein(e, o, 2); } if (aus.length > 400) break; }
+    return aus.sort((a, b) => a.r - b.r || a.ort.length - b.ort.length || (a.c < b.c ? -1 : 1)).slice(0, n); };
+
+  // ---------- Umgebung: Gruppen, Abfrage, Auswertung
+  const GRUPPEN = ['info', 'essen', 'ausflug', 'denkmal', 'kultur', 'baden', 'sport', 'einkauf', 'tanken', 'laden', 'gesund'];
+  const ESSEN = 'restaurant|cafe|pub|bar|biergarten|fast_food|ice_cream';
+  const anfrage = (la, lo, km) => { const r = Math.min(30, Math.max(1, km)) * 1000, a = q => `(around:${q},${(+la).toFixed(3)},${(+lo).toFixed(3)})`, R = a(r), nah = a(Math.round(Math.min(r, Math.max(1000, r / 5)))), aus = n => `out center qt ${n};`;
+    return `[out:json][timeout:25];nwr${R}[tourism=information][information~"^(office|visitor_centre)$"];${aus(20)}` +
+      `nwr${nah}[amenity~"^(${ESSEN})$"][name];${aus(120)}nwr${R}[amenity~"^(${ESSEN})$"][name];${aus(160)}` +
+      `nwr${R}[tourism~"^(attraction|viewpoint|zoo|theme_park|aquarium)$"][name];${aus(90)}nwr${R}[natural~"^(cave_entrance|waterfall)$"][name];${aus(20)}nwr${R}[man_made=tower]["tower:type"=observation];${aus(20)}` +
+      `nwr${R}[historic~"^(castle|monument|ruins|fort|city_gate|archaeological_site|manor|monastery|memorial)$"][name][memorial!~"stolperstein|plaque"];${aus(90)}` +
+      `nwr${R}[tourism~"^(museum|gallery)$"][name];${aus(40)}nwr${R}[amenity~"^(cinema|theatre)$"][name];${aus(30)}` +
+      `nwr${R}[leisure~"^(water_park|bathing_place|swimming_area)$"];${aus(30)}nwr${R}[leisure=sports_centre][sport~"swimming"];${aus(20)}nwr${R}[leisure=swimming_pool][name][access!=private];${aus(20)}nwr${R}[natural=beach][name];${aus(20)}` +
+      `nwr${R}[leisure=miniature_golf];${aus(20)}nwr${R}[leisure~"^(pitch|sports_centre)$"][sport~"tennis|soccer"][access!=private];${aus(90)}nwr${R}[leisure~"^(golf_course|bowling_alley)$"][name];${aus(20)}` +
+      `nwr${nah}[shop~"^(supermarket|bakery|farm)$"][name];${aus(50)}nwr${R}[shop~"^(supermarket|bakery|farm)$"][name];${aus(60)}nwr${R}[amenity=fuel];${aus(40)}nwr${nah}[amenity=charging_station][access!=private];${aus(50)}nwr${R}[amenity=charging_station][access!=private];${aus(60)}` +
+      `nwr${R}[amenity~"^(pharmacy|hospital)$"][name];${aus(40)}nwr${R}[amenity=doctors][name];${aus(60)}`; };
+  // Merkmale eines Eintrags → Gruppe und Art
+  const art = t => { const s = String(t.sport || '');
+    if (t.tourism === 'information') return ['info', 'info']; if (/^(restaurant|cafe|pub|bar|biergarten|fast_food|ice_cream)$/.test(t.amenity || '')) return ['essen', t.amenity];
+    if (t.leisure === 'miniature_golf') return ['sport', 'minigolf']; if (t.leisure === 'golf_course') return ['sport', 'golf']; if (t.leisure === 'bowling_alley') return ['sport', 'bowling']; if (t.leisure === 'water_park' || t.leisure === 'swimming_pool' || (t.leisure === 'sports_centre' && /swimming/.test(s))) return ['baden', 'bad']; if (/^(bathing_place|swimming_area)$/.test(t.leisure || '') || t.natural === 'beach') return ['baden', 'strand']; if (/^(pitch|sports_centre)$/.test(t.leisure || '') && /tennis/.test(s) && !/table_tennis/.test(s)) return ['sport', 'tennis']; if (/^(pitch|sports_centre)$/.test(t.leisure || '') && /soccer/.test(s)) return ['sport', 'fussball'];
+    if (t.tourism === 'museum') return ['kultur', 'museum']; if (t.tourism === 'gallery') return ['kultur', 'galerie']; if (t.amenity === 'cinema') return ['kultur', 'kino']; if (t.amenity === 'theatre') return ['kultur', 'theater'];
+    if (t.historic === 'castle' || t.historic === 'manor' || t.historic === 'fort') return ['denkmal', 'burg']; if (t.historic === 'ruins') return ['denkmal', 'ruine']; if (t.historic === 'monastery') return ['denkmal', 'kloster']; if (/^(monument|city_gate|archaeological_site|memorial)$/.test(t.historic || '')) return /stolperstein|plaque/.test(t.memorial || '') ? null : ['denkmal', 'denkmal'];
+    if (t.tourism === 'viewpoint') return ['ausflug', 'aussicht']; if (t.man_made === 'tower') return ['ausflug', 'turm']; if (t.tourism === 'zoo' || t.tourism === 'aquarium') return ['ausflug', 'zoo']; if (t.tourism === 'theme_park') return ['ausflug', 'park']; if (t.natural === 'cave_entrance') return ['ausflug', 'hoehle']; if (t.natural === 'waterfall') return ['ausflug', 'wasserfall']; if (t.tourism === 'attraction') return ['ausflug', 'ziel'];
+    if (t.shop === 'supermarket') return ['einkauf', 'supermarkt']; if (t.shop === 'bakery') return ['einkauf', 'baecker']; if (t.shop === 'farm') return ['einkauf', 'hofladen']; if (t.amenity === 'fuel') return ['tanken', 'tanken']; if (t.amenity === 'charging_station') return ['laden', 'laden'];
+    if (t.amenity === 'pharmacy') return ['gesund', 'apotheke']; if (t.amenity === 'hospital') return ['gesund', 'klinik']; if (t.amenity === 'doctors') return ['gesund', /paediatrics/.test(t['healthcare:speciality'] || '') ? 'kinderarzt' : 'arzt']; return null; };
+  const sauber = (t, n) => String(t || '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n), ersteNr = t => sauber(String(t || '').split(/[;,]/)[0], 30);
+  const weg = (km, l) => { if (km < 1) return { de: 'unter 1 km', en: 'under 1 km', es: 'menos de 1 km', fr: 'moins de 1 km' }[l]; const s = km < 10 ? (Math.round(km * 2) / 2).toString() : Math.round(km).toString(); return (l === 'en' ? s : s.replace('.', ',')) + ' km'; };
+  // Antwort des Dienstes → { gruppe: [{ id, name, zeile, km, art }] }, nächste zuerst. ort: Name des eigenen Ortes, l: Sprache, w: Wörter { typ, kueche }
+  const lies = (json, la, lo, ort, l, w) => { const g = Object.fromEntries(GRUPPEN.map(k => [k, []])), da = new Set(), ab = W.REGION.abstand, L = json && Array.isArray(json.elements) ? json.elements : [];
+    for (const e of L) { const t = e && e.tags; if (!t) continue; const id = String(e.type).charAt(0) + e.id; if (da.has(id)) continue; const z = art(t); if (!z) continue; const a = e.lat ?? (e.center && e.center.lat), o = e.lon ?? (e.center && e.center.lon); if (typeof a !== 'number' || typeof o !== 'number') continue; da.add(id); const km = ab(la, lo, a, o), typ = w.typ[z[1]], name = sauber(t.name || t.brand || t.operator, 60) || typ; if (!name) continue;
+      const str = sauber([t['addr:street'] || t['addr:place'], t['addr:housenumber']].filter(Boolean).join(' '), 60), stadt = sauber(t['addr:city'], 40), k = z[0] === 'essen' && t.cuisine ? w.kueche[String(t.cuisine).split(/[;,]/)[0].trim()] : '';
+      const teile = [name === typ ? '' : k ? `${typ} (${k})` : typ, str, stadt && glatt(stadt) !== glatt(ort) ? stadt : '', z[0] === 'laden' || z[0] === 'sport' ? '' : ersteNr(t.phone || t['contact:phone']), weg(km, l)].filter(Boolean);
+      g[z[0]].push({ id, name, art: z[1], km, a, o, zeile: `${name.replace(/:\s/g, ' ')}: ${teile.join(', ')}` }); }
+    for (const k of GRUPPEN) { const l1 = g[k].sort((a, b) => a.km - b.km), aus = []; for (const e of l1) { // gleiche Einträge dicht beieinander nur einmal, etwa zwei Tennisplätze nebeneinander
+        if (aus.some(q => q.name === e.name && q.art === e.art && ab(q.a, q.o, e.a, e.o) < (k === 'laden' ? .15 : .4))) continue; aus.push(e); } g[k] = aus.slice(0, k === 'essen' ? 80 : 50); }
+    return g; };
+  // Eine Anfrage je Aufruf. Fehler: 'warten' = Dienst ausgelastet oder Sperre, sonst 'fehler'. Niemals selbst wiederholen.
+  const ADRESSE = 'https://overpass.private.coffee/api/interpreter'; let sperre = 0;
+  const frage = async (la, lo, km) => { if (Date.now() < sperre) throw Error('warten'); const s = new AbortController(), t = setTimeout(() => s.abort(), 45000); try { const r = await fetch(ADRESSE, { method: 'POST', body: new URLSearchParams({ data: anfrage(la, lo, km) }), signal: s.signal, credentials: 'omit', referrerPolicy: 'origin' }); const text = await r.text(); let j = null; try { j = JSON.parse(text); } catch (e) { /* Absagen kommen als Text */ } if (!r.ok || !j || !Array.isArray(j.elements) || (j.remark && /error|timed out|blocked/i.test(j.remark) && !j.elements.length)) { sperre = Date.now() + 5 * 60000; throw Error('warten'); } return j; } catch (e) { if (e.message !== 'warten') sperre = Date.now() + 60000; throw Error(e.message === 'warten' ? 'warten' : 'fehler'); } finally { clearTimeout(t); } };
+  W.UMG = { LAENDER, GRUPPEN, nummern, haupt, lade, suche, anfrage, lies, frage, weg, wartet: () => Math.max(0, Math.ceil((sperre - Date.now()) / 60000)) };
+})(typeof window !== 'undefined' ? window : globalThis);

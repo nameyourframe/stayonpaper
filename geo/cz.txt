@@ -1,0 +1,2694 @@
+100 00|Praha 10-Vršovice,Praha 10-Žižkov,Strašnice,Žižkov,Praha 10-Vinohrady,Vršovice,Malešice,Praha 10-Malešice,Vinohrady,Praha 10-Strašnice|50.067|14.460|
+101 00|Praha 10-Záběhlice,Praha 10-Michle,Praha 10-Vršovice,Vršovice,Vinohrady,Praha 10-Vinohrady,Záběhlice,Michle|50.062|14.462|
+102 00|Štěrboholy,Hostivař,Praha 10-Hostivař,Praha 10-Štěrboholy|50.073|14.555|
+103 00|Lipany,Praha 10-Nedvězí,Praha 10-Lipany,Benice,Praha 10-Kolovraty,Kolovraty,Nedvězí,Praha 10-Benice|49.999|14.618|
+104 00|Praha 10-Uhříněves,Praha 10-Pitkovice,Praha 10-Královice,Pitkovice,Uhříněves,Královice,Praha 10-Hájek,Křeslice,Praha 10-Křeslice,Hájek|50.029|14.600|
+106 00|Záběhlice,Praha 10-Záběhlice|50.057|14.504|
+107 00|Praha 10-Dubeč,Dubeč|50.063|14.594|
+108 00|Praha 9-Hrdlořezy,Praha 10-Malešice,Malešice,Strašnice,Praha 10-Strašnice,Hrdlořezy|50.100|14.517|
+109 00|Dolní Měcholupy,Praha 10-Horní Měcholupy,Praha 10-Dolní Měcholupy,Petrovice,Horní Měcholupy,Praha 10-Petrovice|50.060|14.557|
+110 00|Praha 1-Vinohrady,Vinohrady,Praha 1-Josefov,Josefov,Praha 1-Nové Město,Nové Město,Praha 1-Staré Město,Staré Město|50.086|14.424|
+118 00|Malá Strana,Praha 1-Holešovice,Praha 1-Hradčany,Praha 1-Malá Strana,Holešovice,Hradčany|50.088|14.405|
+119 00|Hradčany,Praha 1-Hradčany|50.090|14.398|
+120 00|Nové Město,Praha 2-Nové Město,Praha 2-Vinohrady,Vinohrady|50.078|14.421|
+128 00|Vyšehrad,Nusle,Praha 2-Vyšehrad,Praha 2-Nové Město,Praha 2-Nusle,Nové Město|50.065|14.417|
+130 00|Žižkov,Praha 3-Vinohrady,Vysočany,Praha 3-Žižkov,Vinohrady,Praha 3-Vysočany,Praha 3-Strašnice,Malešice,Strašnice,Praha 10-Malešice|50.083|14.450|
+140 00|Krč,Podolí,Praha 4-Podolí,Praha 4-Nusle,Praha 4-Krč,Praha 4-Michle,Nusle,Michle,Vinohrady,Praha 4-Vinohrady|50.042|14.446|
+141 00|Praha 4-Záběhlice,Michle,Praha 4-Chodov,Praha 4-Michle,Záběhlice,Chodov|50.047|14.483|
+142 00|Modřany,Kamýk,Praha 4-Písnice,Braník,Praha 4-Libuš,Krč,Praha 4-Braník,Libuš,Praha 4-Lhotka,Praha 4-Krč|50.011|14.410|
+143 00|Točná,Praha 4-Kamýk,Praha 4-Komořany,Komořany,Praha 4-Točná,Praha 4-Modřany,Modřany,Praha 4-Cholupice,Cholupice,Kamýk|49.973|14.432|
+147 00|Hodkovičky,Praha 4-Podolí,Praha 4-Hodkovičky,Braník,Podolí,Praha 4-Braník|50.023|14.414|
+148 00|Kunratice,Chodov,Praha 4-Kunratice,Praha 4-Chodov|50.014|14.483|
+149 00|Praha 4-Šeberov,Praha 4-Chodov,Praha 10-Hostivař,Praha 4-Háje,Hostivař,Praha 4-Újezd,Šeberov,Újezd,Chodov,Háje|50.037|14.518|
+150 00|Praha 5-Košíře,Radlice,Malá Strana,Praha 5-Smíchov,Motol,Smíchov,Praha 5-Motol,Praha 5-Radlice,Košíře,Praha 5-Malá Strana|50.067|14.363|
+152 00|Hlubočepy,Malá Chuchle,Praha 5-Malá Chuchle,Praha 5-Hlubočepy|50.044|14.402|
+153 00|Praha 5-Radotín,Radotín|49.654|14.593|
+154 00|Holyně,Praha 5-Slivenec,Praha 5-Lochkov,Lochkov,Slivenec,Praha 5-Holyně|50.029|14.355|
+155 00|Stodůlky,Řeporyje,Praha 5-Řeporyje,Praha 5-Třebonice,Třebonice,Praha 5-Stodůlky,Zadní Kopanina,Praha 5-Zadní Kopanina|50.050|14.317|
+155 21|Praha 5-Sobín,Sobín,Praha 5-Zličín,Zličín|50.063|14.279|
+155 31|Praha 5-Lipence,Lipence|49.959|14.358|
+156 00|Praha 5-Zbraslav,Zbraslav|48.633|14.433|
+158 00|Praha 5-Jinonice,Jinonice|50.050|14.378|
+159 00|Praha 5-Malá Chuchle,Lahovice,Praha 5-Velká Chuchle,Malá Chuchle,Praha 5-Lahovice,Velká Chuchle|50.008|14.392|
+160 00|Dejvice,Sedlec,Bubeneč,Praha 6-Hradčany,Praha 6-Vokovice,Praha 6-Bubeneč,Praha 5-Smíchov,Smíchov,Praha 6-Dejvice,Hradčany|50.101|14.391|
+161 00|Praha 6-Ruzyně,Liboc,Praha 6-Liboc,Ruzyně|50.090|14.313|
+162 00|Praha 6-Liboc,Praha 6-Veleslavín,Liboc,Střešovice,Veleslavín,Břevnov,Praha 6-Břevnov,Praha 6-Střešovice|50.090|14.373|
+163 00|Praha 6-Řepy,Řepy|50.071|14.300|
+164 00|Praha 6-Nebušice,Přední Kopanina,Nebušice,Praha 6-Přední Kopanina|50.111|14.325|
+165 00|Praha 6-Lysolaje,Suchdol,Praha 6-Suchdol,Lysolaje|50.126|14.373|
+169 00|Praha 5-Motol,Břevnov,Střešovice,Motol,Praha 6-Střešovice,Praha 6-Břevnov|50.070|14.328|
+170 00|Bubeneč,Praha 7-Bubeneč,Praha 7-Holešovice,Holešovice|50.109|14.407|
+171 00|Libeň,Praha 7-Troja,Troja,Praha 7-Libeň|50.108|14.475|
+180 00|Praha 8-Libeň,Libeň,Troja,Praha 8-Žižkov,Praha 8-Troja,Žižkov|50.108|14.475|
+181 00|Troja,Praha 8-Troja,Čimice,Bohnice,Praha 8-Čimice,Praha 8-Bohnice|50.117|14.425|
+182 00|Ďáblice,Střížkov,Praha 8-Kobylisy,Libeň,Praha 8-Březiněves,Praha 8-Libeň,Kobylisy,Březiněves,Praha 8-Ďáblice,Praha 8-Střížkov|50.144|14.484|
+184 00|Dolní Chabry,Praha 8-Dolní Chabry|50.146|14.448|
+186 00|Praha 8-Nové Město,Nové Město,Praha 8-Karlín,Karlín|50.088|14.438|
+190 00|Malešice,Praha 9-Libeň,Prosek,Praha 9-Vysočany,Praha 9-Střížkov,Praha 10-Malešice,Střížkov,Praha 9-Prosek,Vysočany,Libeň|50.085|14.509|
+190 11|Běchovice,Praha 9-Běchovice|50.081|14.618|
+190 12|Dolní Počernice,Praha 9-Dolní Počernice|50.088|14.572|
+190 14|Klánovice,Praha 9-Klánovice|50.095|14.669|
+190 15|Satalice,Praha 9-Satalice|50.125|14.572|
+190 16|Koloděje,Újezd nad Lesy,Praha 9-Újezd nad Lesy,Praha 9-Koloděje|50.063|14.643|
+190 17|Praha 9-Vinoř,Vinoř|50.146|14.582|
+193 00|Horní Počernice,Praha 9-Horní Počernice|50.112|14.610|
+196 00|Praha 9-Miškovice,Praha 9-Třeboradice,Miškovice,Třeboradice,Praha 9-Čakovice,Čakovice|50.156|14.530|
+197 00|Praha 9-Kbely,Kbely|49.567|13.633|
+198 00|Praha 9-Černý Most,Černý Most,Hloubětín,Kyje,Hostavice,Praha 9-Kyje,Praha 9-Hloubětín,Praha 9-Hostavice|50.100|14.556|
+199 00|Praha 9-Letňany,Letňany|50.133|14.517|
+250 01|Zápy,Stará Boleslav,Dřevčice,Popovice,Brandýs nad Labem|50.165|14.680|
+250 63|Brázdim,Starý Brázdim,Mírovice,Veleň,Sluhy,Nová Ves,Nový Brázdim,Veliký Brázdim,Čakovičky,Mratín|50.194|14.564|
+250 64|Hovorčovice,Měšice,Zlonín|50.179|14.518|
+250 65|Sedlec,Líbeznice,Bašť,Pakoměřice,Bořanovice|50.187|14.458|
+250 66|Zdiby,Přemyšlení,Brnky,Veltěž|50.168|14.451|
+250 67|Klecany,Větrušice,Drasty,Klecánky|50.176|14.412|
+250 68|Husinec,Řež|50.174|14.375|
+250 69|Máslovice,Vodochody,Hoštice,Klíčany|50.209|14.379|
+250 70|Odolena Voda,Dolínek,Postřižín,Veliká Ves,Panenské Břežany|50.233|14.411|
+250 72|Kojetice,Předboj|50.063|14.676|
+250 73|Jenštejn,Přezletice,Radonice,Podolanka|50.153|14.612|
+250 75|Nový Vestec,Káraný|50.184|14.720|
+250 81|Nehvizdy,Nehvízdky|50.131|14.730|
+250 82|Tuklaty,Tlustovousy,Horoušánky,Úvaly,Dobročovice,Horoušany|50.092|14.747|
+250 83|Třebohostice,Zlatá,Škvorec|50.037|14.720|
+250 84|Sibřina,Sluštice,Květnice,Křenice,Stupice|50.057|14.669|
+250 87|Mochov,Vyšehořovice,Kozovazy|50.142|14.795|
+250 88|Čelákovice,Sedlčánky,Záluží,Císařská Kuchyně|50.160|14.750|
+250 89|Lázně Toušeň|50.169|14.717|
+250 90|Nové Jirny,Jirny|50.104|14.710|
+250 91|Dehtáry,Zeleneč,Mstětice,Svémyslice|50.142|14.633|
+250 92|Šestajovice|50.108|14.680|
+251 01|Popovičky,Nebřenice,Chomutovice,Březí,Tehov,Modletice,Doubek,Voděrádky,Jažlovice,Herink|49.962|14.598|
+251 62|Svojetice,Mukařov,Srbín,Žernovka,Tehovec,Louňovice|49.971|14.739|
+251 63|Kunice,Otice,Všestary,Všechromy,Menčice,Vidovice,Sklenka,Kašovice,Svojšovice,Strančice|49.937|14.671|
+251 64|Myšlín,Struhařov,Všešímy,Klokočná,Božkov,Mnichovice|50.063|14.676|
+251 65|Zvánovice,Ondřejov,Turkovice,Poddubí,Kaliště,Třemblat,Lensedly|49.932|14.780|
+251 66|Senohraby,Mirošovice,Hrusice|49.895|14.718|
+251 67|Zaječice,Pyšely,Nová Ves,Kovářovice,Křiváček,Malešín,Gabrhele,Babice,Vavřetice,Barochov|49.888|14.674|
+251 68|Křížkový Újezdec,Čakovice,Kamenice,Ládví,Nová Hospoda,Olešky,Ládvec,Těptín,Čenětice,Radějovice|49.931|14.585|
+251 69|Radimovice,Dubiny,Dolní Lomnice,Horní Lomnice,Brtnice,Petříkov,Dub,Mokřany,Krámský,Řepčice|49.936|14.620|
+252 02|Jíloviště|49.928|14.343|
+252 03|Řitka|49.895|14.299|
+252 04|Čisovice|49.863|14.315|
+252 05|Bratřínov,Hvozdnice,Bojanovice|49.843|14.340|
+252 06|Sázava,Davle,Sloup,Měchenice|49.886|14.397|
+252 07|Štěchovice,Masečín|49.851|14.405|
+252 08|Rabyně,Loutí,Buš,Třebenice,Slapy|49.809|14.410|
+252 09|Hradišťko,Pikovice|49.868|14.409|
+252 10|Zahořany,Bojov,Trnová,Mníšek pod Brdy,Klínec,Líšnice,Kytín,Černolice,Chouzavá|49.843|14.261|
+252 16|Nučice|50.019|14.230|
+252 17|Tachlovice,Chýnice|50.014|14.241|
+252 18|Úhonice,Ptice|50.043|14.186|
+252 19|Rudná,Chrášťany,Drahelčice|50.035|14.234|
+252 25|Zbuzany,Dobříč,Ořech,Jinočany|50.024|14.287|
+252 26|Roblín,Kuchařík,Třebotov,Kosoř,Choteč|49.962|14.249|
+252 28|Solopysky,Černošice,Vonoklasy|49.962|14.291|
+252 29|Dobřichovice,Karlík,Lety|49.928|14.275|
+252 30|Řevnice|49.914|14.236|
+252 31|Všenory|49.929|14.304|
+252 41|Libeň,Hodkovice,Zlatníky,Lhota,Dolní Břežany,Libeř|49.939|14.464|
+252 42|Horní Jirčany,Jesenice,Osnice,Zdiměřice,Vestec|49.971|14.341|
+252 43|Rozkoš,Průhonice|50.000|14.532|
+252 44|Psáry,Dolní Jirčany|49.936|14.513|
+252 45|Ohrobec,Zvole,Oleško,Březová|49.942|14.432|
+252 46|Vrané nad Vltavou,Skochovice|49.936|14.377|
+252 61|Jeneč,Dobrovíz|50.087|14.215|
+252 62|Únětice,Černý Vůl,Horoměřice,Statenice|50.150|14.354|
+252 63|Roztoky|50.158|14.398|
+252 64|Velké Přílepy,Svrkyně,Úholičky,Okoř,Noutonice,Lichoceves|50.160|14.315|
+252 65|Tursko,Holubice,Kozinec|50.191|14.322|
+252 66|Libčice nad Vltavou|50.198|14.364|
+252 67|Tuchoměřice|50.135|14.282|
+252 68|Středokluky,Číčovice,Kněževes|50.132|14.234|
+252 81|Petrov|49.886|14.434|
+252 82|Kamenný Újezdec,Žampach,Hostěradice,Kamenný Přívoz|49.859|14.511|
+253 01|Břve,Chýně,Hostivice|50.071|14.243|
+254 01|Kabáty,Zahořany,Bohuliby,Skalsko,Jílové u Prahy,Chotouň,Žampach,Okrouhlo,Pohoří,Radlík|49.881|14.499|
+256 01|Buková Lhota,Mezihoří,Žabovřesky,Úročnice,Bořeňovice,Soběhrdy,Zbožnice,Vlkov,Jarkovice,Kochánov|49.803|14.695|
+257 01|Buchov,Postupice,Pařezí,Křemení,Miroslav,Milovanice,Vrbětín,Mokliny,Nespery,Sušice|49.613|14.660|
+257 03|Čečkov,Jankovská Lhota,Pazderná Lhota,Čestín,Broumovice,Vlčkovice,Hrzín,Bedřichovice,Podolí,Nosákov|49.616|14.745|
+257 06|Zvěstov,Šlapánov,Veliš,Hrajovice,Rejkovice,Otradov,Libouň,Vlastišov,Ostrov,Louňovice pod Blaníkem|49.633|14.792|
+257 08|Horní Lhota,Zdiměřice,Slavětín,Buková,Řísnice,Tisek,Křížov,Vračkovice,Daměnice,Olešná|49.595|14.952|
+257 09|Pravonín|49.636|14.943|
+257 21|Poříčí nad Sázavou,Mrač|49.839|14.675|
+257 22|Čtyřkoly,Zlenice,Hvozdec,Vranov,Čerčany,Bučina,Borová Lhota,Javorník,Doubravice 2.díl,Doubravice 1.díl|49.868|14.720|
+257 23|Přestavlky u Čerčan,Klokočná|49.717|14.777|
+257 24|Tatouňovice,Mžižovice,Vráž,Samechov,Čakov,Komorní Hrádek,Chocerady,Hvězdonice,Vlkovec,Vodslivy|49.820|14.837|
+257 25|Zálesí,Kozmice|49.717|14.777|
+257 26|Šternov,Drahňovice,Všechlapy,Bílkovice,Křešice,Divišov,Třemošnice,Měchnov,Onšovice,Lbosín|49.804|14.909|
+257 28|Chotýšany|49.744|14.815|
+257 41|Chrást nad Sázavou,Prosečnice,Krusičany,Ledce,Pecerady,Týnec nad Sázavou,Zbořený Kostelec,Chářovice,Bukovany,Brodce|49.842|14.575|
+257 42|Krhanice,Dolní Požáry|49.856|14.557|
+257 44|Maskovice,Tuchyně,Jablonná,Dunávice,Třebsín,Dalešice,Blaženice,Nebřich,Břežany,Soběšovice|49.825|14.501|
+257 51|Semovice,Bezejovice,Jinošice,Kobylí a Plchov,Mlýny,Radošovice,Zahořany,Drachkov,Bystřice,Jiřín|49.751|14.661|
+257 53|Dvůr Semtín,Radotín,Strnadice,Zahradnice,Lhotka,Šebáňovice,Sledovice,Velká Lhota,Mrvice,Slavkov|49.677|14.591|
+257 55|Maršovice,Hůrka,Podmaršovice,Zálesí 2.díl,Zálesí 1.díl|49.714|14.565|
+257 56|Dlouhá Lhota,Spolí,Hůrka,Živohošť,Neštětice,Lhotka,Hořetice,Stranný,Strážovice,Hůrka Kapinos|49.701|14.374|
+257 62|Kladruby|49.723|14.950|
+257 63|Trhový Štěpánov,Kácovská Lhota,Chochol,Černýš,Střechov nad Sázavou,Tichonice,Dalkovice,Chlum,Kalná,Sedmpány|49.712|15.014|
+257 64|Zdislavice|49.687|14.975|
+257 65|Malá Paseka,Zhoř,Staré Práchňany,Loket,Němčice,Borovsko,Jeníkov,Sedlice,Nakvasovice,Kuňovice|49.604|15.058|
+257 66|Křivsoudov|49.633|15.087|
+257 68|Tomice I,Dolní Kralovice,Dunice,Vraždovy Lhotice,Bezděkov,Petrova Lhota,Studený,Všebořice,Blažejovice,Střítež|49.643|15.173|
+257 71|Soutice|49.726|15.053|
+257 86|Nové Dvory,Třetužel,Jiřetice,Žibkov,Nasavrky,Malovice,Reksyně,Horní Borek,Bořetice,Mitrovice|49.566|14.606|
+257 87|Střezimíř|49.532|14.611|
+257 88|Červený Újezd|49.555|14.604|
+257 89|Řikov,Durdice,Smilkov,Nové Dvory,Dědkov,Ješetice,Velké Heřmanice,Heřmaničky,Jíví,Mrákotice|49.568|14.593|
+257 91|Vrchotice,Bonkovice,Horní Dobřejov,Černotice,Matějov,Moninec,Dolní Dobřejov,Nové Dvory,Božetín,Jetřichovice|49.690|14.464|
+257 92|Prčice|49.717|14.777|
+258 01|Řimovice,Nemíž,Hrádek,Hrazená Lhota,Domašín,Psáře,Znosim,Krasovice,Vracovice,Ctiboř|49.696|14.943|
+259 01|Veselka,Votice,Mokřany,Kochnov,Olbramovice Ves,Košovice,Nazdice,Mladoušov,Budenín,Nezdice|49.717|14.777|
+261 01|Příbram VIII,Kozičín,Zdaboř-Příbram V,Žežice,Příbram IX,Drahlín,Lazec,Dubno,Orlov,Příbram IV|49.691|14.034|
+262 02|Stará Huť|49.782|14.197|
+262 03|Senešnice,Malá Lečice,Mokrovraty,Křížov,Cholín,Záborná Lhota,Nový Knín,Prostřední Lhota,Velká Hraštice,Čím|49.804|14.315|
+262 04|Nová Ves pod Pleší|49.832|14.275|
+262 05|Velká Lečice|49.815|14.323|
+262 06|Korkyně|49.780|14.351|
+262 11|Rosovice|49.757|14.109|
+262 12|Obořiště|49.742|14.152|
+262 13|Nečín|49.698|14.234|
+262 14|Hřiměždice|49.687|14.275|
+262 15|Borotice|49.735|14.280|
+262 21|Obecnice|49.716|13.947|
+262 22|Hluboš|49.746|14.020|
+262 23|Ohrazenice,Dominikální Paseky,Čenkov,Jince,Kotenčice,Bratkovice,Rejkovice,Běřín,Buková u Příbramě,Brdy|49.787|13.960|
+262 25|Pičín|49.745|14.058|
+262 31|Vrančice,Drsník,Cetyně,Bohostice,Konětopy,Kamenná,Radětice,Mýšlovice,Těchařovice,Palivo|49.611|14.042|
+262 32|Pečice|49.600|14.105|
+262 41|Vysoká Pec,Tisová,Láz,Bohutín,Havírna|49.665|13.966|
+262 42|Březí,Tisov,Leletice,Rožmitál pod Třemšínem,Modřovice,Oslí,Vacíkov,Vranovice,Vysoká u Příbramě,Hoděmyšl|49.517|13.819|
+262 43|Věšín|49.615|13.824|
+262 44|Hvožďany|49.528|13.805|
+262 51|Dublovice|49.672|14.361|
+262 52|Víska,Vysoký Chlumec|49.570|14.574|
+262 55|Zahrádka,Skoupý,Mašov,Týnčany,Skuhrov,Porešín,Radešín,Kuní,Obděnice,Mezihoří|49.553|14.301|
+262 56|Planá,Zhoř,Tisovnice,Svatý Jan,Přední Chlum,Vletice,Kamenice,Klučenice,Plešiště,Voltýřov|49.565|14.223|
+262 61|Višňová|49.706|14.146|
+262 62|Dolní Hbity|49.657|14.170|
+262 63|Horní Hbity,Zduchovice,Horní Líšnice,Nepřejov,Luhy,Velká,Dolní Líšnice,Žebrákov,Solenice,Jelence|49.654|14.150|
+262 72|Lisovice,Stražiště,Březnice,Nestrašovice,Stará Voda,Bor,Horčápsko,Svojšice,Koupě,Ostrov|49.591|13.968|
+262 81|Tochovice|49.596|13.992|
+262 84|Zalužany,Kozárovice|49.542|14.086|
+262 85|Drahenice|49.521|13.958|
+262 91|Kosova Hora|49.654|14.472|
+262 93|Chlum,Oboz,Nalžovice|49.700|14.381|
+263 01|Skalice,Ouběnice,Drhovy,Dlouhá Lhota,Rybníky,Budínek,Daleké Dušníky,Svaté Pole,Lhotka,Hubenov|49.718|14.189|
+264 01|Bolechovice,Osečany,Lovčice,Hodkov,Březí,Štětkovice,Mezné,Zvírotice,Kňovičky,Bláhova Lhota|49.707|14.607|
+266 01|Beroun-Zavadilka,Koněprusy,Trubská,Zavadilka-Beroun,Železná,Lhotka u Berouna,Beroun-Závodí,Beroun-Jarov,Svatý Jan pod Skalou,Nenačovice|49.977|14.090|
+267 01|Bykoš,Borek,Slavíky,Zahořany,Málkov,Popovice,Trubín,Králův Dvůr,Lounín,Vinařice|49.883|14.064|
+267 03|Otročiněves,Nový Jáchymov,Hudlice|49.980|13.979|
+267 05|Žloukovice,Stradonice,Nižbor|50.015|13.956|
+267 06|Hýskov|49.991|14.050|
+267 07|Chyňava|50.027|14.074|
+267 11|Vráž,Záhrabská|49.983|14.129|
+267 12|Loděnice,Jánská,Chrustenice|49.995|14.158|
+267 16|Vysoký Újezd|49.992|14.206|
+267 17|Mořina|49.953|14.209|
+267 18|Kuchař,Dolní Roblín,Srbsko,Kozolupy,Mezouň,Karlštejn,Trněný Újezd,Rovina,Hlásná Třebaň,Lužce|49.982|14.236|
+267 21|Tmaň|49.907|14.034|
+267 22|Suchomasty|49.895|14.057|
+267 23|Libomyšl,Obora,Lochovice,Lhotka|49.873|13.999|
+267 24|Skřipel,Lštěň,Velký Chlumec,Bezdědice,Nové Dvory,Lážovice,Běštín,Radouš,Neumětely,Malý Chlumec|49.842|14.067|
+267 25|Osov,Osovec|49.844|14.084|
+267 26|Všeradice|49.874|14.105|
+267 27|Liteň,Drahlovice,Nesvačily,Dolní Vlence,Lhotka,Měňany,Korno,Halouny,Hodyně,Skuhrov|49.904|14.149|
+267 28|Svinaře|49.892|14.184|
+267 29|Zadní Třebaň|49.918|14.208|
+267 41|Kublov|49.944|13.877|
+267 42|Broumy|49.955|13.852|
+267 43|Bzová|49.898|13.862|
+267 51|Sedlec,Stašov,Otmíče,Knížkovice,Svatá,Chodouň,Netolice,Bavoryně,Kočvary,Zdice|49.867|13.908|
+267 53|Žebrák|49.876|13.897|
+267 54|Praskolesy|49.866|13.933|
+267 61|Újezd,Cerhovice,Drozdov,Záluží,Třenice|49.831|13.838|
+267 62|Jivina,Kleštěnice,Komárov,Osek,Neřežín,Chaloupky,Hvozdec,Kvaň,Mrtník,Malá Víska|49.793|13.838|
+267 63|Zaječov,Nová Ves|49.774|13.841|
+267 64|Olešná|49.780|13.810|
+268 01|Kotopeky,Podluhy,Felbabka,Rpety,Hořovice,Tlustice,Tihava|49.857|13.925|
+269 01|Olešná,Nový Dům,Rakovník I|50.129|13.696|
+269 02|Rakovník II|50.108|13.763|
+270 01|Nový Dvůr,Chrášťany,Přílepy,Kněževes|50.167|13.683|
+270 02|Kolešovice|50.140|13.610|
+270 04|Zderaz,Povlčín,Svojetín,Veclov,Bukov,Vrbice,Kolešov,Vlkov,Heřmanov,Milostín|50.138|13.577|
+270 06|Kounov,Janov|50.213|13.675|
+270 07|Lhota pod Džbánem,Nesuchyně,Mutějovice|50.218|13.732|
+270 08|Hředle|50.188|13.749|
+270 09|Krupá|50.175|13.732|
+270 21|Všetaty,Skřivaň,Ryšín,Pavlíkov,Panoší Újezd,Chlum,Tytry,Lašovice|50.046|13.758|
+270 23|Častonice,Městečko,Nezabudice,Branov,Pustověty,Křivoklát,Karlova Ves,Malá Buková,Roztoky,Kalubice|50.020|13.885|
+270 24|Sýkořice,Újezd nad Zbečnem,Zbečno,Račice|50.035|13.932|
+270 31|Pšovlky,Senomaty,Šanov,Nouzov,Hostokryje|50.108|13.591|
+270 32|Oráčov|50.111|13.549|
+270 33|Svatý Hubert,Žďár,Krty,Bedlno,Chotěšov,Otěvěky,Drahouš,Klečetné,Podbořánky,Kosobody|50.071|13.512|
+270 34|Hůrky,Bělbožice,Nová Ves,Lhota,Břežany,Milíčov,Strachovice,Šípy,Velká Chmelištná,Křekovice|50.097|13.721|
+270 35|Krakovec,Václavy,Žďáry,Malinová,Petrovice,Krakov,Zavidov,Zhoř,Příčina,Hvozd|50.019|13.638|
+270 36|Senec,Lubná|50.067|13.707|
+270 41|Slabce,Týřovice,Hřebečníky,Újezdec,Nová Ves,Novosedly,Rousínov,Šlovice,Modřejovice,Skupá|50.000|13.715|
+270 42|Skryje|49.965|13.764|
+270 51|Lužná|50.124|13.770|
+270 52|Lišany|50.147|13.742|
+270 53|Krušovice|50.172|13.776|
+270 54|Třeboc,Přerubenice,Milý,Smilovice,Řevničov,Dučice,Bdín,Kalivody,Kozojedy,Kroučová|50.214|13.753|
+270 55|Pochvalov|50.227|13.794|
+270 61|Vašírov,Lány|50.133|13.950|
+270 62|Rynholec|50.138|13.922|
+270 64|Lodenice,Mšecké Žehrovice,Mšec|50.186|13.937|
+270 65|Srbeč|50.225|13.883|
+271 01|Pecínov,Nové Strašecí,Ruda,Třtice|50.136|13.905|
+272 01|Kladno,Kročehlavy|50.147|14.103|
+272 03|Vrapice,Dubí|50.164|14.153|
+272 04|Rozdělov|50.140|14.068|
+273 01|Žilina,Lhota,Kamenné Žehrovice|50.100|14.006|
+273 02|Srby,Tuchlovice|50.144|14.021|
+273 03|Stochov,Honice|50.146|13.963|
+273 04|Čelechovice,Kačice,Nová Studnice,Hradečno,Nová Ves|50.169|13.956|
+273 05|Ledce,Smečno,Přelíc,Svinařov|50.196|14.005|
+273 06|Hrdlív,Třebichovice,Libušín|50.199|14.072|
+273 07|Vinařice|50.176|14.091|
+273 08|Saky,Pchery,Humny|50.197|14.098|
+273 09|Švermov|50.167|14.105|
+273 21|Skůry,Luníkov,Hobšovice|50.283|14.167|
+273 22|Hospozín,Kmetiněves,Hospozínek|50.307|14.172|
+273 23|Černuc|50.301|14.203|
+273 24|Ješín,Malá Bučina,Uhy,Velká Bučina,Dolní Kamenice,Nabdín,Loucká,Bratkovice,Sazená,Budihostice|50.264|14.190|
+273 25|Osluchov,Zvoleněves,Podlešín|50.249|14.182|
+273 26|Neuměřice,Slatina,Kamenný Most,Olovnice|50.242|14.220|
+273 27|Otvovice|50.212|14.273|
+273 28|Kováry,Trněný Újezd,Blevice,Zákolany|50.189|14.249|
+273 29|Mozolín,Týnec,Koleč|50.196|14.229|
+273 41|Olšany,Brandýsek,Cvrčovice,Třebusice,Želenice,Holousy|50.188|14.157|
+273 42|Dřetovice,Stehelčeves,Libochovičky|50.183|14.210|
+273 43|Bůhzdař,Buštěhrad,Zájezd|50.161|14.205|
+273 45|Hřebeč,Netřeby|50.136|14.165|
+273 51|Horní Bezděkov,Pavlov,Malé Přítočno,Dolany,Pletený Újezd,Braškov,Kyšice,Svárov,Malé Kyšice,Unhošť|50.076|14.117|
+273 53|Běloky,Hostouň|50.131|14.221|
+273 54|Makotřasy,Lidice|50.145|14.215|
+273 61|Velká Dobrá|50.110|14.070|
+273 62|Dolní Bezděkov,Družec|50.085|14.037|
+273 63|Běleč,Bratronice|50.056|13.993|
+273 64|Doksy|50.119|14.048|
+273 71|Lisovice,Beřovice,Zlonice,Stradonice,Vyšínek,Páleč,Bakov,Břešťany,Tmáň,Dřínov|50.288|14.067|
+273 72|Budenice,Budeničky,Horní Kamenice,Šlapanice,Poštovice,Jarpice|50.319|14.100|
+273 73|Lukov,Vraný|50.339|14.054|
+273 74|Hořešovičky,Kokovice,Bílichov,Zichovec,Čeradice,Kobylníky,Klobuky,Vrbičany,Hořešovice,Páleček|50.275|13.956|
+273 75|Plchov,Neprobylice,Kutrovice,Třebíz,Kvílice|50.255|13.987|
+273 76|Líský,Hřešice,Pozdeň|50.251|13.929|
+273 77|Malíkovice,Čanovice,Hvězda,Drnek|50.211|13.982|
+273 78|Řisuty,Jedomělice|50.217|14.005|
+273 79|Byseň,Studeněves,Tuřany,Libovice,Lotouš|50.238|14.036|
+274 01|Netovice,Královice,Dolín,Jemníky,Drnov,Kvíc,Drchkov,Kvíček,Vítov,Žižice|50.211|14.097|
+276 01|Býkev,Mělník,Zelčín,Brozánky,Jenišovice,Hořín,Vrbno|50.347|14.418|
+277 01|Dolní Beřkovice,Podvlčí,Vliněves|50.393|14.450|
+277 03|Křivenice,Horní Počaply|50.409|14.431|
+277 04|Cítov,Daminěves|50.372|14.398|
+277 05|Jeviněves,Spomyšl|50.345|14.338|
+277 06|Chramostek,Lužec nad Vltavou|50.321|14.400|
+277 07|Mlčechvosty,Vraňany|50.318|14.340|
+277 08|Ledčice|50.341|14.294|
+277 11|Mlékojedy,Lobkovice,Byškovice,Horňátky,Neratovice,Libiš|50.259|14.532|
+277 13|Záryby,Jiřice,Kostelec nad Labem,Martinov|50.348|14.499|
+277 14|Lhota,Nedomice,Ovčáry,Křenek,Dřísy,Konětopy,Borek|50.264|14.393|
+277 15|Kozly,Tišice,Chrást|50.257|14.561|
+277 16|Přívory,Všetaty|50.282|14.593|
+277 21|Osinaličky,Vlkov,Liběchov,Tupadly,Chudolazy,Medonosy,Ješovice,Dolní Zimoř,Dobřeň,Osinalice|50.485|14.486|
+277 23|Kokořín,Březinka,Kokořínský Důl,Šemanovice,Jestřebice,Janova Ves,Truskavna|50.430|14.567|
+277 24|Chodeč,Bosyně,Střednice,Vysoká,Strážnice|50.418|14.528|
+277 31|Malý Újezd,Jelenice,Velký Borek,Mělnická Vrutice,Skuhrov,Hleďsebe,Vavřineč,Lhotka|50.333|14.530|
+277 32|Čečelice,Hostín,Byšice,Liblice|50.294|14.619|
+277 33|Řepín,Živonín|50.367|14.635|
+277 34|Jenichov,Nebužely,Střemy|50.375|14.588|
+277 35|Stránka,Klučno,Ostrý,Sedlec,Hradsko,Olešno,Kadlín,Ráj,Ledce,Mšeno|50.423|14.661|
+277 36|Lobeč,Libovice,Nosálov,Skramouš|50.461|14.667|
+277 37|Zahájí,Choroušky,Chorušice|50.375|14.667|
+277 38|Vysoká Libeň,Mělnické Vtelno,Radouň|50.346|14.668|
+277 41|Tuhaň,Záboří,Kly|50.295|14.517|
+277 42|Semilkovice,Obříství,Dušníky|50.296|14.468|
+277 43|Chlumín,Kozárovice,Zálezlice,Zátvor|50.289|14.449|
+277 44|Křivousy,Dušníky nad Vltavou,Vojkovice,Zlosyň,Hostín u Vojkovic,Dědibaby,Bukol|50.305|14.372|
+277 45|Červená Lhota,Újezdec,Korycany,Kopeč,Netřeba,Dřínov,Kozomín,Úžice|50.264|14.393|
+277 46|Všestudy,Veltrusy|50.291|14.343|
+277 51|Podhořany,Lešany,Hleďsebe 1.díl,Nelahozeves,Miřejovice,Hleďsebe 2.díl|50.287|14.309|
+277 52|Nová Ves,Staré Ouholice,Vepřek,Nové Ouholice|50.313|14.308|
+278 01|Dolánky,Lobeček,Chvatěruby,Zeměchy,Mikovice,Kralupy nad Vltavou,Minice,Zlončice,Debrno,Dolany|50.094|14.348|
+280 02|Kamhajek,Zibohlavy,Poboří,Radovesnice I,Křečhoř,Vrbčany,Ovčáry,Krychnov,Bořetice,Sedlov|50.021|15.168|
+281 01|Velim|50.060|15.107|
+281 02|Cerhenice|50.071|15.072|
+281 03|Chotutice,Radim|50.070|14.990|
+281 04|Plaňany|50.050|15.029|
+281 06|Hřiby,Vitice|50.036|14.920|
+281 07|Svojšice|50.003|15.041|
+281 21|Červené Pečky|49.978|15.209|
+281 23|Bašta,Starý Kolín|50.010|15.294|
+281 25|Konárovice|50.041|15.284|
+281 26|Labské Chrčice,Rasochy,Zbraň,Kundratice,Loukonosy,Uhlířská Lhota,Hradišťko II,Vinařice,Rozehnaly,Týnec nad Labem|50.071|15.409|
+281 27|Krakovany,Božec|50.066|15.369|
+281 28|Radovesnice II|50.104|15.367|
+281 29|Žiželice,Končice|50.132|15.393|
+281 30|Ohaře|50.098|15.295|
+281 41|Ratboř|49.978|15.159|
+281 43|Bečváry|49.957|15.080|
+281 44|Zásmuky,Dolní Chvatliny,Doubravčany,Hatě,Chotouchov,Mančice,Nesměň,Vršice,Sobočice,Horní Jelčany|49.955|15.031|
+281 46|Dolní Kruty,Horní Kruty|49.915|14.954|
+281 51|Velký Osek|50.099|15.186|
+281 61|Kouřim|50.003|14.977|
+281 62|Oleška|50.035|15.085|
+281 63|Výžerky,Barchovice,Třebovle,Svatbín,Černé Voděrady,Hradové Střimelice,Kostelní Střimelice,Vyžlovka,Oplany,Prusice|50.035|15.085|
+281 66|Jevany|50.035|15.085|
+281 67|Stříbrná Skalice|50.035|15.085|
+281 71|Rostoklaty|50.074|14.802|
+281 72|Horka,Skřivany,Přišimasy|50.035|15.085|
+282 01|Skramníky,Doubravčice,Český Brod,Liblice,Přistoupim,Lstiboř,Nová Ves II,Límuzy,Kšely,Chotouň|50.084|14.959|
+284 01|Poličany,Předbořice,Svatý Mikuláš,Bernardov,Bylany,Solopysky,Perštejnec,Mezholezy,Bykáň,Týniště|49.928|15.256|
+284 03|Sedlec|49.964|15.289|
+284 04|Kaňk|49.977|15.271|
+285 01|Miskovice|49.946|15.205|
+285 02|Suchdol|49.953|15.166|
+285 03|Jindice|49.914|15.086|
+285 04|Červený Hrádek,Čentice,Mančice,Bedřichov,Zbizuby,Nová Ves,Františkov,Nové Nespeřice,Vranice,Kochánov|49.877|15.093|
+285 06|Xaverov,Choratice,Útěchvosty,Mirošovice,Čekanov,Malovidy,Mělník,Soběšín,Ledečko,Makolusky|49.837|14.928|
+285 07|Rataje nad Sázavou|49.842|14.957|
+285 09|Pelíškův Most,Kácov,Račíněves|49.747|14.902|
+285 10|Čestín|49.808|15.104|
+285 11|Nepoměřice|49.881|15.149|
+285 21|Zbraslavice|49.812|15.183|
+285 22|Milanovice,Volavá Lhota,Budkovice,Ostrov,Kněž,Hostkovice,Chlístovice,Starý Samechov,Čížov,Chabeřice|49.759|15.190|
+285 23|Vlastějovice|49.731|15.175|
+285 25|Kotoučov,Bohdaneč,Dvorecko|49.770|15.231|
+285 31|Ovčáry,Nové Dvory|49.867|15.234|
+285 32|Hlízov|49.985|15.295|
+285 33|Církvice,Jakub|49.946|15.335|
+285 41|Malešov|49.911|15.224|
+285 42|Červené Janovice|49.835|15.253|
+285 43|Paběnice|49.842|15.302|
+285 44|Třebonín|49.870|15.313|
+285 45|Kluky|49.908|15.324|
+285 46|Úmonín,Hájek|49.889|15.271|
+285 47|Křesetice|49.907|15.263|
+285 61|Žleby|49.890|15.489|
+285 62|Hostovlice|49.861|15.465|
+285 63|Tupadly,Potěhy|49.869|15.403|
+285 64|Vlkaneč|49.806|15.403|
+285 65|Zbýšov|49.812|15.353|
+285 71|Dolní Bučice,Vrdy,Horní Bučice|49.927|15.465|
+285 72|Bílé Podolí|49.956|15.491|
+285 73|Horušice|49.996|15.429|
+285 74|Záboří nad Labem|50.025|15.350|
+285 75|Žehušice|49.969|15.407|
+285 76|Chotusice|49.949|15.394|
+286 01|Vlačice,Hološiny,Klucké Chvalovice,Lány,Vinaře,Březí,Schořov,Lomec,Dobrovítov,Bratčice|49.943|15.438|
+288 02|Kamenné Zboží,Draho,Šlotava,Kovanice,Krchleby,Jizbice,Rašovice,Dvory,Budiměřice,Jizbická Zavadilka|50.193|14.999|
+289 01|Činěves,Chotěšice,Dymokury,Velenice,Černá Hora,Svídnice,Nouzov|50.230|15.214|
+289 02|Nová Ves,Chroustov,Dvořiště,Dubečno,Osek,Kněžice|50.273|15.300|
+289 03|Městec Králové,Poušť,Střihov,Záhornice,Sloveč,Malá Strana,Kamilov,Nový,Dlouhopolsko,Vinice|50.207|15.298|
+289 04|Opočnice,Vlkov pod Oškobrhem,Vrbice,Srbce,Podmoky,Kolaje|50.172|15.258|
+289 05|Žehuň,Choťovice,Dobšice,Hradčany|50.204|15.090|
+289 06|Opolánky,Sány,Oškobrh|50.204|15.090|
+289 07|Opolany,Libice nad Cidlinou,Kanín,Odřepsy|50.131|15.217|
+289 08|Kněžičky,Běruničky,Slibovice,Velké Výkleky,Běrunice|50.174|15.345|
+289 11|Dobřichov,Ratenice,Velké Chvalovice,Pečky,Vrbová Lhota,Milčice,Tatce|50.093|15.012|
+289 12|Sadská,Hradištko,Třebestovice,Velenka,Kostelní Lhota|50.136|14.986|
+289 13|Hořátev,Zvěřínek,Písty|50.150|15.040|
+289 14|Poříčany,Hořany,Chrást|50.103|14.932|
+289 15|Černíky,Vykáň,Bříství,Kounice|50.102|14.820|
+289 16|Starý Vestec,Přerov nad Labem|50.144|14.846|
+289 17|Semice|50.164|14.871|
+289 21|Vápensko,Rozkoš,Kostomlátky,Kostomlaty nad Labem,Doubrava,Lány,Hronětice|50.215|14.929|
+289 22|Litol,Stratov,Jiřice,Dvorce,Šnepov,Ostrá,Benátecká Vrutice,Lysá nad Labem,Byšičky|50.186|14.854|
+289 23|Mladá,Milovice,Boží Dar|50.226|14.889|
+289 25|Čilec,Straky,Zbožíčko|50.219|14.982|
+289 26|Čihadla,Stará Lysá|50.240|14.787|
+289 31|Kovansko,Chleby,Bobnice|50.206|15.059|
+289 32|Oskořínek,Nový Dvůr,Hrubý Jeseník,Jíkev|50.240|15.084|
+289 33|Bošín,Vestec,Zábrdovice,Nové Zámky,Mečíř,Sovenice,Křinec|50.281|15.114|
+289 34|Pojedy,Doubravany,Břístev,Hasina,Podlužany,Viničná Lhota,Sovolusky,Zámostí,Rožďalovice,Podolí|50.290|15.132|
+289 35|Košík,Tuchom|50.318|15.134|
+289 36|Mcely|50.294|15.076|
+289 37|Studečky,Loučeň,Studce,Patřín|50.284|15.053|
+289 41|Oseček,Klipec,Pňov,Pňov-Předhradí,Předhradí|50.102|15.149|
+290 01|Poděbrady,Křečkov,Polabec,Kouty,Písková Lhota,Úmyslovice,Pátek,Choťánky,Ostrov,Kluk|50.142|15.119|
+293 01|Kolomuty,Mladá Boleslav I,Vinec,Michalovice,Dalovice,Bezděčín,Plazy,Mladá Boleslav IV,Valy,Chrást|50.402|14.979|
+293 06|Bradlec,Kosmonosy,Horní Stakory|50.451|14.910|
+293 07|Josefův Důl,Debř,Hrdlořezy|50.453|14.894|
+294 01|Chudoplesy,Studénka,Podhradí,Bakov nad Jizerou,Trenčín,Buda,Zájezdy,Dolánky,Dalešice,Nová Ves u Bakova|50.458|14.930|
+294 02|Násedlnice,Zakopaná,Soleček,Srbsko,Branžež,Čížovka,Solec,Lítkovice,Suhrovice,Malobratřice|50.461|14.997|
+294 03|Obruby|50.460|15.082|
+294 04|Obora,Střehom,Řitonice,Dolní Bousov,Ujkovice,Bechov,Petkovy,Veselice,Dobšín,Rohatsko|50.448|15.064|
+294 05|Dlouhá Lhota|50.420|15.054|
+294 06|Husí Lhota,Březno,Nová Telib,Dolánky,Židněves,Lhotky,Sukorady,Čížovky,Úhelnice,Martinovice|50.435|15.005|
+294 11|Jirsko 1.díl,Břehy,Olšina,Březina,Hubálov,Loukov,Sezemice,Doubrava,Loukovec,Koryta|50.540|15.074|
+294 12|Příhrazy,Žehrov,Skokovy,Žďár|50.531|15.073|
+294 13|Chlístov,Podhora,Drahotice,Buřínsko 1.díl,Rostkov,Buřínsko 2.díl,Strážiště,Ouč,Sovenice,Mohelnice nad Jizerou|50.692|14.995|
+294 14|Jivina|50.554|14.947|
+294 15|Klášter Hradiště nad Jizerou|50.523|14.945|
+294 21|Bělá pod Bezdězem,Vrchbělá,Hlínoviště|50.501|14.804|
+294 23|Plužná,Čistá|50.474|14.804|
+294 24|Březovice|50.471|14.734|
+294 25|Krásná Ves,Víska,Líny,Katusice,Březinka,Spikaly,Valovice,Kováň,Sudoměř,Bezdědice|50.425|14.792|
+294 26|Doubravice,Krušiny,Kovanec,Zamachy,Kluky,Malé Všelisy,Žebice,Vrátno,Boreč,Trnová|50.461|14.690|
+294 27|Velké Všelisy|50.436|14.759|
+294 28|Chotětov|50.337|14.802|
+294 29|Bezno,Nemyslovice,Sovínky|50.367|14.796|
+294 30|Rokytovec,Malé Horky,Strenice,Horní Cetno,Dolní Cetno,Pětikozly,Doubravička,Niměřice|50.407|14.831|
+294 31|Strašnov,Krnsko,Zámostí,Jizerní Vtelno,Písková Lhota,Řehnice|50.352|14.889|
+294 41|Vinařice,Úherce,Sýčina,Chloumek,Týnec,Dobrovice,Bojetice,Kosořice|50.374|14.952|
+294 42|Újezd,Bratronice,Smilovice,Němčice,Luštěnice,Újezdec,Libichov,Voděrady,Rejšice|50.310|14.953|
+294 43|Vlkava,Vanovice,Čachovice,Struhy,Všejany,Bor,Lipník|50.271|14.961|
+294 45|Charvatce,Jabkenice,Chudíř|50.323|14.999|
+294 46|Pěčice,Žerčice,Holé Vrchy,Ctiměřice,Kobylnice,Semčice|50.351|15.004|
+294 47|Ledce|50.356|15.082|
+294 48|Domousnice|50.394|15.102|
+294 71|Dražice,Benátky nad Jizerou,Zdětín,Sedlec,Kbel|50.307|14.845|
+294 73|Horky nad Jizerou,Brodce,Hrušov|50.327|14.856|
+294 74|Hlavenec,Tuřice,Kačov,Sobětuchy,Kochánky,Podbrahy,Skorkov,Otradovice,Předměřice nad Jizerou|50.415|14.903|
+294 75|Sojovice|50.222|14.762|
+294 76|Kostelní Hlavno,Sudovo Hlavno|50.415|14.903|
+294 77|Mečeříž|50.290|14.737|
+294 78|Slivínko,Dolní Slivno|50.303|14.730|
+294 79|Kojovice,Krpy,Kropáčova Vrutice,Hřivno,Střížovice,Horní Slivno,Košátky,Sušno|50.306|14.657|
+295 01|Horní Bukovina,Horní Rokytá,Mukařov,Hněvousice,Hoškovice,Ptýrovec,Mnichovo Hradiště,Dolní Rokytá,Dobrá Voda,Dneboh|50.543|14.926|
+301 00|Plzeň 3-Vnitřní Město,Valcha,Doudlevce,Radobyčice,Jižní Předměstí,Plzeň 4-Východní Předměstí,Východní Předměstí,Plzeň 2-Doudlevce,Plzeň 3-Doudlevce,Lhota|49.611|13.234|
+307 00|Plzeň 2-Východní Předměstí|49.669|13.315|
+310 00|Vinice-jih|49.745|13.334|
+312 00|Lobzy,Východní Předměstí,Bukovec,Plzeň 2-Východní Předměstí,Doubravka,Plzeň 4-Lobzy,Plzeň 3-Východní Předměstí,Plzeň 4-Červený Hrádek,Plzeň 2-Lobzy,Červený Hrádek|49.721|13.428|
+315 00|Plzeň 2-Božkov|49.745|13.334|
+317 00|Plzeň 3-Radobyčice,Plzeň-Černice,Plzeň 2-Hradiště,Plzeň 2-Koterov,Východní Předměstí,Plzeň 2-Východní Předměstí|49.697|13.416|
+318 00|Plzeň 3-Skvrňany,Nová Hospoda,Skvrňany,Plzeň 3-Nová Hospoda|49.734|13.320|
+320 00|Plzeň 3-Jižní Předměstí,Plzeň 3-Valcha|49.728|13.370|
+321 00|Plzeň-Litice,Litice,Šlovice|49.687|13.351|
+322 00|Plzeň-Radčice,Radčice,Křimice,Plzeň-Křimice|49.763|13.325|
+323 00|Severní Předměstí,Plzeň 1-Bolevec,Plzeň 1-Vinice-jih,Plzeň 1-Severní Předměstí,Bolevec|49.773|13.370|
+326 00|Plzeň 26,Hradiště,Černice,Koterov,Východní Předměstí,Božkov,Letkov|49.641|13.440|
+330 01|Kyšice|49.896|13.284|
+330 02|Dýšina,Nová Huť|49.896|13.284|
+330 03|Chrást|49.896|13.284|
+330 04|Hromnice|49.849|13.441|
+330 05|Dobříč|49.885|13.468|
+330 07|Druztová|49.797|13.449|
+330 08|Senec,Zruč|49.800|13.419|
+330 11|Třemošná,Kostelec,Nynice,Stýskaly,Nevřeň,Habrová,Kokořov,Planá,Příšov,Nadryby|49.816|13.395|
+330 12|Horní Bříza|49.840|13.356|
+330 13|Trnová,Krašovice|49.861|13.324|
+330 14|Ledce|49.822|13.328|
+330 16|Všeruby|49.842|13.229|
+330 17|Chotíkov|49.793|13.318|
+330 21|Líně|49.695|13.257|
+330 22|Zbůch|49.678|13.226|
+330 23|Kamenný Újezd,Přehýšov,Hněvnice,Kbelany,Doubrava,Myslinka,Radějovice,Lochousice,Dolní Sekyřany,Bítov|49.711|13.124|
+330 24|Vlkýš,Heřmanova Huť,Horní Sekyřany|49.717|13.089|
+330 25|Blatnice|49.720|13.156|
+330 26|Tlučná|49.724|13.235|
+330 27|Vejprnice|49.730|13.276|
+330 32|Bdeněves,Kozolupy|49.770|13.235|
+330 33|Hracholusky,Jezná,Plešnice,Rájov,Újezd nade Mží,Kůští,Město Touškov,Kníje,Čeminy,Pňovany|49.782|13.159|
+330 34|Úlice|49.761|13.148|
+330 35|Podmokly,Lipno,Kunějovice,Mostice,Náklov,Popovice,Klenovice,Chrančovice,Luhov,Hunčice|49.868|13.179|
+330 36|Skupeč,Rozněvice,Krsov,Čerňovice,Křelovice,Krukanice,Málkovice,Něšov,Pernarec,Pakoslav|49.871|13.109|
+330 38|Pláň,Ostrov u Bezdružic,Budeč,Číhaná,Hůrky,Štipoklasy,Polínka,Krsy,Vojtěšín,Úněšov|49.908|13.077|
+330 41|Branišov,Nežichov,Dolní Jamné,Světec,Krašov,Potok,Vidžín,Žernovník,Bezvěrov,Buč|49.984|13.031|
+331 01|Nebřeziny,Hvozd,Korýtka,Lomnička,Dražeň,Horní Hradiště,Plasy,Babina,Hodoviz,Vrážné|49.921|13.414|
+331 41|Vysoká Libyně,Ondřejov,Černá Hať,Všehrdy,Chrášťovice,Kozojedy,Křečov,Mladotice,Strážiště,Potvorov|49.968|13.513|
+331 44|Kožlany|49.994|13.541|
+331 51|Dolní Hradiště,Rybnice,Koryta,Kaceřov,Jarov,Čívice,Obora,Kaznějov|49.914|13.496|
+331 52|Nekmíř,Lhotka,Tlucná,Dolní Bělá,Bučí,Líté,Horní Bělá,Mrtník,Loza,Spankov|49.858|13.263|
+331 62|Chlum,Rabštejn nad Střelou,Doubravice,Skelná Huť,Plachtín,Březín,Luková,Nečtiny,Zhořec,Manětín|50.029|13.247|
+331 65|Hluboká,Kračín,Ostrovec,Přehořov,Pastuchovice,Žihle,Velečín,Tis u Blatna,Nový Dvůr,Kalec|50.029|13.326|
+332 01|Tymákov,Mokrouše,Lhůta|49.565|13.456|
+332 02|Sedlec,Starý Plzenec|49.565|13.456|
+332 03|Šťáhlavy|49.565|13.456|
+332 04|Chouzovy,Želčany,Nezvěstice,Losiná,Olešná,Netunice,Milínov,Chlumánky,Žákava,Nebílovy|49.565|13.456|
+332 05|Chválenice|49.565|13.456|
+332 07|Střížovice|49.612|13.458|
+332 09|Štěnovický Borek,Čižice,Štěnovice,Předenice,Nebílovský Borek,Útušice,Robčice|49.565|13.456|
+332 11|Hradec|49.635|13.121|
+332 14|Chotěšov|49.654|13.203|
+333 01|Týnec,Ves Touškov,Lisov,Hoříkovice,Střelice,Nový,Lelov,Honezovice,Losina,Kotovice|49.672|13.195|
+334 01|Biřkov,Nezdice,Vřeskovice,Borovy,Mstice,Otěšice,Lažany,Snopoušovy,Zelené,Oplot|49.531|13.225|
+334 41|Vodní Újezd,Vstiš,Dobřany,Nová Ves|49.657|13.258|
+334 42|Chlumčany|49.633|13.313|
+334 43|Dnešice|49.605|13.264|
+334 44|Dolní Lukavice|49.602|13.344|
+334 45|Řenče|49.580|13.415|
+334 52|Háje,Merklín,Kloušov,Buková,Zemětice,Újezdec,Čelákovy,Ptenín,Lhota,Chalupy|49.541|13.177|
+334 53|Roupov|49.538|13.249|
+334 54|Lužany|49.547|13.316|
+334 55|Horšice|49.532|13.386|
+335 01|Osobovy,Vojovice,Nová Ves u Nepomuka,Starý Smolivec,Nepomuk,Prádlo,Polánka,Bezděkovec,Klášter,Třebčice|49.469|13.482|
+335 03|Dvorec|49.496|13.605|
+335 41|Vrčeň|49.508|13.619|
+335 43|Dožice|49.523|13.704|
+335 44|Kasejovice,Životice,Chloumek,Přebudov,Kladrubce,Polánka,Zahorčičky,Újezd u Kasejovic,Bezděkov,Řesanice|49.463|13.741|
+335 46|Oselce|49.437|13.673|
+335 47|Nekvasovy|49.435|13.626|
+335 51|Měcholupy|49.520|13.533|
+335 54|Žinkovy|49.483|13.489|
+335 55|Neurazy|49.441|13.516|
+335 61|Těnovice,Karlov,Spálené Poříčí,Hořehledy,Lučiště,Záluží,Vlkov,Lipnice,Struhaře|49.625|13.631|
+335 62|Borovno|49.622|13.690|
+335 63|Nechanice,Železný Újezd,Nové Mitrovice,Chynín,Mítov,Číčov,Planiny,Zahrádka,Míšov,Přešín|49.582|13.638|
+335 64|Čížkov|49.540|13.683|
+336 01|Štítov,Myť,Kotousov,Bzí,Hradišťská Lhotka,Zdemyslice,Komorno,Žďár,Louňová,Hradišťský Újezd|49.601|13.568|
+337 01|Nové Město,Hůrky,Veselá,Kařízek (dolní část),Plzeňské Předměstí,Rokycany (Střed),Pavlovsko,Medový Újezd,Rokycany,Těškov|49.750|13.637|
+337 03|Nové Město|49.750|13.637|
+338 01|Holoubkov|49.776|13.693|
+338 05|Mýto|49.789|13.735|
+338 06|Cheznovice|49.779|13.785|
+338 08|Líšná,Svinná,Biskoupky,Plískov,Hlohovičky,Třímany,Kařízek (horní část),Kařez,Terešov,Přísednice|49.885|13.806|
+338 21|Osek|49.776|13.591|
+338 22|Volduchy,Svojkovice|49.776|13.623|
+338 23|Sedlecko|49.806|13.528|
+338 24|Vitinka,Chockov,Březina,Darová,Bezděkov,Vranovice,Břasy,Němčovice,Střapole,Všenice|49.787|13.566|
+338 26|Újezd u Svatého Kříže|49.860|13.569|
+338 28|Skomelno,Svatá Barbora,Vejvanov,Přívětice,Mostiště,Chomle,Kamenec,Radnice,Sklená Huť|49.847|13.642|
+338 41|Klabava|49.753|13.539|
+338 42|Nová Huť,Kocanda,Hrádek|49.719|13.637|
+338 43|Kornatice,Trokavec,Mešno,Štítov,Mirošov,Vísky,Skořice,Myť,Drážky,Kakejcov|49.659|13.592|
+338 44|Dobřív|49.716|13.687|
+338 45|Těně,Strašice|49.751|13.796|
+339 01|Chřepice,Hubenov,Makov,Klatovy IV,Tetětice,Drslavice,Vícenice,Tupadly,Slavošovice,Malechov|49.377|13.305|
+340 04|Debrník,Železná Ruda,Alžbětín,Pancíř,Špičák|49.147|13.229|
+340 12|Býšov,Kámen,Třebýcina,Bezděkov,Chlumská,Lhovice,Přetín,Těšnice,Nedanice,Mezihoří|49.491|13.285|
+340 21|Splž,České Hamry,Javor,Loreta,Janovice nad Úhlavou,Lukavice,Zahorčice,Ondřejovice,Běhařov,Božtěšice|49.283|13.244|
+340 22|Chudenín,Matějovice,Oldřichovice,Milence,Hojsova Stráž,Fleky,Žiznětice,Městiště,Hadrava,Nýrsko|49.293|13.101|
+340 34|Hnačov,Pohoří,Plánice,Vracov,Kvasetice,Lovčice,Skránčice,Křížovice,Zborovy,Nová Plánice|49.362|13.482|
+341 01|Nalžovské Hory-Žďár,Hliněný Újezd,Nový Dvůr,Velešice,Stříbrné Hory,Nalžovské Hory-Zahrádka,Nehodiv,Hejná,Malé Hydčice,Nalžovské Hory-Neprochovy|49.380|13.555|
+341 42|Cihelna,Jarkovice,Boříkovy,Keply,Horní Staňkov,Radvanice,Sluhov,Braníčkov,Bernartice,Častonice|49.300|13.418|
+341 92|Srní,Kavrlík,Filipova Huť,Červená,Opolenec,Podlesí,Tuškov,Zhůří,Vchynice-Tetov I,Svojše|49.087|13.480|
+342 01|Lhota pod Kůstrým,Kadešice,Chmelná,Žichovice,Puchverk,Dolejší Těšov,Strunkov,Podmokly,Rajsko,Hořejší Těšov|49.243|13.759|
+344 01|Spáňov,Draženov,Nový Klíčov,Díly,Novosedelské Hutě,Luženice,Capartice,Novosedly,Nemanice,Radonice|49.414|12.987|
+345 01|Starý Klíčov,Mrákov|49.400|12.960|
+345 02|Kout na Šumavě|49.403|13.002|
+345 06|Loučim,Nové Chalupy,Starý Dvůr,Nevděk,Modlín,Nový Dvůr,Nová Ves,Pomezí,Úlíkov,Smržovice|49.367|13.112|
+345 07|Všeruby|49.341|12.983|
+345 09|Pocinovice|49.343|13.133|
+345 21|Meclov|49.506|12.881|
+345 22|Mnichov,Drahotín,Zámělíč,Šitboř,Otov,Šibanov,Vranov,Šidlákov,Pivoň,Sedlec|49.497|12.764|
+345 25|Svržno,Čečín,Nový Dvůr,Hostouň,Rybník,Doubravka,Mělnice,Horoušany,Černá Hora,Skařez|49.577|12.773|
+345 26|Bělá nad Radbuzou|49.591|12.718|
+345 32|Dolní Folmava,Nová Kubice,Horní Folmava,Česká Kubice|49.349|12.856|
+345 33|Trhanov,Chodov|49.420|12.845|
+345 34|Klenčí pod Čerchovem|49.435|12.815|
+345 35|Postřekov,Mlýnec|49.458|12.807|
+345 43|Srbice,Kanice,Strýčkovice,Hříchovice,Těšovice,Chocomyšl,Únějovice,Kaničky,Všepadly,Zichov|49.508|13.119|
+345 45|Blížejov|49.500|12.989|
+345 61|Ohučov,Nové Dvory,Hlohovčice,Osvračín,Doubrava,Krchleby,Puclice,Poděvousy,Vránov,Mimov|49.571|13.080|
+345 62|Čečovice,Všekary,Bukovec,Horní Kamenice,Kvíčovice,Neuměř,Nemněnice,Štichov,Dolní Kamenice,Holýšov|49.585|13.022|
+346 01|Borovice,Semněvice,Plzeňské Předměstí,Mířkov,Nahošice,Semošice,Výrov,Křakov,Vítání,Horní Metelsko|49.567|12.943|
+347 01|Halže,Dolní Výšina,Obora,Tachov,Horní Výšina,Branka,Ctiboř,Světce,Mýto,Háje|49.831|12.579|
+348 01|Labuť,Pernolec,Jemnice,Maršovy Chody,Hlinné,Mchov,Lhotka,Trnová,Staré Sedliště,Částkov|49.710|12.670|
+348 02|Bor,Čečkovice,Muckov,Borovany,Horní Plezom,Nová Hospoda,Staré Sedlo,Skviřín,Souměř,Lužná|49.712|12.775|
+348 06|Pavlíkov,Újezd pod Přimdou,Diana,Žebráky,Přimda,Třískolupy,Třemešné,Málkov,Nová Ves,Svatá Kateřina|49.617|12.718|
+348 15|Pavlovice,Hostíčkov,Svahy,Kyjov,Pístov,Velká Ves,Kočov,Zliv,Žďár,Boněnov|49.809|12.785|
+349 01|Chotěšovičky,Otročín,Krtín,Milevo,Láz,Krásné Údolí,Sytno,Slavice,Stříbro,Vranov|49.768|13.026|
+349 52|Šipín,Mydlovary,Kokašice,Konstantinovy Lázně,Dlouhé Hradiště,Krasíkov,Cebiv,Okrouhlé Hradiště,Strahov,Poloučany|49.867|12.990|
+349 53|Nová Ves,Horní Polžice,Křivce,Pačín,Kořen,Čeliv,Domaslav,Kamýk,Vysoké Jamné,Řešín|49.890|12.989|
+349 61|Kladruby,Pozorka|49.715|12.982|
+350 02|Mýtina,Nebanice,Podlesí,Hůrka,Loužek,Háje,Klest,Mokřina,Zelený Háj,Mostov|50.003|12.444|
+351 01|Horní Lomany,Slatina,Mýtinka,Dolní Lomany,Františkovy Lázně|50.128|12.354|
+351 24|Hranice|50.305|12.176|
+351 34|Chvoječná,Dolní Luby,Chocovice,Kateřina,Povodí,Spálená,Vojtanov,Čižebná,Lesinka,Starý Rybník|50.186|12.423|
+351 35|Plesná,Šneky|50.221|12.347|
+351 37|Luby|50.252|12.406|
+352 01|Aš,Podhradí,Výhledy,Vernéřov,Horní Paseky,Polná,Pastviny,Mokřiny,Nový Žďár,Dolní Paseky|50.224|12.195|
+353 01|Chotěnov-Skláře,Skláře-Chotěnov,Kladská,Krásné,Martinov,Lazy,Zádub,Horní Ves,Prameny,Mariánské Lázně|50.083|12.837|
+354 91|Lázně Kynžvart|50.011|12.625|
+356 01|Vítkov,Královské Poříčí,Podstrání,Kamenice,Arnoltov,Dolní Nivy,Horní Nivy,Sokolov,Rovná,Rozmyšl|50.217|12.627|
+356 04|Dolní Rychnov|50.165|12.645|
+357 01|Rotava|50.296|12.573|
+357 03|Svatava|50.192|12.625|
+357 07|Oloví,Hory,Nové Domy|50.251|12.559|
+357 09|Libnov,Horní Částkov,Květná,Krajková,Lítov,Radvanov,Bernov,Chlum Svaté Maří,Luh nad Svatavou,Habartov|50.230|12.528|
+357 31|Dvory,Horní Slavkov,Krásno,Údolí,Nadlesí|50.169|12.752|
+357 33|Loket|50.186|12.754|
+357 34|Nové Sedlo|50.206|12.738|
+357 35|Mírová,Stará Chodovská,Vintířov,Loučky,Vřesová,Chranišov,Tatrovice,Chodov|50.243|12.747|
+357 51|Kynšperk nad Ohří,Štědrá,Libavské Údolí,Zlatá,Kaceřov,Chotíkov,Kamenný Dvůr,Liboc,Dolní Pochlovice,Dvorečky|50.119|12.530|
+357 55|Hlavno,Bukovany,Dasnice|50.150|12.599|
+358 01|Smolná,Přebuz,Kraslice,Sněžná,Stříbrná,Bublava,Zelená Hora,Kámen,Počátky,Krásná|50.307|12.538|
+360 01|Sadov,Podhoří,Lesov,Pila,Hory,Olšová Vrata,Otovice,Podlesí,Dražov,Březová|50.267|12.897|
+360 04|Bohatice|50.240|12.879|
+360 05|Rybáře|50.234|12.852|
+360 06|Hradiště,Dvory|50.175|13.046|
+360 07|Doubí|50.211|12.829|
+360 10|Sedlec,Rybáře|50.245|12.861|
+360 17|Rosnice,Stará Role,Počerny,Čankov|50.248|12.829|
+360 18|Tašovice|50.214|12.812|
+362 21|Oldřichov,Vysoká Štola,Pozorka,Lesík,Rájec,Nové Hamry,Nejdek,Černava,Bernov,Vysoká Pec|50.333|12.778|
+362 22|Nejdek|50.322|12.729|
+362 25|Lužec,Smolné Pece,Božičany,Mezirolí,Fojtov,Jimlíkov,Nová Role,Děpoltovice,Nivy|50.314|12.806|
+362 33|Hroznětín|50.309|12.872|
+362 34|Merklín|50.328|12.864|
+362 35|Rybná,Potůčky,Stráň,Ryžovna,Horní Blatná,Hřebečná,Abertamy|50.360|12.805|
+362 36|Bludná,Pernink|50.400|12.814|
+362 51|Vršek,Hanušov,Arnoldov,Jáchymov|50.376|12.866|
+362 63|Všeborovice,Dalovice,Vysoká|50.246|12.905|
+362 72|Sedlečko,Pulovice,Radošov,Šemnice,Dubina,Nová Kyselka,Kyselka|50.236|12.957|
+362 73|Vojkovice|50.303|13.016|
+363 01|Nové Město,Maroltov,Vykmanov,Korunní,Mořičov,Zlatý Kopec,Květnová,Hájek,Horní Hrad,Hluboký|50.370|12.894|
+364 01|Tisová,Chylice,Kojšovice,Radyně,Krásné Údolí,Toužim,Smilov,Brť,Komárov,Sedlo|50.041|12.850|
+364 52|Albeřice,Domašín,Kovářov,Pšov,Močidlec,Velký Hlavákov,Ratiboř,Semtěš,Kobylé,Prohoř|50.165|13.166|
+364 53|Kostrčany,Vrbice,Žďárek,Čichořice,Podštěly,Mokrá,Jeřeň,Číhání,Jablonná,Radotín|50.151|13.262|
+364 61|Dobrá Voda,Bezvěrov,Horní Kramolín,Mrázov,Teplá,Křepkovice,Heřmanov,Dřevohryzy,Pěkovice,Služetín|49.988|12.962|
+364 64|Vodná,Krásný Jez,Bečov nad Teplou,Chodov,Měchov,Teplička,Cihelny,Nová Ves|50.094|12.811|
+364 71|Stružná,Hlineč,Mirotice,Údrč,Polom,Těšetice,Německý Chloumek,Skoky,Číhaná,Peklo|50.183|13.006|
+370 01|Koroseky,Hradce,Hlinsko,Homole,Litvínovice,Vráto,České Budějovice 4,Slavče,Závraty,Planá|48.923|14.389|
+370 04|České Budějovice 3|48.924|14.468|
+370 05|České Budějovice 2|48.924|14.468|
+370 06|Stará Pohůrka,České Budějovice 5,Hůrka,Ohrazení,Dubičné,Nedabyle,Ohrazeníčko,Srubec,Doubravice,Zaliny|48.945|14.553|
+370 07|Opalice,Radostice,Vidov,Doudleby,Straňany,Milíkovice,Krasejovka,Kosov,Borovnice,Rančice|48.885|14.403|
+370 08|České Budějovice 6,Staré Hodějovice|48.946|14.521|
+370 10|České Budějovice 3,Úsilné,Borek|49.018|14.504|
+370 11|České Budějovice 2|49.018|14.504|
+370 18|České Budějovice 20|49.018|14.504|
+373 01|Temelín|49.193|14.349|
+373 02|Neznašov|49.232|14.380|
+373 03|Koloděje nad Lužnicí|49.253|14.424|
+373 04|Chrášťany|49.296|14.387|
+373 11|Ledenice|48.933|14.619|
+373 12|Třebeč,Lhota,Vrcov,Nepomuk,Dvorec,Kramolín,Šalmanovice,Růžov,Lipnice,Petrovice|48.873|14.678|
+373 14|Komařice,Sedlo,Stradov|48.878|14.546|
+373 15|Nová Ves|48.921|14.529|
+373 16|Dobrá Voda u Českých Budějovic|48.972|14.533|
+373 22|Ločenice|48.824|14.527|
+373 23|Svatý Jan nad Malší|48.824|14.508|
+373 24|Římov,Dolní Římov,Horní Římov,Horní Vesce,Kladiny,Dolní Vesce|48.856|14.487|
+373 31|Olešnice|48.841|14.705|
+373 32|Jílovice|48.889|14.727|
+373 33|Klažary,Konratice,Božejov,Dlouhá Stropnice,Trpnouze,Štiptoň,Obora,Meziluží,Kamenná,Dobrá Voda|48.800|14.662|
+373 34|Byňov|48.816|14.802|
+373 35|Horní Stropnice,Bedřichov,Paseky|48.761|14.735|
+373 36|Rychnov u Nových Hradů|48.750|14.667|
+373 41|Jaronice,Opatovice,Vlhlavy,Břehov,Kostelec,Líšnice,Dasný,Bavorovice,Hroznějovice,Žabovřesky|48.998|14.354|
+373 43|Buzkov,Purkarec,Jeznice|49.156|14.450|
+373 44|Zliv|49.066|14.366|
+373 46|Pištín|49.046|14.335|
+373 47|Sedlec|49.073|14.287|
+373 48|Velice,Plástovice,Zbudov,Radomilice,Lékařova Lhota,Česká Lhota,Hlavatce,Dubenec,Nákří,Záblatíčko|49.123|14.361|
+373 49|Mydlovary|49.091|14.354|
+373 50|Olešník|49.107|14.364|
+373 51|Dříteň|49.143|14.346|
+373 61|Hrdějovice|49.019|14.479|
+373 62|Chotýčany|49.067|14.521|
+373 63|Vitín,Mazelov,Ševětín|49.090|14.546|
+373 64|Dynín|49.137|14.631|
+373 65|Lhota,Horní Bukovsko,Hartmanice,Neplachov,Bzí,Popovice,Dolní Bukovsko,Sedlíkovice,Pelejovice,Hvozdno|49.129|14.660|
+373 66|Žimutice|49.204|14.510|
+373 71|Dubičné,Jivno,Hlincová Hora,Rudolfov,Libníč,Jelmo,Adamov,Hůry|48.981|14.539|
+373 72|Hrutov,Dolní Slověnice,Horní Slověnice,Hůrky,Hvozdec,Lhotice,Červený Újezdec,Lišov,Velechvín,Levín|49.042|14.607|
+373 73|Libín,Vlkovice,Dolní Miletín,Slavošovice,Horní Miletín,Štěpánovice|48.970|14.684|
+373 81|Kamenný Újezd|48.898|14.446|
+373 82|Poříčí,Včelná,Boršov nad Vltavou,Březí|48.929|14.451|
+373 84|Kaliště u Lipí,Třebín,Čakov,Čakovec,Holašovice,Habří,Kvítkovice,Záboří,Holubovská Bašta,Lipí|48.974|14.318|
+374 01|Čeřejov,Něchov,Slavče,Todně,Keblany,Polžov,Čížkrajice,Dolní Stropnice,Buková,Petříkov|48.868|14.618|
+375 01|Sedlec,Bohunice,Týn nad Vltavou,Smilovice,Modrá Hůrka,Koloměřice,Tuchonice,Dobšice,Horní Kněžeklady,Hněvkovice na levém břehu Vltavy|49.281|14.270|
+377 01|Jindřichův Hradec III,Kačlehy,Hrutkov,Dvoreček,Políkno,Jindřichův Hradec II,Jindřiš,Jindřichův Hradec I,Buk,Najdek|49.146|15.006|
+378 01|Lásenice|49.074|14.970|
+378 02|Nová Ves,Příbraz,Pístina,Dolní Lhota,Horní Lhota,Plavsko,Dolní Žďár,Vydří,Stráž nad Nežárkou,Dvorce|48.901|14.984|
+378 03|Majdalena|48.961|14.861|
+378 04|Žíteč,Lutová,Hamr,Staňkov,Chlum u Třeboně,Mníšek,Libořezy,Mirochov|49.002|14.916|
+378 05|Klikov|48.906|14.914|
+378 06|Tušť,Suchdol nad Lužnicí,Hrdlořezy,Žofina Huť,Halámky,Bor,Františkov|48.891|14.890|
+378 07|Rapšach|48.879|14.933|
+378 08|Dvory nad Lužnicí|48.853|14.900|
+378 09|Nová Ves nad Lužnicí|48.811|14.926|
+378 10|České Velenice|48.769|14.964|
+378 16|Kolence,Jemčina,Klec,Záblatí,Frahelž,Lužnice,Lomnice nad Lužnicí,Smržov,Ponědraž,Ponědrážka|49.091|14.790|
+378 17|Novosedly nad Nežárkou|49.081|14.822|
+378 18|Stříbřec|49.030|14.878|
+378 21|Mnich,Lipovka,Doňov,Rosička,Kardašova Řečice,Vícemil,Plasná,Světce,Pohoří,Březina|49.163|14.885|
+378 24|Pluhův Žďár|49.231|14.878|
+378 25|Deštná|49.265|14.924|
+378 26|Lodhéřov|49.215|14.960|
+378 31|Horní Pěna|49.104|15.042|
+378 32|Číměř|49.061|15.074|
+378 33|Blato,Hůrky,Nová Bystřice,Sedlo,Albeř,Artolec,Hradiště,Senotín,Klášter,Lhota|49.071|15.073|
+378 41|Kruplov,Jarošov nad Nežárkou|49.182|15.066|
+378 42|Bednáreček,Starý Bozděchov,Nová Včelnice,Kostelní Radouň,Lovětín,Hadravova Rosička,Okrouhlá Radouň,Bednárec,Kamenný Malíkov,Zdešov|49.210|15.144|
+378 43|Horní Radouň|49.257|15.006|
+378 46|Roseč|49.128|14.911|
+378 52|Blažejov|49.142|15.097|
+378 53|Strmilov,Terezín,Maršov,Heřmaneč,Domašín,Česká Olešná,Světlá,Olšany,Sumrakov,Jilem|49.158|15.199|
+378 55|Popelín|49.214|15.184|
+378 56|Studená|49.185|15.287|
+378 58|Velká Lhota|49.141|15.336|
+378 61|Člunek|49.111|15.127|
+378 62|Kunžak|49.121|15.190|
+378 71|Staré Hobzí|49.010|15.453|
+378 72|Písečné|48.965|15.462|
+378 73|Dešná|48.958|15.543|
+378 81|Slavětín,Cizkrajov,Hluboká,Skalka,Vitíněves,Mutná,Modletice,Nová Ves,Mutišov,Slavonice|48.982|15.399|
+378 82|Staré Město pod Landštejnem|49.001|15.369|
+378 83|Český Rudolec|49.068|15.324|
+378 91|Budíškovice|49.076|15.531|
+378 92|Budeč|49.087|15.590|
+379 01|Mladošovice,Spolí,Kojákovice,Hrachoviště,Nová Hlína,Třeboň I,Holičky,Mláka,Třeboň II,Stará Hlína|48.935|14.735|
+380 01|Červený Hrádek,Chlumec,Ostojkovice,Báňovice,Markvarec,Lipnice,Dačice V,Horní Radíkov,Kostelní Vydří,Borek|49.102|15.580|
+381 01|Nové Dobrkovice,Červený Dvůr,Rájov,Sedlice,Práčov,Záluží,Zahořánky,Latrán,Nové Spolí,Novosedly|48.806|14.297|
+382 01|Dolní Třebonín|48.855|14.410|
+382 02|Zlatá Koruna|48.855|14.370|
+382 03|Rojšín,Chlumeček,Nová Ves,Chlum,České Chalupy,Holubov,Bohouškovice,Lhotka,Rychtářov,Kovářov|48.914|14.249|
+382 06|Brloh|48.930|14.219|
+382 08|Chvalšiny|48.854|14.211|
+382 11|Zátoňské Dvory,Svéraz,Suš,Hašlovice,Slavkov,Větřní,Bohdalovice,Němče,Kaliště,Zátoň|48.732|14.333|
+382 16|Světlík|48.732|14.211|
+382 18|Přízeř,Rožmberk nad Vltavou|48.660|14.346|
+382 21|Přelštice,Kladné,Kájov|48.806|14.237|
+382 22|Hořice na Šumavě|48.766|14.178|
+382 23|Černá v Pošumaví|48.738|14.111|
+382 26|Olšina,Hory,Milná,Hůrka,Horní Planá,Muckov,Mokrá,Dolní Vltavice,Hodňov,Kovářov|48.778|14.096|
+382 29|Boletice|48.825|14.217|
+382 31|Mirkovice|48.811|14.391|
+382 32|Výheň,Dolní Svince,Mojné,Dlouhá,Bor,Zahrádka,Rozpoutí,Chodeč,Žalčice,Zaluží|48.789|14.476|
+382 41|Bělá,Blansko,Bukovsko,Lužnice,Hněvanov,Hartunkov,Kuří,Dobechov,Blažkov,Čeřín|48.658|14.583|
+382 42|Hubenov,Kaplice-nádraží,Raveň|48.745|14.298|
+382 72|Jenín,Všeměřice,Rybník,Trojany,Dolní Dvořiště|48.639|14.407|
+382 73|Ostrov,Vyšší Brod,Těchoraz,Studánky,Herbertov,Dolní Drkolná,Malšín,Lachovice,Dolní Jílovice,Hrudkov|48.674|14.289|
+382 76|Loučovice|48.620|14.258|
+382 78|Lipno nad Vltavou,Nové Domky,Slupečná|48.639|14.229|
+382 79|Blatná,Frymburk,Přední Výtoň|48.696|14.196|
+382 81|Besednice|48.790|14.557|
+382 82|Benešov nad Černou|48.729|14.627|
+382 83|Pohorská Ves|48.760|14.592|
+382 91|Malonty|48.686|14.577|
+382 92|Rožmitál na Šumavě|48.701|14.388|
+382 93|Český Heršlák,Horní Dvořiště|48.599|14.423|
+383 01|Smědeček,Ovesné,Kralovice,Tisovka,Lučenice,Zvěřenice,Hoříkovice,Skříněřov,Smědeč,Blažejovice|48.952|14.169|
+384 01|Nebahovy,Chlístovice|49.006|14.052|
+384 02|Lhenice|48.995|14.150|
+384 03|Ktiš|48.917|14.133|
+384 04|Chroboly|48.956|14.067|
+384 11|Malovice,Dolní Chrášťany,Malovičky,Babice,Hláska,Netolice,Vodice,Třešňový Újezdec,Hrbov,Mahouš|49.091|14.226|
+384 21|Dachov,Vícemily,Běleč,Horní Kožlí,Vojslavice,Dolní Kožlí,Horouty,Švihov,Kosmo,Drslavice|49.057|13.918|
+384 22|Vlachovo Březí,Beneda,Doubrava,Dolní Nakvasovice,Želibořice,Lipovice,Uhřice,Borčice,Dubská Lhota,Chocholatá Lhota|49.081|13.958|
+384 25|Dub|49.108|14.012|
+384 26|Strunkovice nad Blanicí|49.084|14.055|
+384 27|Vitějovice|49.046|14.073|
+384 32|Lažiště|49.038|13.928|
+384 33|Záblatí|48.998|13.931|
+384 41|Zbytiny|48.943|13.978|
+384 42|Lenora,Kaplice|48.922|13.793|
+384 43|Strážný|48.909|13.720|
+384 44|Stožec|48.859|13.821|
+384 51|Březová Lada,Polka,Slatina,Bližší Lhota,Žlíbky,České Žleby,Hliniště,Řasnice,Račí,Chlum|48.813|14.062|
+384 62|Nové Chalupy,Láz,Dlouhý Bor,Nová Pec|48.787|13.956|
+384 71|Šumavské Hoštice|49.039|13.872|
+384 72|Zdíkov|49.085|13.697|
+384 73|Studenec,Stachy,Milíkov,Račov,Nový Dvůr,Lhota nad Rohanovem,Mladíkov,Žírec,Putkov,Zdíkovec|49.140|13.754|
+384 81|Hradčany,Dolany,Předenice,Onšovice,Libotyně,Horosedly,Záhoří,Lštění,Budilov,Radhostice|49.100|13.839|
+384 86|Vacov,Miřetice,Ptákova Lhota,Vlkonice|49.137|13.729|
+384 91|Horní Vltavice|48.957|13.759|
+384 92|Borová Lada|48.990|13.660|
+385 01|Korkusova Huť,Modlenice,Trhonín,Bořanovice,Štítkov,Vnarovy,Křesanov,Nové Hutě,Vimperk,Hraběcí Huť|49.036|13.664|
+386 01|Pracejovice,Láz,Podolí,Miloňovice,Petrovice,Přední Ptákovice,Nahošín,Nebřehovice,Čejetice,Rohozná|49.257|13.849|
+387 01|Svaryšov,Litochovice,Doubravice u Volyně,Strunkovice nad Volyňkou,Zechovice,Marčovice,Černětice,Starov,Račí,Zlešice|49.213|13.928|
+387 06|Malenice|49.126|13.883|
+387 11|Katovice|49.273|13.830|
+387 15|Střelské Hoštice,Kozlov|49.298|13.756|
+387 16|Strašice,Štěchovice,Zvotoky,Tažovice,Vojnice,Krejnice,Hodějov,Škůdra,Novosedly,Kladruby|49.202|13.730|
+387 19|Kváskovice,Čestice,Nuzín,Vacovice,Zahorčice,Hoslovice,Radkovice,Nová Ves,Drážov,Střídka|49.188|14.003|
+387 20|Kraselov|49.228|13.804|
+387 31|Radomyšl|49.316|13.930|
+387 32|Sedlice|49.377|13.939|
+387 33|Kadov|49.403|13.775|
+387 34|Záboří|49.379|13.827|
+387 35|Doubravice|49.352|13.862|
+387 36|Mečichov|49.348|13.812|
+387 37|Třebohostice|49.333|13.861|
+387 42|Závišín,Kocelovice,Zahorčice,Újezdec,Zámlyní,Řiště,Hornosín,Lnáře,Metly,Záhrobí|49.484|13.867|
+387 43|Bělčice|49.502|13.876|
+387 51|Štěkeň|49.267|14.006|
+387 52|Cehnice|49.215|14.029|
+387 56|Čepřovice|49.155|13.975|
+387 71|Číčenice|49.153|14.231|
+387 72|Libějovice|49.114|14.193|
+387 73|Tourov,Chrást,Čichtice,Útěšov,Měkynec,Blanice,Budyně,Hájek,Netonice,Pivkovice|49.122|14.035|
+387 75|Skočice|49.186|14.104|
+388 01|Bezdědovice,Chobot,Myštice,Paštiky,Podruhlí,Vahlovice,Lažánky,Hněvkov,Kožlí,Mračov|49.444|13.880|
+389 01|Vodňany I,Chelčice,Libějovické Svobodné Hory,Nestanice,Pohorovice,Vodňany II,Újezdec,Křepice,Lidmovice,Újezd|49.151|14.151|
+390 01|Tábor,Větrovy,Čelkovice,Svrabov,Horky|49.414|14.658|
+390 02|Smyslov,Záluží,Čekanice,Tábor,Hlinice|49.420|14.719|
+390 03|Náchod,Tábor,Klokoty|49.436|14.659|
+390 05|Tábor|49.414|14.658|
+391 01|Sezimovo Ústí|49.385|14.685|
+391 02|Sezimovo Ústí|49.385|14.685|
+391 11|Skalice,Strkov,Lom,Doubí,Ústrašice,Třebiště,Radimovice u Želče,Libějice,Lhota Samoty,Zhoř u Tábora|49.376|14.688|
+391 16|Myslkovice|49.299|14.746|
+391 17|Borek,Košice|49.346|14.761|
+391 18|Choustník|49.333|14.838|
+391 20|Radenín|49.369|14.841|
+391 21|Turovec|49.378|14.769|
+391 26|Tučapy|49.291|14.803|
+391 27|Dírná|49.243|14.845|
+391 31|Zahrádka,Drhovice,Nasavrky,Padařov,Třemešná,Balkova Lhota,Vlásenice,Makov,Všechov,Paseka|49.428|14.620|
+391 32|Božejovice|49.462|14.485|
+391 33|Jezviny,Hodkov,Libenice,Pejšova Lhota,Pohoří,Zbelítov,Zvěstonín,Plechov,Předbojov,Boratkov|49.456|14.467|
+391 35|Borotín|49.505|14.613|
+391 36|Sudoměřice u Tábora|49.510|14.659|
+391 37|Rzavá,Beranova Lhota,Polánka,Řevnov,Vrážná,Červené Záhoří,Stoklasná Lhota,Moraveč,Chotoviny,Liderovice|49.475|14.653|
+391 42|Ratibořské Hory|49.463|14.770|
+391 43|Záříčí u Mladé Vožice,Pavlov,Nová Ves u Mladé Vožice,Kříženec,Bzová,Záhoříčko,Úlehle,Blanička,Hoštice,Popovice|49.525|14.812|
+391 52|Smilovy Hory|49.536|14.876|
+391 53|Vodice|49.464|14.909|
+391 55|Radostovice,Pořín,Oblajovice,Kloužovice,Nuzbely,Terezín,Malešín,Hájek,Nové Dvory,Babčice|49.421|14.866|
+391 56|Měšice,Zárybničná Lhota|49.405|14.703|
+391 61|Olší,Řepeč,Skrýchov u Opařan,Slavňovice,Hodušín,Hájky,Oltyně,Nové Dvory,Podboří,Opařany|49.435|14.508|
+391 62|Stádlec|49.380|14.495|
+391 65|Nuzice,Černýšovice,Křída,Blatec,Dobronice u Bechyně,Haškovcova Lhota,Hutě,Záhoří,Hodonice,Hvožďany|49.298|14.488|
+391 71|Březnice|49.252|14.514|
+391 72|Sudoměřice u Bechyně|49.290|14.538|
+391 73|Hlavatce|49.295|14.621|
+391 74|Želeč|49.318|14.647|
+391 75|Malšice,Nové Lány,Všechlapy,Bečice,Obora,Dudov,Maršov,Hnojná Lhotka,Dražičky,Vyhnanice|49.364|14.579|
+391 76|Slapy|49.387|14.617|
+391 81|Veselí nad Lužnicí II,Žíšov,Horusice,Drahov,Sviny,Hamr,Kundratice,Val,Borkovice,Zálší|49.188|14.684|
+392 01|Vlastiboř,Záříčí,Nová Ves,Nedvědice,Hlavňov,Mlýny,Svinky,Psárov,Dráchov,Chotěmice|49.258|14.637|
+393 01|Myslov,Zajíčkov,Chaloupky,Ostrovec,Letny,Částkovice,Petrkov,Rohovka,Čelistná,Putimov|49.394|15.113|
+394 01|Rynárec|49.390|15.235|
+394 02|Dobrá Voda|49.358|15.270|
+394 03|Nová Buková,Turovka,Hříběcí,Horní Ves,Chrástov,Těšenov,Bělá,Černov,Horní Cerekev|49.346|15.297|
+394 04|Nový Rychnov|49.383|15.366|
+394 05|Vyskytná|49.428|15.366|
+394 09|Kojčice|49.476|15.256|
+394 11|Cetoraz|49.455|14.957|
+394 12|Obrataň|49.425|14.944|
+394 13|Kámen|49.423|15.016|
+394 14|Leskovice|49.430|15.081|
+394 15|Nová Cerekev|49.417|15.117|
+394 21|Útěchovičky,Rovná,Březina,Litohošť,Arneštovice,Vítovice,Lesná,Útěchovice,Mašovice,Kyjov|49.461|15.100|
+394 22|Buřenice,Štědrovice,Skoranovice,Čeněnice,Blažnov,Kramolín,Jedlina,Kateřinky,Košetice,Chyšná|49.553|15.066|
+394 24|Křešín|49.582|15.044|
+394 26|Lukavec|49.565|14.990|
+394 27|Vyklantice|49.546|15.077|
+394 28|Velká Chyška|49.512|15.037|
+394 43|Mladé Bříště|49.492|15.335|
+394 44|Želiv|49.530|15.222|
+394 45|Křelovice|49.537|15.169|
+394 46|Červená Řečice|49.511|15.178|
+394 51|Kaliště|49.593|15.304|
+394 52|Kejžlice|49.590|15.393|
+394 56|Senožaty|49.569|15.198|
+394 59|Koberovice|49.588|15.263|
+394 61|Božejov|49.362|15.156|
+394 62|Libkova Voda|49.377|15.191|
+394 63|Častrov|49.308|15.180|
+394 64|Počátky|49.260|15.240|
+394 68|Horní Vilímeč,Lítkovice,Žirovnice,Polesí,Heřmaneč,Vesce,Jakubín,Štítné,Stojčín,Stranná|49.230|15.262|
+394 70|Březí,Johanka,Veselá,Dráchov,Vodná,Nový Drahoňov,Pravíkov,Nová Ves,Rutov,Perky|49.436|15.162|
+394 91|Bohdalín|49.308|15.016|
+394 92|Mnich|49.298|14.966|
+394 93|Chválkov|49.327|14.968|
+394 94|Lidmaň,Dobešov,Panské Mlýny,Hojava,Bohutín,Svatava,Lidmaňka,Černovice,Vackov,Střítež|49.382|15.037|
+394 95|Křeč|49.389|14.917|
+394 96|Těmice|49.352|15.060|
+395 01|Sudkův Důl,Velká Černá,Zhořec,Bratřice,Věžná,Důl,Bezděkov,Bedřichov,Těchobuz,Cetule|49.406|14.926|
+396 01|Čejov,Hojkovy,Staré Hutě,Jiřičky,Nečice,Otavožaty,Lhotka,Děkančice,Mysletín,Bolechov|49.566|15.379|
+397 01|Varvažov,Chrastiny,Zlivice,Dubí Hora,Nová Dobev,Bošovice,Nový Dvůr,Dolní Novosedly,Borečnice,Semice|49.439|14.143|
+397 02|Písek 2|49.343|14.141|
+398 01|Mirotice|49.429|14.037|
+398 04|Vrábsko,Stráž,Mišovice,Svučice,Smetanova Lhota,Lety,Myslín,Obora u Cerhonic,Ráztely,Jarotice|49.464|14.106|
+398 06|Mirovice|49.516|14.036|
+398 07|Staré Sedlo,Orlík nad Vltavou|49.504|14.167|
+398 11|Štětice,Těšínov,Budičovice,Nová Ves u Protivína,Heřmaň,Protivín,Krč,Záboří,Žďárské Chalupy,Milenovice|49.226|14.096|
+398 15|Tálín|49.248|14.227|
+398 16|Albrechtice nad Vltavou|49.253|14.303|
+398 17|Chřešťovice|49.323|14.289|
+398 18|Horní Záhoří,Dolní Záhoří,Záhoří|49.345|14.213|
+398 19|Kluky|49.317|14.245|
+398 21|Kestřany|49.269|14.071|
+398 22|Ražice|49.241|14.102|
+398 31|Čížová,Nová Ves|49.357|14.093|
+398 32|Nová Vráž,Stará Vráž,Vráž u Písku|49.389|14.128|
+398 33|Dolní Ostrovec,Horní Ostrovec,Ostrovec|49.421|14.117|
+398 34|Kučeř|49.434|14.246|
+398 35|Oslov|49.399|14.212|
+398 42|Veselíčko|49.388|14.357|
+398 43|Rakov,Okrouhlá,Podolsko,Červená,Srlín,Zběšičky,Popovec,Rastory,Křenovice,Bojenice|49.341|14.353|
+398 47|Slabčice|49.327|14.338|
+398 48|Jetětice|49.386|14.293|
+398 51|Sepekov|49.429|14.418|
+398 52|Nadějkov|49.503|14.479|
+398 53|Chyšky|49.523|14.428|
+398 55|Kovářov|49.518|14.278|
+398 58|Kostelec nad Vltavou|49.500|14.212|
+398 59|Hrejkovice|49.474|14.291|
+399 01|Záluží,Vůsí,Řenkov,Zahořany,Zbislav,Březí,Zhoř,Klokočov,Pechova Lhota,Velká|49.517|14.436|
+400 01|Bukov,Klíše,Ústí nad Labem-centrum,Vaňov,Předlice|50.681|14.010|
+400 02|Čermná,Libov,Lipová,Arnultovice,Radešín,Mírkov,Žďár,Malé Chvojno,Žďárek,Luční Chvojno|50.740|14.083|
+400 03|Kojetice,Střekov|50.645|14.088|
+400 04|Suchá,Moravany,Milbohov,Koštov,Hostovice,Újezd,Radejčín,Trmice,Stebno,Chvalov|50.617|14.000|
+400 07|Krásné Březno|50.671|14.082|
+400 10|Všebořice,Český Újezd,Střížovice|50.683|14.000|
+400 11|Chuderovec,Chuderov,Ústí nad Labem-Severní terasa,Žežice|50.699|14.042|
+403 01|Dolní Zálezly|50.597|14.043|
+403 02|Církvice,Sebuzín|50.590|14.038|
+403 13|Habří,Stadice,Řehlovice,Brozánky,Hliňany,Habrovany|50.620|13.944|
+403 17|Přestanov,Chabařovice|50.687|13.920|
+403 21|Brná|50.619|14.079|
+403 22|Olešnice,Svádov|50.662|14.118|
+403 23|Horní Zálezly,Doubravice,Homole u Panny,Týniště,Řetouň,Lhota pod Pannou,Leština,Bláhov,Byňov,Haslice|50.598|14.043|
+403 27|Tašov,Čeřeniště,Němčí,Březí,Proboštov,Rýdeč,Pohoří,Malečov|50.614|14.136|
+403 31|Mojžíř,Neštěmice,Ryjice|50.681|14.114|
+403 32|Neštědice,Roztoky,Povrly|50.671|14.139|
+403 34|Velké Chvojno|50.732|14.037|
+403 35|Libouchec|50.758|14.041|
+403 36|Tisá|50.785|14.031|
+403 37|Petrovice,Krásný Les|50.789|13.976|
+403 38|Telnice,Liboňov,Varvažov|50.728|13.963|
+403 39|Žandov,Chlumec,Stradov|50.707|13.946|
+403 40|Skorotice,Habrovice,Strážky,Božtěšice|50.689|14.008|
+405 02|Děčín XVII-Jalůvčí,Děčín XXI-Horní Oldřichov,Děčín XXVIII-Folknáře,Děčín VIII-Dolní Oldřichov,Václavov-Děčín XXII,Malšovice,Prostřední Žleb-Děčín XV,Vilsnice-Děčín XII,Podmokly-Děčín IV,Děčín XXIV-Krásný Studenec|50.732|14.152|
+405 05|Nová Ves-Děčín XX,Bynov-Děčín IX,Děčín XX-Nová Ves,Děčín IX-Bynov|50.732|14.152|
+407 01|Modrá,Sněžník,Martiněves,Kamenec,Jílové,Kamenná|50.762|14.106|
+407 03|Prosetín,Choratice,Dobkovice,Poustka|50.712|14.163|
+407 11|Děčín XXXI-Křešice,Děčín XXXIII-Nebočady,Děčín XXXII-Boletice nad Labem,Lesná-Děčín XXXV,Velká Veleň-Děčín XXX,Boletice nad Labem-Děčín XXXII,Nebočady-Děčín XXXIII,Těchlovice,Křešice-Děčín XXXI,Děčín XXXV-Lesná|50.696|14.205|
+407 13|Kámen,Ludvíkovice|50.810|14.268|
+407 14|Janov,Bynovec,Labská Stráň,Růžová,Arnoltice,Kamenická Stráň|50.860|14.265|
+407 15|Všemily,Srbská Kamenice|50.838|14.373|
+407 16|Vysoká Lípa,Jetřichovice,Rynartice|50.861|14.355|
+407 17|Hřensko,Mezná|50.874|14.242|
+407 21|Janská,Kunratice,Česká Kamenice,Kerhartice,Líska,Dolní Kamenice,Studený,Horní Kamenice,Lipnice,Huníkov|50.804|14.363|
+407 22|Horní Habartice,Benešov nad Ploučnicí,Fojtovice,Malá Veleň,Ovesná,Jedlka,Mlatce,Heřmanov,Blankartice,Dolní Habartice|50.762|14.341|
+407 23|Františkov nad Ploučnicí,Malý Šachov|50.726|14.327|
+407 25|Rytířov,Merboltice,Rychnov,Čáslav,Sluková,Verneřice,Loučky,Příbram,Valkeřice,Starý Šachov|50.697|14.238|
+407 29|Karlovka,Velká Bukovina,Malá Bukovina|50.744|14.394|
+407 41|Dobrná,Brložec|50.770|14.293|
+407 42|Stará Oleška,Markvartice,Veselé,Františkův Vrch,Huntířov,Nová Oleška|50.801|14.335|
+407 44|Krásné Pole,Dolní Chřibská,Horní Chřibská,Chřibská|50.852|14.502|
+407 45|Hillův Mlýn,Dolní Falknov,Mlýny,Falknov,Kytlice|50.811|14.503|
+407 46|Doubice,Krásná Lípa,Sněžná,Kamenná Horka,Kyjov,Zahrady,Krásný Buk,Dlouhý Důl,Vlčí Hora,Hely|50.919|14.480|
+407 47|Varnsdorf|50.911|14.618|
+407 51|Rybniště,Nová Chřibská|50.880|14.515|
+407 52|Světliny 1.díl,Studánka|50.912|14.560|
+407 53|Starý Jiříkov,Filipov,Loučné,Nový Jiříkov,Jiříkov|51.001|14.564|
+407 55|Světliny 2.díl,Kateřina,Dolní Podluží|50.880|14.595|
+407 56|Jiřetín pod Jedlovou,Rozhled,Lesné|50.874|14.575|
+407 57|Horní Podluží,Ladečka,Žofín,Světlík|50.881|14.546|
+407 60|Brtníky,Kopec|50.947|14.441|
+407 61|Staré Křečany,Nové Křečany,Panský|50.950|14.496|
+407 77|Šluknov,Císařský,Kunratice,Harrachov,Královka,Rožany,Nové Hraběcí,Království|51.004|14.453|
+407 78|Janovka,Leopoldka,Velký Šenov,Knížecí,Staré Hraběcí,Malý Šenov|50.981|14.408|
+407 79|Salmov,Mikulášovice,Tomášov,Mikulášovičky|50.974|14.389|
+407 80|Dolina,Vilémov|50.848|14.360|
+407 81|Lipová,Liščí|51.011|14.360|
+407 82|Nová Víska,Dolní Poustevna,Karlín,Lobendava,Marketa,Severní,Horní Poustevna|51.008|14.283|
+408 01|Rumburk 3-Dolní Křečany,Valdek,Rumburk 1,Jedlová,Rumburk 2-Horní Jindřichov|50.922|14.533|
+410 02|Chotiměř,Vchynice,Bílinka,Lukavec,Boreč,Siřejovice,Lhotka nad Labem,Malé Žernoseky,Úpohlavy,Keblice|50.548|14.001|
+411 01|Žalhostice,Píšťany|50.523|14.091|
+411 03|Libochovany|50.567|14.039|
+411 08|Újezd,Hněvice,Mošnice,Račice,Štětí,Brocno,Předonín,Velký Hubenov,Počeplice,Křešov|50.500|14.438|
+411 11|Sulejovice|50.499|14.037|
+411 12|Čížkovice|50.484|14.028|
+411 13|Třebenice|50.476|13.990|
+411 14|Vlastislav|50.497|13.955|
+411 15|Blešno,Sutom,Šepetely,Děkovka,Podsedice,Skalice,Lhota,Kocourov,Dlažkovice,Chodovlice|50.480|13.904|
+411 16|Klapý,Lkáň|50.431|14.007|
+411 17|Levousy,Černiv,Křesín,Slatina,Libochovice,Radovesice,Poplze,Horka,Žabovřesky nad Ohří,Dubany|50.388|13.975|
+411 18|Budyně nad Ohří|50.404|14.126|
+411 19|Brníkov,Mšené-lázně,Vrbice,Pohořice,Radešín,Charvatce,Martiněves,Podbradec|50.377|14.079|
+411 20|Ředhošť,Ječovice|50.352|14.077|
+411 21|Vrbičany|50.463|14.085|
+411 31|Bílý Újezd,Velemín|50.547|13.976|
+411 32|Milešov|50.539|13.935|
+411 33|Litochovice nad Labem,Prackovice nad Labem|50.559|14.032|
+411 41|Žitenice,Pohořany|50.555|14.157|
+411 42|Ploskovice|50.560|14.198|
+411 45|Julčín,Drahobuz,Jištěrpy,Náčkovice,Zimoř,Ličenice,Encovany,Lhota,Dolní Vysoké,Kalovice|50.529|14.371|
+411 46|Liběšice|50.569|14.289|
+411 47|Polepy,Vrutice|50.506|14.264|
+411 48|Zahořany,Křešice,Nučnice|50.530|14.217|
+411 55|Terezín|50.511|14.150|
+411 56|Bohušovice nad Ohří|50.493|14.150|
+411 62|Sukorady|50.531|14.432|
+411 64|Vrbice|50.483|14.287|
+411 71|Chodouny|50.473|14.251|
+411 72|Kochovice,Hoštka|50.485|14.329|
+411 73|Chcebuz|50.483|14.423|
+411 74|Snědovice|50.504|14.388|
+411 81|Brozany nad Ohří|50.408|14.268|
+411 82|Doksany|50.455|14.161|
+411 83|Židovice,Hrobce|50.446|14.233|
+411 84|Straškov,Straškov-Vodochody,Vodochody|50.367|14.250|
+411 85|Horní Beřkovice|50.359|14.347|
+411 86|Bechlín|50.416|14.341|
+411 87|Krabčice,Rovné|50.405|14.301|
+412 01|Miřejovice,Nové Kopisty,Malíč,Velké Žernoseky,Mlékojedy,Lbín,Michalovice,Za nemocnicí,Dolní Týnec,Chudoslavice|50.553|14.109|
+413 01|Lounky,Záluží,Nové Dvory,Vražkov,Brzánky,Břežany nad Ohří,Kostelec nad Ohří,Kyškovice,Kostomlaty pod Řípem,Písty|50.480|14.241|
+415 01|Drahkov,Suché,Hudcov,Kvítkov,Nová Ves,Srbice,Trnovany,Újezdeček,Prosetice,Teplice|50.646|13.879|
+415 03|Řetenice|50.638|13.805|
+415 10|Sobědruhy|50.661|13.854|
+417 01|Dubí|50.686|13.786|
+417 02|Běhánky,Drahůnky,Bystřice|50.680|13.807|
+417 03|Pozorka,Mstišov|50.661|13.794|
+417 04|Křižanov,Hrob,Verneřice,Mlýny|50.651|13.714|
+417 05|Dlouhá Louka,Hrad Osek,Osek|50.645|13.650|
+417 12|Proboštov,Přítkov|50.668|13.836|
+417 13|Modlany|50.651|13.895|
+417 22|Háj u Duchcova,Domaslavice|50.631|13.713|
+417 23|Košťany,Střelná|50.655|13.755|
+417 24|Oldřichov,Jeníkov|50.636|13.755|
+417 25|Lahošť|50.618|13.765|
+417 31|Novosedlice|50.656|13.823|
+417 32|Cínovec|50.732|13.769|
+417 41|Vrchoslav,Krupka,Horní Krupka,Fojtovice|50.678|13.847|
+417 42|Nové Modlany,Soběchleby,Bohosudov|50.678|13.885|
+417 43|Unčín,Maršov|50.688|13.897|
+417 52|Hostomice|50.588|13.808|
+417 53|Světec,Úpoř,Štrbice|50.576|13.812|
+417 54|Kostomlaty pod Milešovkou|50.560|13.873|
+417 57|Měrunice,Chouč,Hrobčice,Lukov,Žichov,Razice,Štěpánov,Tvrdín,Červený Újezd,Kučlín|50.480|13.818|
+417 61|Úpořiny,Nové Dvory,Nechvalice,Bystřany,Světice|50.623|13.794|
+417 62|Sezemice,Malhostice,Vrahožily,Rtyně nad Bílinou,Velvěty|50.614|13.905|
+417 63|Žalany,Pytlíkov,Černčice,Mošnov,Bžany,Lysec,Bílka,Žim,Lbín,Lhenice|50.590|13.906|
+417 65|Křemýž,Němečky,Ohníč,Dolánky,Pňovičky|50.597|13.822|
+417 71|Straky,Želénky,Štěrbina,Zabrušany,Všechlapy|50.606|13.789|
+417 72|Ledvice,Chotějovice|50.585|13.772|
+417 81|Moldava|50.721|13.657|
+418 01|Mostecké Předměstí,Újezdské Předměstí,Bílina,Teplické Předměstí,Pražské Předměstí,Chudeřice|50.623|13.794|
+418 04|Bílina|50.548|13.775|
+419 01|Duchcov,Mikulov|50.604|13.746|
+430 01|Bílence,Menhartice,Mezihoří,Radenov,Přečaply,Krásná Lípa,Nová Ves,Nebovazy,Suchdol,Bečov|50.425|13.506|
+430 03|Chomutov|50.461|13.418|
+430 04|Chomutov|50.461|13.418|
+431 01|Spořice|50.441|13.392|
+431 02|Zelená,Lideň,Vysoká|50.447|13.322|
+431 11|Sušany,Pesvice,Otvice,Vinařice,Hošnice,Březenec,Všestudy,Jindřišská,Drmaly,Okořín|50.445|13.554|
+431 14|Strupčice|50.471|13.530|
+431 15|Vrskmaň|50.488|13.496|
+431 21|Svahová,Boleboř,Orasín|50.553|13.409|
+431 32|Jindřichova Ves,Kalek,Načetín|50.570|13.298|
+431 41|Údlice|50.441|13.457|
+431 43|Hrušovany|50.387|13.498|
+431 44|Droužkovice|50.431|13.429|
+431 45|Březno|50.402|13.421|
+431 51|Smilov,Oslovice,Domašín,Petlery,Lestkov,Černýš,Údolíčko,Klášterec nad Ohří,Lužný,Okounov|50.367|13.117|
+431 53|Pětipsy|50.321|13.350|
+431 54|Vilémov|50.301|13.312|
+431 55|Miřetice u Vintířova,Radonice|50.314|13.283|
+431 56|Konice,Mašťov|50.241|13.232|
+431 57|Chbany|50.333|13.430|
+431 58|Vysoká Jedle,Místo|50.455|13.264|
+431 59|Vysoká Pec|50.520|13.470|
+431 63|Perštejn,Ondřejov|50.382|13.110|
+431 82|Hora Svatého Šebestiána|50.510|13.251|
+431 83|Výsluní|50.467|13.237|
+431 84|Kamenné,Měděnec,Dolní Halže,Horní Halže,Kotlina,Mýtinka|50.413|13.118|
+431 86|Kovářská|50.438|13.054|
+431 91|Černý Potok,Loučná,Mezilesí,České Hamry,Háj,Kryštofovy Hamry,Výsada,Vejprty|50.490|13.078|
+432 01|Vojtěchov,Pokutice,Meziříčí,Zahořany,Kadaň,Krásný Dvoreček,Blov,Vintířov,Vinaře,Radechov|50.337|13.274|
+434 01|Dolní Jiřetín,Korozluky,Želenice,Volevčice,Milá,Zaječice,Vysoké Březno,Chrámce,Bělušice,Vtelno|50.561|13.576|
+435 01|Havraň,Saběnice|50.450|13.599|
+435 11|Loučná,Lom|50.613|13.651|
+435 13|Meziboří|50.621|13.599|
+435 21|České Zlatníky,Obrnice,Patokryje,Chanov|50.512|13.698|
+435 22|Braňany,Kaňkov|50.543|13.700|
+435 24|Lužice|50.492|13.754|
+435 26|Bečov|50.450|13.718|
+435 32|Mariánské Radčice|50.574|13.665|
+435 33|Louka u Litvínova|50.574|13.665|
+435 42|Janov,Litvínov-Hamr,Litvínov-Janov,Hamr|50.585|13.564|
+435 43|Černice,Jezeří,Horní Jiřetín,Mariánské Údolí|50.567|13.526|
+435 45|Mikulovice,Nová Ves v Horách,Mníšek|50.592|13.488|
+435 46|Rudolice v Horách,Malý Háj,Lesná,Hora Svaté Kateřiny|50.579|13.416|
+435 47|Brandov|50.632|13.391|
+436 01|Litvínov-Horní Ves,Fláje,Litvínov-Písečná,Křížatky,Lounice,Sedlo,Litvínov-Horní Litvínov,Litvínov-Křížatky,Litvínov-Lounice,Klíny|50.612|13.579|
+436 03|Chudeřín,Litvínov-Chudeřín|50.597|13.593|
+438 01|Stranná,Holetice,Soběsuky,Vikletice,Vidolice,Račetice,Denětice,Libědice,Střezov,Nechranice|50.354|13.462|
+439 01|Černčice|50.361|13.845|
+439 02|Cítoliby|50.333|13.812|
+439 03|Chlumčany|50.335|13.843|
+439 04|Hříškov|50.291|13.864|
+439 05|Panenský Týnec|50.295|13.917|
+439 06|Vrbno nad Lesy|50.322|13.907|
+439 07|Peruc|50.343|13.960|
+439 08|Pátek|50.380|13.938|
+439 09|Slavětín|50.351|13.908|
+439 14|Smolnice|50.309|13.848|
+439 15|Divice,Vinařice|50.276|13.817|
+439 21|Koštice|50.403|13.942|
+439 22|Chožov|50.399|13.859|
+439 23|Lenešice|50.375|13.766|
+439 24|Raná|50.412|13.779|
+439 26|Libčeves|50.453|13.838|
+439 31|Měcholupy|50.267|13.537|
+439 42|Postoloprty|50.360|13.703|
+439 49|Staňkovice|50.350|13.571|
+439 63|Liběšice|50.294|13.621|
+439 65|Hřivice|50.288|13.730|
+439 67|Ročov|50.275|13.686|
+439 68|Domoušice|50.234|13.729|
+439 69|Tuchořice|50.285|13.662|
+439 71|Nepomyšl|50.218|13.313|
+439 72|Krásný Dvůr|50.254|13.368|
+439 75|Libočany|50.333|13.514|
+439 81|Kryry|50.174|13.427|
+439 82|Vroutek|50.180|13.380|
+439 83|Lubenec|50.132|13.313|
+439 84|Blatno|50.097|13.390|
+439 85|Černčice,Petrohrad|50.139|13.437|
+439 86|Strojetice,Běsno|50.174|13.479|
+439 87|Očihovec,Očihov|50.190|13.475|
+439 88|Blšany|50.217|13.471|
+440 01|Jimlín,Vlčí,Židovice,Vojničky,Sulec,Skupice,Bitozeves,Dobroměřice,Hnojnice,Malnice|50.320|13.747|
+441 01|Nahořečice,Dobřenec,Podlesice,Veliká Ves,Nové Třebčice,Široké Třebčice,Vitčice,Podbořanský Rohozec,Mukoděly,Vidhostice|50.265|13.279|
+460 01|Bedřichovka-Liberec XXXIV,Karlov pod Ještědem-Liberec XXXV,Liberec XXXII - Radčice,Novina,Liberec IV - Perštýn,Liberec II - Nové Město,Perštýn-Liberec IV,Svárov,Liberec XXXI - Krásná Studánka,Krásná Studánka-Liberec XXXI|50.775|14.959|
+460 03|Liberec 3|50.775|14.959|
+460 05|Liberec V - Kristiánov,Kristiánov-Liberec V|50.775|14.959|
+460 06|Rochlice-Liberec VI,Liberec VI - Rochlice|50.775|14.959|
+460 07|Liberec III - Jeřáb,Liberec IX - Janův Důl,Jeřáb-Liberec III,Horní Růžodol-Liberec VII,Janův Důl-Liberec IX,Liberec VII - Horní Růžodol|50.775|14.959|
+460 08|Liberec XIX - Horní Hanychov,Horní Hanychov-Liberec XIX,Dolní Hanychov-Liberec VIII,Liberec VIII - Dolní Hanychov|50.775|14.959|
+460 09|Liberec 50|50.775|14.959|
+460 10|Františkov-Liberec X,Liberec XX - Ostašov,Liberec X - Františkov,Liberec XXII - Horní Suchá,Horní Suchá-Liberec XXII,Liberec XVIII - Karlinky,Ostašov-Liberec XX,Karlinky-Liberec XVIII|50.775|14.959|
+460 14|Rudolfov-Liberec XXI,Kateřinky-Liberec XVII,Ruprechtice-Liberec XIV,Liberec XXI - Rudolfov,Liberec XIV - Ruprechtice,Liberec XVII - Kateřinky|50.775|14.959|
+460 15|Starý Harcov-Liberec XV,Kunratice-Liberec XXIX,Liberec XXIX - Kunratice,Liberec XV - Starý Harcov,Liberec XVI - Nový Harcov,Nový Harcov-Liberec XVI|50.775|14.959|
+463 03|Stráž nad Nisou|50.791|15.027|
+463 11|Vratislavice nad Nisou|50.744|15.096|
+463 12|Šimonovice,Jeřmanice,Dlouhý Most,Doubí-Liberec XXIII,Vesec-Liberec XXV,Pilínkov-Liberec XXIV,Liberec XXIV - Pilínkov,Liberec XXIII - Doubí,Hluboká-Liberec XXVIII,Liberec XXV - Vesec|50.706|15.053|
+463 31|Pekařka,Nová Víska,Panenská Hůrka,Fojtka,Oldřichov v Hájích,Vysoká,Chrastava,Horní Vítkov,Filipka,Dolní Chrastava|50.833|14.921|
+463 34|Grabštejn,Donín,Dolní Sedlo,Oldřichov na Hranicích,Hrádek nad Nisou,Loučná,Uhelná,Chotyně,Horní Sedlo,Dolní Suchá|50.849|14.878|
+463 42|Horky,Bezděčín,Roudný,Voděrady,Ondříkovice,Frýdštejn,Anděl Strážce,Kaškovice,Sestroňovice,Jílové|50.693|15.175|
+463 43|Trávníček,Hradčany,Javorník,Hoření Starý Dub,Vlčetín,Kněžičky,Sobákov,Rozstání,Modlibohov,Loukovičky|50.630|15.023|
+463 44|Radostín,Vlastibořice,Vrchovina,Sychrov,Radimovice,Jivina,Kamení,Sedlíšťka,Zásada,Třtí|50.632|15.085|
+463 45|Doubí,Padařovice,Albrechtice,Soběslavice,Pěnčín,Lažany,Svijanský Újezd,Sedlisko,Radvanice,Střížovice|50.603|15.100|
+463 46|Příšovice,Svijany|50.578|15.084|
+463 48|Malčice,Vápno,Nesvačily,Benešovice,Cetenov,Všelibice,Vystrkov,Doleček,Roveň,Březová|50.630|14.955|
+463 52|Zábrdí,Dolánky,Druzcov,Osečná,Náhlov,Janův Důl,Lázně Kundratice,Kotel,Vlachové,Těšnov|50.673|14.929|
+463 53|Janovice v Podještědí,Zdislava,Křižany,Rynoltice,Polesí,Jítrava,Černá Louže,Žibřidice,Nová Starost|50.710|14.750|
+463 62|Hejnice,Ferdinandov,Lázně Libverda,Bílý Potok|50.877|15.182|
+463 65|Ludvíkov pod Smrkem,Nové Město pod Smrkem,Hajniště,Jindřichovice pod Smrkem,Dětřichovec|50.914|15.209|
+463 73|Habartice,Saň,Filipovka,Horní Pertoltice,Loučná,Boleslav,Háj,Ves,Dolní Pertoltice,Černousy|51.019|15.065|
+464 01|Arnoltice,Srbská,Frýdlant,Kunratice,Víska,Dolní Oldřiš,Raspenava,Minkovice,Horní Řasnice,Předlánce|50.958|15.096|
+466 01|Jablonec nad Nisou|50.724|15.171|
+466 02|Jablonecké Paseky,Jindřichov|50.734|15.188|
+466 04|Mšeno nad Nisou|50.743|15.169|
+466 05|Lukášov,Rýnovice|50.754|15.131|
+466 06|Vrkoslavice|50.698|15.193|
+468 01|Kokonín,Maršovice|50.705|15.179|
+468 02|Kopanina,Rychnov u Jablonce nad Nisou,Dalešice,Pelíkovice,Klíčnov,Pulečný|50.733|15.242|
+468 03|Rádlo,Milíře|50.699|15.116|
+468 04|Proseč nad Nisou|50.734|15.112|
+468 11|Janov nad Nisou,Loučná nad Nisou,Hraničná,Hrabětice|50.772|15.169|
+468 12|Bedřichov|50.791|15.143|
+468 21|Dolní Černá Studnice,Pěnčín,Jistebsko,Alšovice,Horní Černá Studnice,Bratříkov,Čížkovice 1.díl,Krásná|50.705|15.210|
+468 22|Libentiny,Vlastiboř,Pelechov,Koberovy,Bobov,Skuhrov,Jílové u Držkova,Malá Skála,Labe,Křížky|50.649|15.231|
+468 24|Držkov|50.688|15.303|
+468 25|Zásada|50.698|15.270|
+468 26|Huť|50.694|15.232|
+468 27|Nová Ves nad Nisou|50.725|15.215|
+468 33|Odolenovice,Jenišovice|50.635|15.127|
+468 41|Tanvald,Žďár,Šumburk nad Desnou|50.737|15.306|
+468 43|Mariánská Hora,Jiřetín pod Bukovou,Albrechtice v Jizerských horách|50.769|15.281|
+468 44|Josefův Důl,Karlov,Antonínov,Horní Maxov,Dolní Maxov|50.782|15.232|
+468 45|Bohdalovice,Velké Hamry|50.718|15.327|
+468 46|Haratice,Plavy|50.703|15.346|
+468 47|Zlatá Olešnice,Stanový,Lhotka|50.709|15.354|
+468 48|Rejdice,Příchovice|50.734|15.361|
+468 49|Kořenov|50.759|15.365|
+468 50|Polubný,Jizerka|50.767|15.333|
+468 51|Smržovka|50.738|15.246|
+468 61|Desná|50.760|15.303|
+468 71|Lučany nad Nisou|50.741|15.220|
+470 01|Kvítkov,Bořetín,Sosnová,Robeč,Častolovice,Kolné,Česká Lípa,Žizníkov,Heřmaničky,Dubice|50.655|14.487|
+470 06|Česká Lípa|50.685|14.538|
+471 01|Rybnov,Litice,Hvězda,Sušice,Šváby,Oslovice,Zahrádky,Loubí,Holany,Hostíkovice|50.615|14.490|
+471 03|Veliká,Sezímky,Janovice,Kravaře,Rané,Stvolínky,Víska|50.611|14.457|
+471 04|Blíževedly,Skalka|50.608|14.396|
+471 05|Novina,Velká Javorská,Heřmanice,Stvolínecké Petrovice,Valteřice,Taneček|50.656|14.624|
+471 06|Podlesí,Horní Police,Radeč,Novosedlo|50.704|14.407|
+471 07|Žandov,Dolní Police|50.714|14.396|
+471 08|Jezvé,Stráž u České Lípy,Stružnice|50.699|14.431|
+471 11|Horní Libchava,Manušice|50.713|14.493|
+471 12|Volfartice,Nová Ves|50.730|14.453|
+471 13|Mistrovice,Nový Oldřichov|50.758|14.429|
+471 14|Kamenický Šenov,Prácheň|50.774|14.473|
+471 15|Dolní Prysk,Horní Prysk,Vesnička|50.795|14.475|
+471 16|Polevsko|50.787|14.533|
+471 17|Slunečná,Skalice u České Lípy|50.736|14.482|
+471 18|Bukovany,Pihel|50.716|14.578|
+471 21|Dobranov|50.686|14.594|
+471 23|Velenice,Zákupy,Kamenice,Brenná,Bohatice,Božíkov,Lasvice,Veselí|50.719|14.664|
+471 24|Pertoltice pod Ralskem,Srní Potok,Mimoň VI,Hradčany,Kuřivody,Ralsko,Mimoň,Ploužnice,Vranov,Noviny pod Ralskem|50.680|14.719|
+471 25|Valdov,Markvartice,Petrovice,Postřelná,Lada v Podještědí,Velký Valtinov,Lvová,Pole,Jablonné v Podještědí,Zámecká|50.656|14.624|
+471 26|Dubnice|50.726|14.809|
+471 27|Stráž pod Ralskem|50.703|14.801|
+471 28|Břevniště,Útěchovice,Hamr na Jezeře|50.711|14.869|
+471 29|Velký Grunov,Nový Luhov,Brniště,Jáchymov,Luhov,Hlemýždí|50.695|14.715|
+471 41|Obrok,Hradiště,Korce,Horní Dubová Hora,Chlum,Drchlava,Beškov,Nedvězí,Dřevčice,Tuhanec|50.548|14.458|
+471 51|Rousínov,Svor|50.804|14.601|
+471 52|Záhořín,Sloup v Čechách,Svojkov,Maxov,Šidlov,Radvanec,Janov|50.740|14.591|
+471 54|Cvikov II,Cvikov I,Lindava,Drnovec|50.762|14.655|
+471 55|Kunratice u Cvikova|50.768|14.680|
+471 56|Mařeničky,Trávník,Mařenice,Naděje|50.795|14.672|
+471 57|Krompach,Valy,Horní Světlá,Dolní Světlá,Juliovka|50.828|14.701|
+471 58|Svitava|50.732|14.634|
+471 61|Jestřebí,Maršovice,Újezd|50.609|14.585|
+471 62|Bořejov,Ždírec,Blatce,Houska,Tubož,Konrádov,Týn,Kruh,Žďár,Bezděz|50.510|14.619|
+471 63|Staré Splavy|50.588|14.633|
+471 67|Provodín,Srní u České Lípy|50.618|14.601|
+472 01|Zbyny,Břehyně,Obora,Tachov,Doksy,Skalka u Doks|50.554|14.616|
+473 01|Chotovice,Arnultovice,Nový Bor,Okrouhlá|50.740|14.559|
+500 02|Pražské Předměstí,Hradec Králové|50.204|15.813|
+500 03|Újezd,Slezské Předměstí,Divec,Slatina,Bukovina,Rusek,Piletice,Skalička|50.273|15.893|
+500 04|Plačice,Kukleny|50.193|15.772|
+500 06|Moravské Předměstí,Nový Hradec Králové|50.182|15.854|
+500 08|Nový Hradec Králové|50.182|15.854|
+500 09|Malšova Lhota,Svinary,Malšovice|50.208|15.887|
+500 11|Roudnička,Moravské Předměstí,Třebeš|50.170|15.827|
+500 12|Moravské Předměstí|50.182|15.832|
+503 01|Plácky,Plotiště nad Labem|50.230|15.820|
+503 02|Předměřice nad Labem,Lochenice|50.256|15.816|
+503 03|Výrava,Skalice,Benátky,Žíželeves,Lejšovka,Hubíles,Habřina,Dolní Černilov,Smržov,Sendražice|50.270|15.979|
+503 04|Černožice|50.319|15.874|
+503 05|Lužany|50.338|15.789|
+503 06|Hořiněves|50.309|15.767|
+503 11|Svobodné Dvory|50.223|15.787|
+503 12|Chlum,Světí,Charbuzice,Všestary,Neděliště,Střezetice,Dlouhé Dvory,Bříza,Rozběřice,Stěžírky|50.279|15.748|
+503 13|Horní Dohalice|50.283|15.706|
+503 14|Stračov|50.301|15.641|
+503 15|Chmelovice,Kunčice,Lodín,Sobětuš,Mžany,Hněvčeves,Trnava,Podoliby,Nechanice,Horní Přím|50.273|15.560|
+503 16|Dolní Přím|50.240|15.709|
+503 21|Stěžery|50.216|15.748|
+503 22|Libčany|50.192|15.695|
+503 23|Boharyně|50.204|15.631|
+503 24|Kratonohy|50.169|15.607|
+503 25|Dobřenice|50.148|15.641|
+503 26|Osice|50.143|15.686|
+503 27|Těchlovice,Radíkovice,Radostov,Urbanice,Hubenice,Osičky,Hvozdnice,Sedlice,Krásnice,Syrovátka|50.208|15.711|
+503 31|Vysoká nad Labem|50.153|15.825|
+503 32|Březhrad|50.174|15.790|
+503 33|Praskačka|50.173|15.743|
+503 41|Pouchov,Věkoše|50.232|15.851|
+503 43|Černilov|50.263|15.922|
+503 44|Libřice|50.288|15.964|
+503 46|Jeníkovice,Krňovice,Libníkovice,Borovice,Horní Černilov,Třebechovice pod Orebem,Librantice,Nepasice,Štěnkov,Běleč nad Orlicí|50.228|16.003|
+503 51|Kosice,Obědovice,Michnovka,Lučice,Babice,Pamětník,Luková,Stará Voda,Chudeřice,Olešnice|50.192|15.460|
+503 52|Skřivany|50.269|15.499|
+503 53|Vinary,Červeněves,Chotělice,Smidarská Lhota,Loučná Hora,Šaplava,Sloupno,Smidary|50.289|15.429|
+503 54|Ohnišťany|50.330|15.511|
+503 55|Petrovice|50.290|15.598|
+503 56|Janovice,Hlušičky,Hlušice|50.274|15.422|
+503 57|Starý Bydžov|50.258|15.452|
+503 61|Lovčice|50.165|15.385|
+503 62|Lužec nad Cidlinou|50.214|15.412|
+503 63|Nepolisy|50.192|15.463|
+503 64|Měník|50.215|15.528|
+503 65|Kosičky|50.179|15.556|
+503 66|Káranice|50.153|15.557|
+504 01|Stará Skřeněř,Chudonice,Nový Bydžov,Zachrašťany,Nová Skřeněř,Barchůvek,Libeň,Králíky,Prasek,Vysočany|50.247|15.440|
+506 01|Drštěkryje,Loveč,Zámostí,Prachov,Dolní Lochov,Kněžnice,Malechovice,Kbelnice,Soudná,Libunec|50.463|15.357|
+507 02|Žeretice|50.353|15.412|
+507 03|Kozojídky,Stříbrnice,Sekeřice,Veselská Lhota,Kozojedy,Sběř,Hradíšťko,Velešice,Vlhošť,Volanice|50.325|15.430|
+507 04|Třtěnice|50.377|15.469|
+507 05|Konecchlumí|50.402|15.480|
+507 06|Lužany|50.431|15.470|
+507 07|Úlibice|50.434|15.437|
+507 11|Valdice,Jičín-Sedličky|50.455|15.385|
+507 12|Radim|50.459|15.429|
+507 13|Cidlina,Tužín,Soběraz,Dolánky,Těšín,Železnice,Pekloves,Kyje,Lháň,Zámezí|50.491|15.372|
+507 15|Libuň|50.498|15.299|
+507 21|Vesec,Veliš|50.400|15.322|
+507 22|Střevač,Batín|50.404|15.274|
+507 23|Záhuby,Lično,Únětice,Zliv,Sedliště,Dolní Rokytňany,Osenice,Psinice,Važice,Zelenecká Lhota|50.397|15.170|
+507 24|Dětenice|50.368|15.171|
+507 31|Jičíněves|50.373|15.337|
+507 32|Bílsko,Nečas,Běchary,Běchárky,Kopidlno,Mlýnec,Ledkov,Židovice,Budčeves,Pševes|50.350|15.270|
+507 33|Vršce,Labouň|50.324|15.323|
+507 34|Žlunice|50.302|15.382|
+507 42|Markvartice|50.431|15.196|
+507 43|Čálovice,Staňkova Lhota,Trní,Mrkvojedy,Zajakury,Netolice,Rakov,Skuřina,Spyšova,Kdanice|50.474|15.184|
+507 44|Libošovice|50.491|15.163|
+507 45|Mladějov|50.482|15.233|
+507 52|Ostroměř|50.373|15.550|
+507 53|Chomutice,Chomutičky|50.359|15.496|
+507 54|Podhorní Újezd|50.389|15.521|
+507 58|Mlázovice|50.412|15.522|
+507 59|Šárovcova Lhota|50.407|15.562|
+507 71|Rohoznice,Želejov,Úhlejov,Chroustov,Tetín,Vřesník,Bezník,Miletín,Vidoň,Borek|50.392|15.700|
+507 73|Kouty,Dobrá Voda u Hořic|50.406|15.414|
+507 77|Cerekvice nad Bystřicí|50.426|15.661|
+507 81|Dolní Mezihoří,Mezihoří,Uhlíře,Lázně Bělohrad,Dolní Nová Ves,Svatojanský Újezd,Hřídelec,Horní Nová Ves,Lány,Choteč|50.437|15.545|
+507 82|Staňkov,Kal,Vidonice,Stupná,Pecka,Bělá u Pecky,Horní Javoří,Arnoštov,Bukovina u Pecky|50.485|15.632|
+507 91|Ústí,Karlov,Roškopov,Stará Paka,Ždírec,Žďár,Svojek,Tample|50.568|15.421|
+507 92|Úbislavice|50.473|15.470|
+508 01|Lískovice,Nevratice,Sobčice,Lukavec u Hořic,Svatogothardská Lhota,Vinice,Dolní Černůtky,Čenice 2.díl,Chloumky,Březovice|50.337|15.555|
+509 01|Pustá Proseč,Stav,Vlkov,Kumburský Újezd,Studénka,Valdov,Podlevín,Česká Proseč,Štikov,Zboží|50.460|15.514|
+511 01|Bělá,Prackov,Mokrý,Bukovina,Lažany,Loučky,Klokočí,Rakousy,Roudný,Skalany|50.592|15.183|
+512 01|Světlá,Hořensko,Bořkov,Slaná,Sutice,Nedvězí|50.617|15.392|
+512 02|Košťálov|50.572|15.404|
+512 03|Libštát|50.559|15.416|
+512 04|Peřimov,Mříčná|50.619|15.454|
+512 06|Benešov u Semil|50.603|15.368|
+512 11|Vysoké nad Jizerou|50.686|15.402|
+512 12|Jesenný|50.660|15.338|
+512 13|Bozkov|50.640|15.337|
+512 31|Roztoky u Jilemnice|50.564|15.500|
+512 32|Martinice v Krkonoších|50.581|15.534|
+512 33|Studenec|50.553|15.549|
+512 34|Horka u Staré Paky|50.526|15.576|
+512 35|Čistá u Horek|50.603|15.548|
+512 36|Horní Branná|50.608|15.572|
+512 37|Žalý,Benecko|50.650|15.575|
+512 38|Vítkovice|50.679|15.531|
+512 41|Horní Sytová,Víchová nad Jizerou|50.631|15.462|
+512 42|Poniklá,Přívlaka|50.661|15.463|
+512 43|Bratrouchov,Hradsko,Dolní Dušnice,Jablonec nad Jizerou,Buřany,Vojtěšice,Sklenařice,Končiny,Blansko,Horní Dušnice|50.704|15.476|
+512 44|Hranice,Rokytnice nad Jizerou-Hleďsebe,Dolní Rokytnice,Rokytnice nad Jizerou-Dolní Rokytnice,Rokytnice nad Jizerou-Hranice,Hleďsebe,Studenov,Rokytnice nad Jizerou-Studenov|50.738|15.425|
+512 45|Rokytnice nad Jizerou-Rokytno,Rokytno,Rokytnice nad Jizerou-Františkov,Rokytnice nad Jizerou-Horní Rokytnice,Horní Rokytnice,Františkov|50.733|15.471|
+512 46|Nový Svět,Ryžoviště,Harrachov,Mýtiny|50.780|15.426|
+512 47|Rokytnice nad Jizerou-Paseky nad Jizerou,Paseky nad Jizerou|50.724|15.401|
+512 51|Stružinec,Rváčov,Valdice,Morcinov,Žďár u Kumburku,Černá,Čikvásky,Chlum,Újezdec,Nové Dvory|50.551|15.358|
+512 52|Vranovsko,Veselá,Bezděčín|50.551|15.313|
+512 53|Tatobity,Radostná pod Kozákovem|50.571|15.273|
+512 61|Přepeře|50.583|15.113|
+512 63|Újezd pod Troskami,Hrdoňovice,Čímyšl,Semínova Lhota,Liščí Kotce,Rovensko pod Troskami,Žlábek,Rokytnice,Proseč,Křečovice 2.díl|50.528|15.253|
+512 64|Vyskeř|50.529|15.158|
+512 65|Všeň|50.557|15.105|
+512 71|Nová Ves nad Popelkou|50.520|15.412|
+513 01|Loukov,Smrčí,Příkrý,Lhota,Stará Ves,Dlouhý,Podmoklice,Komárov,Rybnice,Bítouchov|50.614|15.405|
+514 01|Rychlov,Zálesní Lhota,Víchovská Lhota,Nová Ves,Jilemnice,Javorek,Roudnice,Levínská Olešnice,Jestřabí v Krkonoších,Horní Štěpanice|50.610|15.520|
+516 01|Roveň,Rampuše,Lipovka,Jaroslav,Lokot,Dlouhá Ves,Jedlina,Hláska,Jahodov,Ještětice|50.140|16.311|
+516 03|Lukavice,Panská Habrová|50.200|16.294|
+517 01|Solnice|50.204|16.238|
+517 02|Kvasiny|50.212|16.263|
+517 03|Debřece,Osečnice,Skuhrov nad Bělou,Nová Ves,Brocná,Svinná,Hraštice,Sekyrka,Proloh,Lomy|50.225|16.302|
+517 04|Černíkovice|50.187|16.207|
+517 11|Javornice|50.171|16.349|
+517 12|Liberk|50.199|16.343|
+517 21|Dlouhá Louka,Světlá,Vyhnanice,Zdelov,Ostašovice,Uhřínovice,Ježkovice,Petrovice,Křivice,Petrovičky|50.158|16.109|
+517 22|Albrechtice nad Orlicí|50.140|16.064|
+517 23|Žďár nad Orlicí|50.120|16.069|
+517 24|Borohrádek|50.098|16.093|
+517 25|Velká Čermná,Čermná nad Orlicí,Malá Čermná|50.081|16.144|
+517 31|Bolehošťská Lhota,Bolehošť|50.206|16.085|
+517 32|Přepychy,Záhornice|50.236|16.107|
+517 33|Trnov|50.245|16.164|
+517 34|Voděrady|50.209|16.153|
+517 35|Lično|50.178|16.172|
+517 36|Olešnice|50.144|16.148|
+517 41|Dubí,Chlínky,Ledská,Lhoty u Potštejna,Suchá Rybná,Korunka,Polom,Homole,Vrbice,Tutleky|50.135|16.261|
+517 42|Doudleby nad Orlicí,Vyhnánov|50.107|16.261|
+517 43|Brná,Potštejn,Záměl|50.083|16.333|
+517 45|Chleny|50.078|16.244|
+517 50|Častolovice|50.129|16.181|
+517 54|Vamberk,Merklovice|50.118|16.291|
+517 55|Rybná nad Zdobnicí|50.109|16.366|
+517 56|Slatina nad Zdobnicí|50.136|16.387|
+517 57|Pěčín|50.154|16.425|
+517 61|Rokytnice v Orlických horách,Nebeská Rybná,Bartošovice v Orlických horách,Říčky v Orlických horách,Záhory|50.079|16.471|
+517 64|Orlické Záhoří|50.278|16.475|
+517 71|Vysoký Újezd,České Meziříčí,Mokré,Lipiny,Rohenice,Újezdec,Očelice,Králova Lhota,Klášter nad Dědinou,Městec|50.206|16.263|
+517 72|Jílovice|50.206|16.263|
+517 73|Opočno,Čánka,Dobříkovec|50.267|16.115|
+517 83|Olešnice v Orlických horách|50.373|16.310|
+517 84|Ohnišov|50.323|16.214|
+517 91|Deštné v Orlických horách,Sedloňov,Polom|50.305|16.350|
+517 92|Kounov|50.299|16.258|
+517 93|Dobré|50.270|16.264|
+518 01|Chábory,Janov,Bílý Újezd,Bystré,Domašín,Roudné,Sněžné,Lhota Netřeba,Provoz,Bohdašín|50.271|16.195|
+518 03|Podbřezí|50.259|16.212|
+530 02|Komárov,Nové Jesenčany,Lány u Dašic,Zminný,Drozdice,Dubany,Jezbořice,Blato,Moravanský,Prachovice|50.040|15.949|
+530 03|Bílé Předměstí,Nemošice,Studánka,Pardubičky|50.026|15.799|
+530 06|Svítkov,Staré Čívice,Popkovice|50.028|15.731|
+530 09|Cihelna,Trnová,Polabiny|50.051|15.768|
+530 12|Pardubice|50.041|15.777|
+533 01|Černá za Bory|50.024|15.835|
+533 03|Velkolánské,Dašice|50.057|15.755|
+533 04|Počaply,Veská,Bohumileč,Kladina,Rokytno,Kunětice,Velké Koloděje,Újezd u Sezemic,Choteč,Dražkov|50.065|15.835|
+533 05|Dříteč|50.104|15.809|
+533 11|Zdechovice,Zbraněves|50.013|15.470|
+533 12|Hornická Čtvrť,Chvaletice,Kojice|50.039|15.402|
+533 13|Řečany nad Labem|50.036|15.477|
+533 14|Kladruby nad Labem|50.058|15.487|
+533 15|Hlavečník|50.075|15.427|
+533 16|Tetov,Přepychy,Chýšť,Vápno,Malé Výkleky,Sopřeč,Strašov,Bílé Vchynice,Újezd u Přelouče,Žáravice|50.081|15.446|
+533 21|Vysoké Chvojno|50.109|15.973|
+533 22|Býšť|50.132|15.911|
+533 31|Lány na Důlku|50.033|15.683|
+533 32|Čepí|49.985|15.718|
+533 33|Dražkovice|50.003|15.773|
+533 41|Rohoznice,Vlčí Habřina,Nerad,Dědek,Voleč,Kasalice,Křičeň,Habřinka,Kasaličky,Vyšehněvice|50.127|15.664|
+533 42|Živanice|50.062|15.649|
+533 43|Rohovládova Bělá|50.106|15.606|
+533 44|Staré Ždánice|50.124|15.721|
+533 45|Plch,Podůlšany,Stéblová,Pohřebačka,Opatovice nad Labem,Čeperka,Pohránov,Hrádek,Libišany,Dolany|50.129|15.703|
+533 51|Rosice|50.046|15.743|
+533 52|Němčice,Ráby,Srch,Bukovina nad Labem,Hradiště na Písku,Hrobice,Staré Hradiště,Brozany|50.093|15.806|
+533 53|Doubravice,Ohrazenice|50.063|15.720|
+533 54|Semtín,Rybitví|50.067|15.717|
+533 61|Choltice|49.988|15.619|
+533 62|Svojšice|49.965|15.601|
+533 63|Turkovice|49.953|15.549|
+533 64|Lipoltice|49.988|15.569|
+533 71|Dolní Roveň,Litětiny,Horní Roveň|50.029|15.968|
+533 72|Moravany|50.001|15.941|
+533 73|Uhersko|49.992|16.018|
+533 74|Horní Jelení|50.049|16.084|
+533 75|Horní Ředice,Dolní Ředice|50.077|15.959|
+534 01|Opočno,Koudelka,Holice,Roveňsko,Radhošť,Vysoká u Holic,Drahoš,Jaroslav,Dolní Jelení,Ostřetín|49.985|16.044|
+535 01|Horní Raškovice,Bumbalka,Semín,Labětín,Tupesy,Mělice,Ledec,Klenovka,Spytovice,Lohenice|49.959|15.646|
+537 01|Tři Bubny,Vestec,Vrcha,Tuněchody,Pouchobrady,Vlčnov,Sobětuchy,Chrudim III,Chrudim IV,Chrudim II|49.933|15.851|
+537 03|Chrudim III|49.946|15.787|
+537 05|Chrudim IV,Chrudim II|49.946|15.787|
+538 01|Bylany|49.957|15.733|
+538 02|Morašice|49.935|15.709|
+538 03|Heřmanův Městec,Klešice,Stolany,Tasovice,Holičky,Skupice,Radlín,Sušice,Vyžice,Rozhovice|49.947|15.665|
+538 04|Prachovice|49.894|15.629|
+538 05|Kraskov|49.869|15.625|
+538 07|Seč,Petrkov,Nové Lhotice,Samařov,Javorka,Holín,Hrbokov,Hořelec,Přemilov,Proseč|49.847|15.656|
+538 21|Výsonín,Slavice,Trpišov,Prostějov,Práčov,Kunčí,Pohořalka,Kochánovice,Mladoňovice,Slatiňany|49.881|15.824|
+538 23|Šiškovice,Licibořice|49.881|15.768|
+538 24|Svídnice|49.890|15.814|
+538 25|Ochoz,Chlum,Javorné,Lipka,České Lhotice,Nová Ves,Krupín,Krásné,Velká Střítež,Libáň|49.849|15.816|
+538 26|Bojanov|49.841|15.705|
+538 31|Medlešice|49.979|15.771|
+538 32|Úhřetice|49.979|15.867|
+538 33|Trojovice|49.933|15.920|
+538 34|Rosice|49.922|15.951|
+538 35|Zaječice|49.910|15.884|
+538 36|Žumberk|49.873|15.858|
+538 41|Podhořany u Ronova|49.870|15.568|
+538 42|Ronov nad Doubravou|49.888|15.531|
+538 43|Třemošnice,Licoměřice,Bousov,Biskupice,Skoranov,Žlebská Lhotka,Rostejn,Kubíkovy Duby,Kněžice,Závratec|49.869|15.580|
+538 45|Běstvina|49.837|15.596|
+538 51|Chrast,Horka,Bítovany,Mezihoří,Řestoky,Podlažice,Bítovánky,Chacholice,Zájezdec,Studená Voda|49.902|15.934|
+538 52|Hroubovice|49.883|15.991|
+538 54|Doly,Brdo,Košumberk,Domanice,Rabouň,Mravín,Zdislav,Bílý Kůň,Pěšice,Voletice|49.869|16.052|
+538 61|Kočí|49.947|15.855|
+538 62|Synčany,Dolní Bezděkov,Vejvanovice,Libanice,Čankovice,Hrochův Týnec,Nabočany,Skalice,Honbice,Brčekoly|49.926|15.961|
+538 63|Bor u Chroustovic,Chroustovice,Městec,Holešovice,Mentour,Zalažany,Březovice,Vinary,Poděčely,Ostrov|49.929|15.989|
+538 64|Martinice,Jenišovice|49.928|16.023|
+538 65|Řepníky|49.858|15.851|
+539 01|Pokřikov,Kladno,Petrkov 1.díl,Všeradov,Petrkov 3.díl,Srní,Mrákotín,Veselý Kopec,Vojtěchov,Svobodné Hamry|49.797|15.988|
+539 41|Kameničky|49.736|15.975|
+539 42|Svratouch,Karlštejn|49.724|16.034|
+539 43|Otradov,Krouna|49.793|16.044|
+539 44|Dvořiště,Proseč,Doubravice,Miřetín,Česká Rybná,Zderaz,Rychnov,Perálec,Kutřín,Záboří|49.861|16.004|
+539 45|Nové Hrady|49.858|15.851|
+539 52|Trhová Kamenice|49.787|15.816|
+539 53|Horní Bradlo,Dolní Bradlo|49.802|15.744|
+539 55|Dachov,Miřetice|49.837|15.892|
+539 56|Vrbatův Kostelec|49.856|15.941|
+539 57|Včelákov|49.818|15.884|
+539 61|Vortová|49.713|15.936|
+539 62|Chlum|49.718|15.863|
+539 71|Dolní Holetín,Horní Holetín|49.802|15.927|
+539 72|Raná|49.796|15.964|
+539 73|Cejřov,Vrbětice,Zhoř,Nová Ves,Žďárec u Skutče,Otáňka,Dolívka,Lešany,Skuteč,Mokrýšov|49.840|15.993|
+539 74|Předhradí|49.833|16.040|
+539 76|Prosetín|49.833|15.958|
+541 01|Kryblice,Zlatá Olešnice,Dolní Staré Město,Volanov,Libeč,Studenec,Prkenný Důl,Střítež,Střední Předměstí,Bojiště|50.560|15.924|
+541 02|Horní Staré Město,Babí|50.588|15.883|
+541 03|Lhota,Voletiny,Bohuslavice,Petříkovice,Poříčí|50.580|15.987|
+542 01|Žacléř,Bobr|50.663|15.911|
+542 03|Královec|50.677|15.974|
+542 04|Bernartice|50.645|15.966|
+542 11|Chvaleč|50.596|16.039|
+542 12|Radvanice|50.568|16.062|
+542 13|Jívka|50.535|16.109|
+542 21|Pec pod Sněžkou,Velká Úpa|50.694|15.733|
+542 23|Mladé Buky,Kalná Voda|50.606|15.834|
+542 24|Svoboda nad Úpou|50.626|15.816|
+542 25|Černá Hora,Janské Lázně|50.633|15.780|
+542 26|Dolní Albeřice,Horní Maršov,Horní Lysečiny,Dolní Lysečiny,Horní Albeřice,Temný Důl|50.683|15.848|
+542 27|Horní Malá Úpa,Dolní Malá Úpa|50.745|15.821|
+542 32|Radeč,Úpice,Maršov u Úpice,Suchovršice,Markoušovice|50.508|15.987|
+542 33|Rtyně v Podkrkonoší|50.505|16.072|
+542 34|Odolov,Strážkovice,Petrovice,Malé Svatoňovice|50.526|16.090|
+542 35|Velké Svatoňovice|50.532|16.029|
+542 36|Libňatov|50.481|16.002|
+542 37|Batňovice|50.513|16.051|
+542 38|Havlovice|50.487|16.029|
+542 41|Vlčice|50.563|15.822|
+542 42|Pilníkov|50.532|15.820|
+542 43|Staré Buky,Prostřední Staré Buky,Horní Staré Buky,Dolní Staré Buky|50.537|15.848|
+543 01|Vrchlabí|50.627|15.609|
+543 02|Hořejší Vrchlabí,Přední Labská|50.648|15.607|
+543 03|Liščí Kopec,Podhůří|50.604|15.623|
+543 41|Prostřední Lánov,Horní Lánov,Dolní Lánov,Lánov|50.621|15.656|
+543 42|Dolní Dvůr|50.652|15.656|
+543 44|Černý Důl,Čistá|50.635|15.711|
+543 51|Labská,Bedřichov,Špindlerův Mlýn|50.687|15.587|
+543 52|Strážné|50.669|15.618|
+543 61|Kunčice nad Labem|50.584|15.617|
+543 62|Dolní Branná|50.593|15.594|
+543 71|Debrné,Klášterská Lhota,Slemeno,Horní Olešnice,Horní Kalná,Ždírnice,Hostinné|50.600|15.968|
+543 72|Javorník,Rudník,Fořt,Arnultovice|50.608|15.769|
+543 73|Prosečné|50.562|15.687|
+543 74|Dolní Kalná|50.539|15.639|
+543 75|Dolní Olešnice|50.524|15.712|
+543 76|Chotěvice|50.521|15.767|
+543 77|Čermná|50.550|15.770|
+544 01|Třebihošť,Sedlec,Zábřezí,Žirecká Podstráň,Verdek,Řečice,Miřejov,Komárov,Nouzov,Hvězda|50.433|15.710|
+544 04|Žireč|50.414|15.851|
+544 42|Choustníkovo Hradiště|50.426|15.879|
+544 43|Slotov,Kuks|50.398|15.893|
+544 44|Horní Vlčkovice,Dolní Vlčkovice,Vlčkovice v Podkrkonoší|50.411|15.928|
+544 51|Zálesí,Doubravice|50.415|15.782|
+544 52|Bílé Poličany|50.391|15.732|
+544 54|Velký Vřešťov|50.358|15.752|
+544 55|Dubenec,Chotěborky|50.378|15.795|
+544 56|Hřibojedy|50.392|15.835|
+544 61|Dolní Nemojov,Horní Nemojov,Nový Nemojov,Nemojov|50.467|15.753|
+544 62|Vítězná-Hájemství,Kocléřov,Vítězná-Kocléřov|50.491|15.775|
+544 64|Nové Kocbeře,Kocbeře|50.461|15.857|
+544 66|Kohoutov,Horní Žďár,Hajnice|50.451|15.905|
+544 72|Bílá Třemešná,Dolní Brusnice|50.445|15.741|
+544 74|Horní Brusnice|50.473|15.681|
+544 75|Souvrať,Zadní Mostek,Mostek,Borovnička|50.474|15.712|
+544 77|Borovnice|50.509|15.617|
+547 01|Lhotky,Borová,Řešetova Lhota,Všeliby,Bražec,Běloves,Bakov,Malé Poříčí,Náchod,Starkoč|50.425|16.114|
+549 01|Černčice,Doubravice,Libchyně,Nové Město nad Metují,Krčín,Jestřebí,Slavoňov,Rzy,Lhota,Spy|50.336|16.103|
+549 06|Bohuslavice|50.313|16.089|
+549 07|Nahořany|50.352|16.082|
+549 08|Provodov,Václavice,Šonov u Nového Města nad Metují,Provodov-Šonov|50.388|16.107|
+549 11|Dolní Radechová|50.438|16.151|
+549 12|Vysokov|50.404|16.117|
+549 21|Česká Čermná|50.401|16.229|
+549 22|Krahulčí,Nový Hrádek|50.367|16.233|
+549 23|Mezilesí|50.356|16.217|
+549 31|Skalka,Machovská Lhota,Bělý,Zbečník,Závrchy,Zlíčko,Vysoká Srbská,Hronov,Chlívce,Rokytník|50.554|16.159|
+549 32|Velké Poříčí|50.462|16.189|
+549 34|Velký Dřevíč|50.501|16.185|
+549 36|Horní Dřevíč,Stárkov|50.525|16.172|
+549 37|Žďárky|50.468|16.227|
+549 41|Bohdašín,Horní Kostelec,Olešnice,Stolín,Červená Hora,Lhota za Červeným Kostelcem,Červený Kostelec,Zábrodí,Mstětín|50.499|16.113|
+549 46|Slavíkov,Horní Radechová,Končiny,Horní Rybníky|50.461|16.157|
+549 47|Slatina nad Úpou|50.454|16.037|
+549 48|Studnice|50.421|16.090|
+549 52|Horní Adršpach|50.625|16.086|
+549 54|Radešov,Pěkov,Hlavňov,Petrovice,Slavný,Velká Ledhuje,Hony,Velké Petrovice-Petrovice,Velké Petrovice-Petrovičky,Petrovičky|50.526|16.227|
+549 55|Velké Petrovice-Maršov nad Metují,Žďár nad Metují|50.530|16.191|
+549 56|Česká Metuje|50.546|16.180|
+549 57|Teplice nad Metují,Horní Teplice,Dolní Adršpach,Skály,Zdoňov,Dědov,Dolní Teplice,Lachov,Javor,Bohdašín|50.593|16.170|
+549 62|Suchý Důl|50.540|16.265|
+549 63|Machov,Nízká Srbská|50.499|16.277|
+549 64|Bezděkov nad Metují|50.510|16.229|
+549 71|Šonov|50.591|16.401|
+549 72|Otovice|50.557|16.388|
+549 73|Martínkovice|50.547|16.342|
+549 74|Božanov,Studená Voda|50.527|16.365|
+549 81|Pomeznice,Meziměstí|50.649|16.249|
+549 82|Vernéřovice|50.615|16.221|
+549 83|Jetřichov,Ruprechtice,Starostín,Vižňov,Hynčice,Březová|50.615|16.267|
+549 84|Heřmánkovice|50.620|16.324|
+550 01|Velká Ves,Hejtmánkovice,Benešov,Olivětín,Rožmitál,Broumov,Nové Město,Křinice,Poříčí,Kolonie 5.května|50.587|16.340|
+551 01|Hořenice,Horní Dolce,Dolní Ples t. Vodní Ples,Dolní Dolce,Jaroměř,Cihelny,Jezbiny,Starý Ples,Městec,Jakubské Předměstí|50.369|15.911|
+551 02|Josefov|50.339|15.930|
+552 01|Čáslavky,Dolany|50.376|15.947|
+552 02|Velký Třebešov|50.393|16.006|
+552 03|Zblov,Spyta,Říkov,Šeřeč,Zlíč,Ratibořice,Doubravice u České Skalice,Česká Skalice,Zájezd,Žernov|50.413|16.073|
+552 04|Malá Bukovina,Výhled,Kopaniny,Sebuč,Miskolezy,Velká Bukovina,Chvalkovice,Krabčice,Svinišťany,Střeziměřice|50.420|15.961|
+552 05|Posadov,Újezdec,Proruby,Běluň,Brzice,Světlá,Vestec,Hostinka,Litoboř,Mezilečí|50.464|15.989|
+552 11|Hustířany,Velichovky|50.351|15.815|
+552 12|Brod,Běluň,Heřmanice|50.387|15.913|
+552 21|Rasošky|50.322|15.912|
+552 22|Jasenná|50.318|15.991|
+552 24|Velká Jesenice|50.361|16.038|
+552 25|Zvole,Rychnovek|50.365|15.978|
+560 02|Kozlov,Svinná,Skuhrov,Pudilka,Přívrat,Rybník,Zhoř,Lhotka,Parník,Česká Třebová|49.883|16.412|
+561 01|Hnátnice|50.020|16.439|
+561 02|Dolní Dobrouč,Horní Dobrouč|49.993|16.498|
+561 12|Orlické Podhůří-Kaliště,Brandýs nad Orlicí,Orlické Podhůří-Perná|50.000|16.298|
+561 13|Sudslava,Orlické Podhůří-Rozsocha|50.041|16.286|
+561 14|České Libchavy|50.030|16.372|
+561 15|Sopotnice|50.059|16.345|
+561 16|Libchavy,Horní Libchavy,Dolní Libchavy|50.008|16.383|
+561 17|Dlouhá Třebová|49.940|16.423|
+561 18|Němčice,Člupek|49.994|16.476|
+561 22|Ostrov|49.930|16.541|
+561 23|Damníkov,Luková|49.871|16.560|
+561 24|Třebovice|49.859|16.502|
+561 25|Rudoltice|49.898|16.570|
+561 31|Tatenice|49.871|16.697|
+561 32|Cotkytle|49.936|16.724|
+561 33|Horní Heřmanice|49.961|16.711|
+561 34|Výprachtice|49.987|16.664|
+561 41|Řetůvka,Řetová|49.956|16.356|
+561 51|Červená,Kunčice,Lukavice,Letohrad,Orlice|50.038|16.504|
+561 52|Verměřovice|50.005|16.563|
+561 53|Dolní Čermná|49.980|16.565|
+561 54|Bystřec|50.012|16.619|
+561 55|Orličky|50.032|16.681|
+561 56|Horní Čermná|49.971|16.608|
+561 61|Červená Voda|50.040|16.743|
+561 62|Bílá Voda|50.017|16.747|
+561 63|Nekoř|50.056|16.551|
+561 64|Údolí,Bořitov,Mistrovice,Dolany,Bredůvka,Vlčkovice,Studené,Stanovník,Čenkovice,Jablonné nad Orlicí|50.070|16.564|
+561 65|Jamné nad Orlicí|50.040|16.633|
+561 66|Těchonín|50.065|16.618|
+561 67|Mladkov|50.097|16.627|
+561 68|Lichkov|50.098|16.666|
+561 69|Dolní Boříkovice,Horní Morava,Moravský Karlov,Horní Orlice,Mlýnický Dvůr,Horní Lipka,Mlýnice,Králíky,Červený Potok,Horní Boříkovice|50.077|16.711|
+561 70|Písečná|50.045|16.448|
+561 81|Kunvald|50.129|16.500|
+561 82|Klášterec nad Orlicí,Zbudov|50.112|16.555|
+561 84|Líšnice|50.080|16.508|
+561 85|Česká Rybná|50.072|16.392|
+561 86|Záchlumí|50.095|16.376|
+562 01|Horní Houžovec,Orlické Podhůří-Rviště,Velká Skrovnice,Sudislav nad Orlicí,Perná,Rviště,Hrádek,Dobrá Voda,Lanšperk,Oldřichovice|49.958|16.475|
+562 03|Ústí nad Orlicí,Hylváty|49.974|16.394|
+562 04|Kerhartice,Ústí nad Orlicí|49.971|16.369|
+562 06|Ústí nad Orlicí|49.974|16.394|
+563 01|Koruna,Valteřice,Lanškroun-Ostrovské Předměstí,Krasíkov,Dolní Heřmanice,Strážná,Lanškroun-Žichlínské Předměstí,Sázava,Helvíkov,Jakubovice|49.919|16.707|
+564 01|Helvíkovice,Houkov,Lhotka,Končiny,Žamberk,Šedivec,Bohousová,Žampach,Čihák,České Petrovice|50.092|16.431|
+565 01|Smetana,Sudličkova Lhota,Újezd u Chocně,Zářecká Lhota,Sítiny,Březenice,Nová Ves,Hradiště,Kosořín,Podrážek|50.001|16.203|
+565 42|Vraclav,Svatý Mikuláš|49.968|16.090|
+565 43|Zámrsk|49.986|16.129|
+565 44|Sruby|49.997|16.174|
+565 52|České Heřmanice|49.931|16.253|
+565 53|Končiny,Dolní Sloupnice,Sloupnice,Horní Sloupnice|50.118|16.529|
+565 55|Hrušová|49.913|16.198|
+566 01|Týnišťko,Libecina,Hluboká,Chotěšiny,Voděrady,Bučina,Rzy,Orlov,Slatina,Zádolí|49.970|15.936|
+568 02|Kamenná Horka,Horní Hynčina,Pohledy,Svitavy,Mikuleč,Opatovec,Ostrý Kámen,Javorník,Lačnov,Dětřichov|49.742|16.535|
+569 01|Hradec nad Svitavou|49.711|16.481|
+569 02|Březová nad Svitavou,Zářečí,Dlouhá|49.644|16.518|
+569 03|Rozhraní|49.636|16.504|
+569 04|Chrastavec,Bohuňov,Chrastová Lhota,Rudná,Brněnec,Študlov,Želívsko,Horákova Lhota,Moravská Chrastová,Lavičné|49.618|16.503|
+569 05|Bělá nad Svitavou|49.640|16.486|
+569 06|Vítějeves|49.616|16.465|
+569 07|Radiměř|49.699|16.441|
+569 11|Koclířov|49.766|16.540|
+569 12|Opatov|49.825|16.505|
+569 14|Vendolí|49.740|16.413|
+569 21|Boršov|49.745|16.623|
+569 22|Křenov|49.680|16.629|
+569 23|Březina|49.651|16.614|
+569 24|Kunčina,Nová Ves|49.795|16.628|
+569 32|Staré Město|49.794|16.675|
+569 33|Třebařov|49.830|16.703|
+569 34|Rychnov na Moravě|49.834|16.640|
+569 35|Mladějov na Moravě|49.826|16.600|
+569 41|Nová Roveň,Městečko Trnávka|49.697|16.798|
+569 42|Chornice|49.667|16.743|
+569 43|Vysoká,Nový Dvůr,Jevíčko,Slatina,Březinka,Šnekov,Smolná,Vrážné,Zálesí,Zadní Arnoštov|49.664|16.810|
+569 44|Jaroměřice|49.626|16.752|
+569 51|Morašice|49.868|16.234|
+569 53|Cerekvice nad Loučnou|49.899|16.215|
+569 55|Janov|49.841|16.385|
+569 56|Čistá|49.827|16.329|
+569 57|Trstěnice|49.794|16.349|
+569 61|Dolní Újezd|49.826|16.255|
+569 62|Sebranice|49.771|16.249|
+569 63|Lubná|49.774|16.224|
+569 65|Budislav|49.801|16.175|
+569 66|Jarošov|49.825|16.163|
+569 67|Osík|49.843|16.285|
+569 71|Pomezí|49.710|16.317|
+569 72|Rohozná|49.654|16.408|
+569 73|Svojanov|49.625|16.410|
+569 74|Trpín|49.595|16.402|
+569 82|Františky,Čachnov,Pustá Kamenice,Borová,Oldřiš|49.766|16.090|
+569 83|Ruda|49.743|16.078|
+569 91|Jedlová|49.661|16.306|
+569 92|Hlásnice,Dolní Lhota,Hamry,Hartmanice,Manova Lhota,Bystré,Studenec,Nedvězí,Starý Svojanov,Hutě|49.612|16.397|
+569 93|Korouhev|49.671|16.246|
+569 94|Mrhov,Telecí|49.597|16.128|
+570 01|Chmelík,Chotěnov,Horní Újezd,Tržek,Nová Ves u Jarošova,Záhradí,Poříčí u Litomyšle,Višňáry,Vidlatá Seč,Bohuňovice|49.773|16.333|
+571 01|Pacov,Pěčíkov,Stará Roveň,Udánky,Přední Arnoštov,Petrušov,Hřebeč,Bohdalov,Sušice,Plechtinec|49.703|16.682|
+572 01|Lezník,Polička-Město,Dolní Předměstí,Střítež,Horní Předměstí,Kamenec u Poličky,Modřec,Květná,Sádek,Lačnov|49.756|16.267|
+580 01|Jahodov,Šmolovy,Kyjov,Břevnice,Kojkovičky,Jilemník,Kněžská,Leština,Kojetín,Květinov|49.672|15.657|
+582 21|Pohled|49.604|15.648|
+582 22|Olešenka,Poříčí,Hřiště,Žižkovo Pole,Modlíkov,Simtany,Dolní Jablonná,Krátká Ves,Macourov,Utín|49.549|15.766|
+582 23|Havlíčkova Borová|49.636|15.782|
+582 24|Oudoleň|49.659|15.756|
+582 31|Okrouhlice|49.630|15.491|
+582 32|Lipnice nad Sázavou,Vilémovec|49.613|15.414|
+582 33|Dolní Město|49.628|15.382|
+582 34|Krásná Hora|49.603|15.470|
+582 35|Lučice|49.662|15.497|
+582 41|Skuhrov|49.685|15.532|
+582 42|Kámen|49.713|15.520|
+582 43|Tis|49.705|15.493|
+582 44|Sázavka|49.734|15.411|
+582 45|Uhelná Příbram|49.768|15.586|
+582 51|Šlapanov|49.542|15.658|
+582 52|Věžnice|49.669|15.547|
+582 53|Kochánov,Studénka,Skřivánek,Úhořilka,Štoky,Okrouhlička,Dobrohostov,Kosovy,Chválkov,Skorkov|49.534|15.540|
+582 54|Úsobí|49.514|15.502|
+582 55|Kamenice,Koječín,Pavlov u Herálce,Mikulášov,Radňov,Slavníč,Herálec,Boňkov,Zdislavice,Dubí|49.522|15.428|
+582 56|Věž|49.564|15.459|
+582 57|Lípa|49.554|15.545|
+582 61|Česká Bělá|49.643|15.691|
+582 62|Sobíňov|49.700|15.766|
+582 63|Benátky,Staré Ransko,Slavětín,Údavy,Dlouhý,Kohoutov,Stružinec,Hluboká,Ždírec nad Doubravou,Rovný|49.709|15.845|
+582 64|Hudeč,Podmoklany,Horní Studenec,Branišov,Nový Studenec|49.728|15.784|
+582 65|Kocourov,Zálesí,Slavíkov|49.750|15.807|
+582 66|Krucemburk|49.688|15.852|
+582 71|Dolní Krupá|49.661|15.603|
+582 72|Rozsochatec|49.672|15.634|
+582 73|Nová Ves u Chotěboře|49.738|15.658|
+582 74|Heřmaň,Jeřišno|49.788|15.643|
+582 76|Maleč|49.772|15.677|
+582 77|Libická Lhotka,Libice nad Doubravou|49.736|15.704|
+582 81|Habry|49.756|15.485|
+582 82|Hostačov,Leškovice,Ždánice,Frýdnava,Sirákovice,Zvěstovice,Nasavrky,Jiříkov,Bučovice,Štěpánov|49.846|15.492|
+582 83|Vilémov,Klášter|49.816|15.536|
+582 86|Leština u Světlé|49.788|15.510|
+582 87|Číhošť|49.742|15.335|
+582 91|Smrčná,Josefodol,Vítonín,Ovesná Lhota,Benetice,Příseka,Broumova Lhota,Smrčensko,Kněž,Leštinka|49.660|15.346|
+582 92|Kamenná Lhota|49.644|15.275|
+582 93|Kožlí|49.670|15.253|
+582 94|Hněvkovice|49.683|15.200|
+583 01|Nejepín,Jilem,Jeníkovec,Podhořice,Chuchel,Klokočov,Hařilova Lhotka,Chotěboř,Vratkov,Sedletín|49.744|15.602|
+584 01|Souboř,Remuta,Vilémovice,Hamry,Prosíčka,Hroznětín,Dobrnice,Nová Ves u Dolních Kralovic,Velká Paseka,Ledeč nad Sázavou|49.722|15.273|
+586 01|Měšín,Pávov,Staré Hory,Vysoká,Čížov,Sasov,Hosov,Zborná,Kosov,Jihlava|49.437|15.657|
+586 02|Červený Kříž,Antonínův Důl|49.464|15.601|
+586 03|Malý Beranov|49.397|15.638|
+586 05|Horní Kosov|49.401|15.558|
+588 01|Smrčná|49.471|15.538|
+588 05|Jedlov,Hubenov,Hojkov,Boršov,Dušejov,Dudín,Milíčov,Mirošov,Opatov|49.397|15.457|
+588 11|Střítež|49.456|15.628|
+588 12|Dobronín|49.478|15.650|
+588 13|Brzkov,Polná,Ždírec,Dobroutov,Nové Dvory,Věžnička,Skrýšov,Hrbov,Záborná,Janovice|49.526|15.727|
+588 21|Vysoké Studnice,Henčov,Jeclov,Bradlo,Kozlov,Velký Beranov|49.394|15.730|
+588 22|Vržanov,Kamenička,Přímělkov,Předboř,Střížov,Otín,Komárovice,Svatoslav,Luka nad Jihlavou,Bítovčice|49.353|15.751|
+588 23|Kamenice|49.367|15.780|
+588 24|Řehořov|49.398|15.788|
+588 25|Jersín|49.421|15.831|
+588 26|Zhoř|49.443|15.771|
+588 27|Rybné,Lipina,Nadějov,Věžnice,Arnolec,Meziříčko,Stáj,Jamné|49.423|15.736|
+588 31|Petrovice,Puklice|49.383|15.667|
+588 32|Studénky,Příseka,Jestřebí,Dolní Smrčné,Malé,Brtnice,Panská Lhota,Uhřínovice|49.366|15.635|
+588 33|Rosice,Otín,Suchá,Beranovec,Sokolíčko,Loučky,Hladov,Stonařov,Prostředkovice,Cerekvička|49.332|15.613|
+588 34|Dlouhá Brtnice|49.236|15.604|
+588 35|Vílanec|49.334|15.577|
+588 41|Plandry,Jiřín,Hlávkov,Rantířov,Rounek,Bílý Kámen,Ježená,Vyskytná nad Jihlavou|49.420|15.538|
+588 42|Branišov,Ústí,Zbinohy,Velešov,Zbilidy,Kalhov,Šimanov,Větrný Jeníkov|49.467|15.433|
+588 44|Rohozná|49.350|15.399|
+588 45|Dolní Cerekev|49.344|15.457|
+588 51|Rácov,Nová Ves,Dvorce,Lovětín,Švábov,Nový Svět,Spělov,Cejle,Jihlávka,Kaliště|49.285|15.391|
+588 52|Horní Dubenky|49.260|15.317|
+588 54|Mrákotín|49.190|15.376|
+588 56|Černíč,Krahulčí,Zdeňkov,Volevčice,Vanůvek,Slaviboř,Řídelov,Bohuslavice,Řásná,Bohusoudov|49.128|15.459|
+588 61|Kostelec,Hutě|49.361|15.491|
+588 62|Ořechov,Žatec,Sedlejov,Dolní Dvorce,Dyjička,Stranná,Nevcehle,Mysliboř,Urbanov|49.200|15.532|
+588 64|Krasonice|49.115|15.616|
+588 65|Nová Říše|49.139|15.564|
+588 66|Rozseč|49.156|15.617|
+588 67|Stará Říše|49.180|15.595|
+589 01|Panenská Rozsíčka,Růžená,Buková,Čenkov,Třešť,Stajiště,Hodice,Jezdovice,Salavice,Bezděkov|49.253|15.515|
+591 01|Najdek,Obyčtov,Sklené,Vojnův Městec,Hamry nad Sázavou,Suky,Počítky,Hodíškov,Laštovičky,Nová Huť|49.567|15.890|
+591 02|Žďár nad Sázavou 2 - Zámek,Polnička,Stržanov,Cikháj,Světnov|49.579|15.937|
+592 01|Herálec,Brušovec,Kuchyně,Kocanda,Český Herálec|49.689|15.994|
+592 02|Svratka,Křižánky,Podlesí,České Milovy,Moravské Křižánky,Česká Cikánka,Chlumětín,Blatiny,Milovy,Moravská Svratka|49.711|16.032|
+592 03|Samotín,Sněžné,Mrhov,Jimramovské Paseky,Kuklík,Javorek,Spělkov,Líšná,Daňkovice,Krásné|49.649|16.083|
+592 04|Tři Studně,Fryšava pod Žákovou horou|49.613|16.037|
+592 11|Velká Losenice,Česká Mez,Pořežín,Vepřová,Malá Losenice,Sázava,Račín|49.581|15.837|
+592 12|Sirákov,Buková,Újezd,Nížkov,Nové Dvory,Poděšín,Rosička,Matějov,Špinov|49.505|15.818|
+592 13|Bohdalov|49.479|15.876|
+592 14|Budeč,Kotlasy,Chroustov,Březí nad Oslavou,Rudolec,Pokojov,Nové Veselí,Kyjov|49.536|15.912|
+592 31|Studnice,Olešná,Zubří,Maršovice,Nová Ves u Nového Města na Moravě,Jiříkovice,Rokytno,Petrovice,Vlachovice,Radňovice|49.606|16.090|
+592 32|Jámy|49.530|16.006|
+592 33|Radešínská Svratka,Řečice|49.508|16.085|
+592 41|Dalečín|49.591|16.240|
+592 42|Ubušín,Unčín,Široké Pole,Nový Jimramov,Sedliště,Odranec,Borovnice,Jimramovské Pavlovice,Míchov,Trhonice|49.619|16.261|
+592 44|Věcov|49.616|16.170|
+592 45|Lísek|49.587|16.201|
+592 51|Branišov,Dolní Rožínka,Dolní Rozsíčka,Rodkov,Vojetín,Střítež,Nivy,Milasín,Blažkov,Bukov|49.517|16.154|
+592 52|Rožná|49.477|16.238|
+592 53|Mitrov,Dolní Libochová,Strážek,Pikarec,Jemnice,Meziboří,Habří,Moravecké Janovice,Krčma,Radkov|49.442|16.219|
+592 54|Moravec|49.440|16.143|
+592 55|Dlouhé,Bobrová,Radešín,Bohdalec,Podolí,Bobrůvka,Račice,Mirošov|49.509|16.123|
+592 56|Olešínky,Zvole|49.486|16.158|
+592 57|Kundratice,Albrechtice,Blažejovice,Rozsochy|49.533|16.181|
+592 61|Klokočí,Doubravník,Olší,Pernštejnské Jestřabí,Borač,Maňová,Litava,Drahonín,Podolí,Husle|49.499|16.074|
+592 62|Smrček,Pernštejn,Lískovec,Chlébské,Horní Čepí,Ujčov,Dolní Čepí,Kovářová,Moravecké Pavlovice,Bor|49.459|16.303|
+592 63|Štěpánov nad Svratkou|49.505|16.339|
+592 64|Prosetín|49.526|16.395|
+592 65|Věstínek,Korouhvice,Nyklovice,Hluboké,Veselí,Polom,Malé Tresné,Věstín,Rovečné,Chlum-Korouhvice|49.564|16.349|
+592 66|Vír|49.557|16.324|
+593 01|Bohuňov,Domanínek,Písečné,Jabloňov,Dvořiště,Divišov,Švařec,Vítochov,Koroužné,Věchnov|49.560|16.202|
+594 01|Svařenov,Lhotky,Pohořílky,Závist,Jabloňov,Petráveč,Dolní Radslavice,Lhotka,Oslava,Kúsky|49.367|15.950|
+594 41|Uhřínov|49.350|15.938|
+594 42|Kochánov,Pustina,Nová Zhoř,Milíkov,Geršov,Černá,Dědkov,Chlumek,Stránecká Zhoř,Měřín|49.386|15.947|
+594 44|Zahradiště,Netín,Zadní Zhořec,Záseka,Radostín nad Oslavou,Znětínek,Pavlov,Kněževes,Starý Telečkov,Krásněves|49.441|15.945|
+594 45|Ostrov nad Oslavou|49.487|15.990|
+594 51|Bojanov,Kozlov,Řikonín,Rozseč,Horní Libochová,Sviny,Ostrov,Jívoví,Kadolec,Lubné|49.395|16.160|
+594 52|Ořechov,Ronov|49.350|16.139|
+594 53|Pánov,Březí,Osová,Březské,Jáchymov,Ondrušky,Vlkov,Skřinářov,Záblatí,Osová Bítýška|49.315|16.286|
+594 54|Křoví|49.306|16.264|
+594 55|Níhov,Skryje,Horní Loučky,Dolní Loučky,Kuřimská Nová Ves,Katov,Zahrada,Kuřimské Jestřabí,Blahoňov,Kaly|49.499|16.074|
+594 56|Žďárec|49.499|16.074|
+594 57|Vidonín|49.380|16.222|
+594 58|Heřmanov|49.379|16.181|
+594 61|Dolní Bory,Cyrilov,Horní Bory,Bory|49.427|16.021|
+595 01|Velká Bíteš,Březka,Jindřichov,Jestřabí,Nové Sady,Košíkov,Holubí Zhoř,Ludvíkov,Janovice,Bezděkov|49.288|16.227|
+602 00|Trnitá,Veveří,Brno-Stránice,Brno-Veveří,Ponava,Brno-Trnitá,Stránice,Brno-Brno Město,Brno-Ponava,Brno-Město|49.207|16.589|
+603 00|Brno-Staré Brno,Staré Brno|49.188|16.598|
+612 00|Sadová,Brno-Sadová,Brno-Královo Pole,Královo Pole|49.207|16.589|
+613 00|Černá Pole,Brno-Černá Pole|49.209|16.616|
+614 00|Brno-Husovice,Brno-Obřany,Obřany,Brno-Maloměřice,Maloměřice,Husovice|49.211|16.631|
+615 00|Zábrdovice,Židenice,Brno-Židenice,Brno-Zábrdovice|49.199|16.622|
+616 00|Brno-Žabovřesky,Žabovřesky|49.214|16.573|
+617 00|Komárov,Brno-Komárov|49.179|16.625|
+618 00|Černovice,Brno-Černovice|49.182|16.637|
+619 00|Brno-Dolní Heršpice,Brno-Přízřenice,Dolní Heršpice,Přízřenice,Brno-Horní Heršpice,Horní Heršpice|49.152|16.623|
+620 00|Brno-Tuřany,Dvorska,Brno-Holásky,Brno-Dvorska,Holásky,Tuřany,Brno-Brněnské Ivanovice,Brněnské Ivanovice|49.148|16.668|
+621 00|Brno-Řečkovice,Medlánky,Brno-Medlánky,Brno-Jehnice,Řečkovice,Brno-Mokrá Hora,Jehnice,Brno-Ivanovice,Brno-Ořešín,Ivanovice|49.252|16.581|
+623 00|Brno-Kohoutovice,Pisárky,Kohoutovice,Brno-Pisárky|49.194|16.541|
+624 00|Komín,Brno-Komín|49.220|16.552|
+625 00|Brno-Starý Lískovec,Bohunice,Starý Lískovec,Nový Lískovec,Brno-Nový Lískovec,Brno-Bohunice|49.207|16.589|
+627 00|Slatina,Brno-Slatina|49.176|16.688|
+628 00|Brno-Líšeň,Brno-Vinohrady,Líšeň,Vinohrady|49.207|16.695|
+634 00|Brno-Nový Lískovec,Nový Lískovec|49.183|16.561|
+635 00|Brno-Kníničky,Brno-Bystrc,Bystrc,Kníničky|49.236|16.527|
+636 00|Židenice,Brno-Židenice|49.197|16.647|
+637 00|Brno-Jundrov,Jundrov|49.209|16.553|
+638 00|Brno-Lesná,Lesná|49.226|16.626|
+639 00|Štýřice,Brno-Štýřice|49.179|16.595|
+641 00|Žebětín,Brno-Žebětín|49.207|16.488|
+642 00|Bosonohy,Brno-Bosonohy|49.175|16.527|
+643 00|Chrlice,Brno-Chrlice|49.132|16.654|
+644 00|Útěchov,Brno-Soběšice,Soběšice,Brno-Útěchov|49.287|16.631|
+664 01|Babice nad Svitavou,Bílovice nad Svitavou,Řícmanice,Kanice|49.283|16.696|
+664 02|Ochoz u Brna,Hostěnice,Lhotky|49.255|16.737|
+664 03|Podolí|49.190|16.721|
+664 04|Mokrá-Horákov,Horákov,Mokrá|49.230|16.750|
+664 05|Velatice,Tvarožná|49.197|16.754|
+664 06|Kovalovice,Viničné Šumice|49.205|16.819|
+664 07|Sivice,Pozořice|49.204|16.782|
+664 08|Blažovice|49.166|16.786|
+664 11|Zbýšov|49.155|16.349|
+664 12|Nová Ves,Oslavany,Biskoupky,Padochov,Ketkovice,Čučice|49.108|16.311|
+664 17|Tetčice|49.169|16.405|
+664 23|Čebín|49.313|16.478|
+664 24|Drásov|49.332|16.478|
+664 31|Česká,Lelekovice|49.280|16.565|
+664 32|Vranov|49.309|16.614|
+664 34|Moravské Knínice,Rozdrojovice,Kuřim,Jinačovice|49.293|16.502|
+664 41|Troubsko,Omice,Popůvky|49.169|16.511|
+664 42|Modřice|49.119|16.605|
+664 43|Želešice,Hajany|49.117|16.581|
+664 44|Ořechov|49.111|16.523|
+664 46|Radostice,Prštice,Silůvky|49.134|16.477|
+664 47|Střelice|49.152|16.504|
+664 48|Nebovidy,Moravany|49.142|16.554|
+664 49|Ostopovice|49.161|16.546|
+664 51|Šlapanice,Kobylnice,Bedřichovice,Ponětovice,Jiříkovice|49.169|16.727|
+664 52|Sokolnice|49.114|16.722|
+664 53|Žatčany,Újezd u Brna|49.088|16.734|
+664 54|Těšany,Nesvačilka|49.040|16.770|
+664 55|Moutnice|49.049|16.737|
+664 56|Blučina|49.055|16.645|
+664 57|Otmarov,Měnín|49.100|16.673|
+664 58|Prace|49.141|16.765|
+664 59|Telnice|49.102|16.718|
+664 61|Rajhrad,Holasice,Popovice,Rajhradice,Rebešovice,Opatovice|49.090|16.604|
+664 62|Ledce,Hrušovany u Brna|49.051|16.557|
+664 63|Unkovice,Přísnotice,Žabčice|49.019|16.604|
+664 64|Pravlov,Kupařovice,Dolní Kounice,Mělčany,Trboušany,Odrovice,Moravské Bránice,Nové Bránice|49.056|16.488|
+664 65|Malešovice|49.024|16.501|
+664 66|Medlov,Němčičky|49.035|16.522|
+664 67|Sobotovice,Bratčice,Syrovice|49.060|16.557|
+664 71|Lažánky,Holasice,Chudčice,Braníškov,Hvozdec,Maršov,Veverská Bítýška|49.279|16.387|
+664 75|Deblín|49.320|16.346|
+664 81|Ostrovačice,Veverské Knínice|49.211|16.410|
+664 82|Říčany|49.215|16.394|
+664 83|Litostrov,Říčky,Lesní Hluboké,Domašov,Radoškov,Rudka,Přibyslavice,Javůrek|49.224|16.329|
+664 84|Zakřany,Babice u Rosic,Zbraslav,Zastávka,Příbram,Vysoké Popovice,Lukovany,Újezd u Rosic,Zálesná Zhoř,Stanoviště|49.170|16.325|
+664 91|Hlína,Hrubšice,Letkovice,Budkovice,Neslovice,Alexovice,Němčice,Ivančice,Kratochvilka,Řeznovice|49.114|16.426|
+665 01|Rosice,Kývalka|49.179|16.497|
+666 01|Svatoslav,Vohančice,Šerkovice,Čížky,Úsuší,Hajánky,Žernůvka,Heroltice,Jamné,Tišnov|49.302|16.309|
+666 02|Štěpánovice,Předklášteří|49.373|16.388|
+666 03|Sentice,Malhostovice,Hradčany,Skalička,Všechovice,Nuzířov|49.311|16.447|
+667 01|Vojkovice,Židlochovice|49.051|16.608|
+669 02|Načeratice,Havraníky,Dyjákovičky,Chvalovice,Znojmo,Podmolí,Dyje,Hatě,Konice,Hnízdo|48.817|16.117|
+669 04|Přímětice|48.886|16.036|
+671 01|Citonice|48.884|15.964|
+671 02|Chvalatice,Lesná,Zálesí,Onšov,Šumná,Štítary,Čížov,Horní Břečkov,Vracovice|48.948|15.751|
+671 03|Vranov nad Dyjí|48.895|15.813|
+671 06|Podmyče,Šafov,Nový Petřín,Stálky,Starý Petřín,Podhradí nad Dyjí,Lančov,Jazovice|48.888|15.782|
+671 07|Lubnice,Uherčice,Vratěnín,Vysočany,Oslnovice,Mešovice,Zblovice,Korolupy|48.940|15.614|
+671 10|Bítov|48.936|15.729|
+671 22|Šatov|48.793|16.010|
+671 24|Vrbovec|48.800|16.101|
+671 25|Hodonice,Tasovice|48.837|16.163|
+671 26|Dyjákovice|48.772|16.301|
+671 27|Hrádek|48.773|16.268|
+671 28|Derflice,Valtrovice,Velký Karlov,Křídlůvky,Jaroslavice,Krhovice,Slup,Oleksovičky|48.811|16.142|
+671 29|Strachotice,Micmanice|48.796|16.172|
+671 31|Únanov|48.901|16.064|
+671 32|Plaveč|48.929|16.080|
+671 33|Mikulovice|48.957|16.095|
+671 34|Horní Dunajovice,Výrovice,Žerotice,Tvořihráz,Domčice,Želetice|48.950|16.162|
+671 38|Višňové|48.982|16.150|
+671 39|Běhařovice|49.004|16.079|
+671 40|Medlice,Křepice,Stupešice,Přeskače,Ratišovice,Tavíkovice,Dobronice,Újezd,Horní Kounice|49.003|16.121|
+671 42|Vémyslice|49.022|16.257|
+671 51|Vranovská Ves,Kasárna,Žerůtky,Kravsko,Plenkovice,Olbramkostel,Mramotice|48.952|15.918|
+671 52|Hluboké Mašůvky|48.924|16.026|
+671 53|Bojanovice,Černín,Jevišovice,Němčičky,Střelice,Slatina,Rudlice,Rozkoš,Vevčice|48.968|15.989|
+671 54|Blanné,Jiřice u Moravských Budějovic,Hostim,Ctidružice,Prokopov,Boskovštejn|48.992|15.883|
+671 55|Blížkovice|49.000|15.835|
+671 56|Pavlice,Grešlové Mýto|48.971|15.899|
+671 61|Práče,Bantice,Těšetice,Kyjovice,Prosiměřice,Stošíkovice na Louce,Vítonice|48.877|16.201|
+671 62|Oleksovice|48.902|16.248|
+671 63|Lechovice|48.873|16.222|
+671 64|Božice|48.837|16.289|
+671 65|Borotice,Pravice,Břežany,Čejkovice,Mackovice|48.857|16.243|
+671 67|Hrušovany nad Jevišovkou|48.830|16.403|
+671 68|Hrabětice,Šanov|48.798|16.393|
+671 69|Hevlín|48.752|16.381|
+671 71|Míšovice,Hostěradice,Chlupice,Trstěnice,Džbánice,Skalice,Morašice|48.967|16.267|
+671 72|Miroslavské Knínice,Kašenec,Miroslav,Suchohrdly u Miroslavi|48.978|16.322|
+671 73|Rešice,Čermákovice,Dolní Dubňany,Horní Dubňany,Tulešice|49.053|16.172|
+671 75|Šumice,Jezeřany-Maršovice,Loděnice,Vedrovice|48.910|16.108|
+671 76|Bohutice,Kubšice,Našiměřice,Olbramovice|48.991|16.358|
+671 77|Branišovice|48.910|16.108|
+671 78|Dolenice,Troskotovice,Litobratřice,Jiřice u Miroslavi,Damnice,Trnové Pole|48.909|16.366|
+671 81|Znojmo,Sedlešovice,Nový Šaldorf,Oblekovice|48.855|16.049|
+671 82|Dobšice|48.848|16.082|
+672 01|Kadov,Petrovice,Rokytná,Lesonice,Rakšice,Jamolice,Dobřínsko,Dobelice,Rybníky,Polánka|48.983|16.287|
+674 01|Sokolí,Jejkov,Řípov,Račerovice,Střítež,Pocoucov,Trnava,Borovina,Ptáčov,Okřešice|49.227|15.831|
+675 01|Smrk,Okrašovice,Vladislav,Číměř,Slavičky,Pozďátky,Hostákov,Střížov|49.226|16.002|
+675 02|Koněšín,Okarec,Třesov,Studenec,Kozlany|49.191|16.041|
+675 03|Pozďatín,Budišov,Nárameč,Kojatín,Klementice,Valdíkov,Studnice,Kamenná,Mihoukovice|49.236|16.038|
+675 04|Hodov|49.294|15.984|
+675 05|Vlčatín,Rudíkov,Nový Telečkov,Horní Heřmanice,Bochovice,Hroznatín,Oslavička,Batouchovice,Rohy,Přeckov|49.306|15.949|
+675 06|Benetice|49.298|15.867|
+675 07|Červená Lhota,Chlum,Věstoňovice,Horní Vilémovice,Čechtín,Svatoslav,Číhalín,Horní Smrčné,Radošov|49.285|15.806|
+675 08|Kouty|49.315|15.793|
+675 21|Hvězdoňovice,Přibyslavice,Zašovice,Krahulov,Nová Ves,Číchov,Pokojovice,Bransouze,Petrovice,Okříšky|49.220|15.762|
+675 22|Loukovice,Markvartice,Mikulovice,Horní Újezd,Kracovice,Čechočovice,Stařeč,Chlístov,Mastník,Římov|49.137|15.793|
+675 23|Kojetice|49.158|15.818|
+675 24|Čáslavice|49.152|15.772|
+675 25|Rokytnice nad Rokytnou|49.184|15.773|
+675 26|Jindřichovice,Želetava,Lesná,Bítovánky,Komárovice,Štěpkov,Horky,Meziříčko,Šašovice|49.140|15.656|
+675 27|Brtnička,Hrutov,Předín,Štěměchy,Hory|49.237|15.624|
+675 28|Opatov|49.224|15.662|
+675 29|Víska,Brodce,Kněžice,Rychlov|49.163|15.781|
+675 31|Panenská,Pálovice,Jemnice,Slavíkovice,Chotěbudice,Lovčovice,Lomy,Louka,Menhartice,Lhotice|49.150|15.888|
+675 32|Kdousov,Hornice,Oponešice,Rácovice,Jiratice,Bačkovice,Mladoňovice,Radotice,Kostníky,Velký Újezd|48.986|15.647|
+675 33|Dešov|49.017|15.613|
+675 34|Police|48.966|15.630|
+675 41|Krnčice,Dědice,Láz,Jackov,Nimpšov,Nové Syrovice|49.027|15.788|
+675 42|Budkov|49.054|15.659|
+675 43|Domamil|49.083|15.696|
+675 44|Vranín,Lesonice,Horní Lažany,Martínkov,Babice,Jakubov u Moravských Budějovic,Cidlina,Bolíkovice,Litohoř|49.066|15.730|
+675 45|Šebkovice|49.123|15.814|
+675 51|Popovice,Boňov,Dolní Lažany,Ohrazenice,Blatnice,Bohušice,Lesůňky,Vacenovice,Štěpánovice,Příložany|49.098|15.861|
+675 52|Lipník,Petrůvky,Plešice,Zárubice,Dolní Vilémovice,Klučov,Třebenice,Ostašov,Chroustov|49.144|15.951|
+675 53|Valeč|49.144|16.036|
+675 54|Dalešice|49.129|16.082|
+675 55|Odunec,Slavětice,Hrotovice,Bačice,Krhov,Stropešín,Udeřice,Račice|49.120|16.014|
+675 56|Dukovany|49.081|16.192|
+675 57|Šemíkovice,Rouchovany,Přešovice,Litovany,Pulkov|49.054|16.114|
+675 58|Biskupice|49.038|16.010|
+675 59|Radkovice u Hrotovic|49.071|16.008|
+675 60|Myslibořice|49.103|15.985|
+675 71|Hluboké,Zahrádka,Naloučany,Vaneč,Ocmanice,Pyšel,Častotice,Jinošov,Jedov,Zňátky|49.226|16.227|
+675 73|Lesní Jakubov,Horní Lhotice,Rapotice,Sudice,Kralice nad Oslavou|49.205|16.241|
+675 74|Březník|49.172|16.194|
+675 75|Lhánice,Kuroslepy,Kladeruby nad Oslavou,Popůvky,Mohelno,Senorady|49.109|16.223|
+675 76|Hartvíkovice|49.171|16.090|
+675 77|Kramolín|49.134|16.132|
+675 78|Čikov|49.270|16.141|
+675 79|Tasov|49.150|15.888|
+676 02|Lukov,Vícenice,Moravské Budějovice,Zvěrkovice,Vesce,Častohostice,Lažínky|49.074|15.824|
+678 01|Svatá Kateřina,Hořice,Horní Lhota,Těchov,Lažánky,Klepačov,Dolní Lhota,Blansko,Olešná,Obůrka|49.330|16.613|
+679 01|Skalice nad Svitavou,Obora,Krhov,Voděrady,Jabloňany,Mladkov,Lhota Rapotina|49.481|16.604|
+679 02|Spešov,Rájec,Holešín,Kuničky,Ráječko,Žďár,Jestřebí,Petrovice,Karolín|49.395|16.629|
+679 03|Olomučany|49.331|16.672|
+679 04|Adamov|49.302|16.652|
+679 05|Habrůvka,Křtiny,Bukovinka,Bukovina,Březina|49.303|16.724|
+679 06|Krasová,Senetářov,Marianín,Vilémovice,Kulířov,Rudice,Holštejn,Jedovnice|49.361|16.768|
+679 07|Kotvrdovice|49.355|16.784|
+679 11|Doubravice nad Svitavou|49.437|16.629|
+679 13|Šošůvka,Veselice,Vavřinec,Sloup,Vysočany,Molenburk,Housko,Suchdol|49.410|16.752|
+679 14|Ostrov u Macochy|49.382|16.763|
+679 15|Lipovec|49.384|16.806|
+679 21|Jeneč,Žernovník,Bořitov,Černá Hora,Malá Lhota,Brťov u Černé Hory,Lubě|49.413|16.509|
+679 22|Svinošice,Závist,Šebrov,Lažany,Újezd u Černé Hory,Lipůvka,Milonice|49.334|16.576|
+679 23|Synalov,Veselí,Ochoz u Tišnova,Strhaře,Zhoř,Osiky,Rohozec,Brusná,Běleč,Rašov|49.465|16.631|
+679 24|Unín|49.465|16.631|
+679 31|Sebranice|49.495|16.588|
+679 32|Sasina,Svitávka|49.514|16.584|
+679 33|Vísky|49.541|16.629|
+679 34|Knínice u Boskovic|49.540|16.695|
+679 35|Šebetov|49.549|16.712|
+679 36|Vanovice|49.567|16.666|
+679 37|Borotín|49.581|16.672|
+679 38|Cetkovice|49.579|16.721|
+679 39|Úsobrno|49.589|16.763|
+679 51|Němčice|49.449|16.715|
+679 52|Žďárná|49.469|16.759|
+679 53|Benešov|49.509|16.771|
+679 61|Lhota,Pamětice,Letovice,Zábludov,Třebětín,Novičí,Meziříčko,Kladoruby,Vlkov,Zboněk|49.465|16.631|
+679 62|Lazinov,Prostřední Poříčí,Dolní Poříčí,Horní Poříčí,Petrov,Sulíkov,Vřesice,Křetín,Vranová|49.564|16.523|
+679 63|Svárov,Korbelova Lhota,Velká Roudka,Uhřice,Světlá,Malá Roudka,Skočova Lhota,Brťov,Velké Opatovice|49.592|16.617|
+679 65|Skrchov|49.578|16.549|
+679 71|Žerůtky,Hodonín,Kunice,Kozárov,Tasovice,Lhota u Lysic,Lačnov,Bedřichov,Lysice,Býkovice|49.440|16.537|
+679 72|Kunštát,Újezd,Sychotín,Touboř,Nýrov,Zbraslavec,Hluboké u Kunštátu,Makov,Rudka|49.507|16.517|
+679 73|Rozseč nad Kunštátem|49.524|16.463|
+679 74|Lhota u Olešnice,Olešnice,Rozsíčka,Křtěnov,Jobova Lhota,Veselka,Kněževes,Ústup,Crhov,Louka|49.545|16.391|
+679 75|Černovice|49.483|16.423|
+679 76|Drnovice|49.469|16.542|
+680 01|Okrouhlá,Boskovice,Hrádkov,Újezd u Boskovic,Vratíkov,Valchov,Bačov,Chrudichromy,Velenov,Ludíkov|49.508|16.732|
+682 01|Orlovice,Zvonovice,Hoštice,Nouzka,Lhota,Vyškov - Město,Lysovice,Vyškov-Předměstí,Hlubočany,Zouvalka|49.239|17.094|
+683 01|Vítovice,Olšany,Podbřežice,Komořany,Habrovany,Tučapy,Dražovice,Kroužek,Rousínov,Královopolské Vážany|49.218|16.850|
+683 03|Luleč,Nemojany|49.252|16.922|
+683 04|Ježkovice,Krásensko,Podomí,Ruprechtov,Drnovice|49.298|16.892|
+683 05|Račice,Pístovice|49.276|16.872|
+683 08|Studnice,Březina,Nové Sady,Odrůvky|49.376|16.881|
+683 21|Zelená Hora,Podivice,Radslavičky,Radslavice,Drysice,Pustiměřské Prusy,Pustiměř|49.329|17.014|
+683 23|Švábenice,Dětkovice,Chvalkovice na Hané,Ivanovice na Hané|49.278|17.123|
+683 33|Snovídky,Nemotice,Nesovice,Kožušice,Letošov,Milonice,Malínky,Brankovice,Dobročkovice,Nemochovice|49.133|17.106|
+683 35|Letonice|49.177|16.959|
+683 41|Bohdalice,Kozlany,Hvězdlice,Nové Hvězdlice,Pavlovice,Chvalkovice,Staré Hvězdlice,Manerov|49.214|17.030|
+683 51|Holubice|49.178|16.812|
+683 52|Křenovice,Šaratice,Hrušky,Zbýšov,Hostěrádky-Rešov|49.142|16.829|
+683 54|Lovčičky,Milešovice,Bošovice,Otnice|49.068|16.850|
+684 01|Hodějice,Nížkovice,Kobeřice u Brna,Němčany,Heršpice,Slavkov u Brna,Vážany nad Litavou|49.142|16.914|
+685 01|Nevojice,Šardičky,Černčín,Marefy,Bučovice,Kojátky,Kloboučky,Mouřínov,Vícemilice,Bohaté Málkovice|49.135|17.050|
+686 01|Uherské Hradiště,Jarošov,Staré Hutě,Kostelany nad Moravou,Rybárny,Vésky,Sady,Stupava|49.070|17.460|
+686 03|Staré Město|49.075|17.433|
+686 04|Podolí,Míkovice,Popovice,Kunovice|49.030|17.566|
+686 05|Mařatice,Uherské Hradiště|49.063|17.479|
+686 06|Uherské Hradiště (část - Sídliště Mojmír)|49.067|17.425|
+687 03|Babice,Kudlovice,Huštěnovice|49.122|17.481|
+687 04|Košíky,Traplice,Jankovice,Sušice|49.158|17.416|
+687 05|Jalubí|49.116|17.428|
+687 06|Modrá,Salaš,Velehrad|49.112|17.403|
+687 07|Tupesy|49.084|17.370|
+687 08|Břestek,Buchlovice|49.095|17.356|
+687 09|Stříbrnice,Boršice u Buchlovic,Tučapy|49.057|17.308|
+687 10|Zlechov|49.074|17.379|
+687 11|Topolná|49.122|17.544|
+687 12|Nedachlebice,Částkov,Bílovice,Včelary,Mistřice,Javorovec,Kněžpole,Svárov,Zlámanec|49.099|17.589|
+687 13|Březolupy|49.121|17.580|
+687 22|Chylice,Ostrožská Nová Ves|48.997|17.429|
+687 23|Ostrožská Lhota|48.976|17.468|
+687 24|Ostrožské Předměstí,Uherský Ostroh,Kvačice|48.984|17.385|
+687 25|Hluk|48.988|17.527|
+687 31|Šumice|49.029|17.722|
+687 32|Nezdenice,Rudice|49.017|17.752|
+687 33|Drslavice,Hradčovice,Veletiny,Lhotka|49.047|17.600|
+687 34|Těšov,Újezdec|49.033|17.674|
+687 37|Ořechov,Vážany,Polešovice|49.031|17.301|
+687 38|Nedakonice|49.032|17.381|
+687 41|Újezdec,Medlovice,Hostějov|49.038|17.269|
+687 42|Osvětimany|49.056|17.250|
+687 51|Nivnice|48.975|17.648|
+687 52|Korytná|48.941|17.665|
+687 53|Suchá Loz|48.970|17.714|
+687 54|Bánov|48.988|17.718|
+687 55|Bystřice pod Lopeníkem|48.975|17.764|
+687 56|Prakšice,Pašovice|49.069|17.633|
+687 61|Vlčnov|49.010|17.582|
+687 62|Dolní Němčí|48.968|17.586|
+687 63|Boršice u Blatnice|48.933|17.574|
+687 64|Horní Němčí,Slavkov|48.933|17.624|
+687 65|Strání|48.902|17.707|
+687 66|Květná|48.876|17.734|
+687 67|Březová,Lopeník|48.925|17.740|
+687 71|Komňa,Přečkovice,Krhov,Pitín,Bojkovice,Záhorovice,Bzová,Hostětín|48.994|17.801|
+687 74|Starý Hrozenkov,Vyškovec,Žitková,Vápenice|48.966|17.863|
+688 01|Maršov,Havřice,Uherský Brod|49.074|17.677|
+690 02|Břeclav|48.759|16.882|
+690 03|Břeclav (Stará Břeclav)|48.763|16.864|
+690 06|Charvátská Nová Ves|48.767|16.847|
+691 01|Moravský Žižkov|48.833|16.931|
+691 02|Velké Bílovice|48.849|16.892|
+691 03|Rakvice|48.858|16.813|
+691 04|Přítluky|48.855|16.774|
+691 05|Zaječí|48.873|16.767|
+691 06|Velké Pavlovice|48.905|16.816|
+691 07|Němčičky|48.936|16.824|
+691 08|Bořetice|48.913|16.853|
+691 09|Vrbice|48.915|16.898|
+691 10|Kobylí|48.933|16.892|
+691 11|Brumovice|48.961|16.896|
+691 12|Boleradice|48.967|16.814|
+691 21|Sedlec|48.779|16.694|
+691 22|Pasohlávky|48.855|16.777|
+691 23|Cvrčovice,Ivaň,Nová Ves,Smolín,Pohořelice|48.855|16.777|
+691 24|Přibice|48.855|16.777|
+691 25|Vranovice|48.855|16.777|
+691 26|Pouzdřany|48.934|16.625|
+691 27|Popice|48.927|16.667|
+691 29|Dolní Věstonice|48.887|16.644|
+691 30|Vlasatice|48.855|16.777|
+691 41|Poštorná|48.755|16.860|
+691 42|Valtice,Úvaly|48.741|16.755|
+691 43|Hlohovec|48.774|16.762|
+691 44|Lednice,Nejdek|48.800|16.803|
+691 45|Podivín|48.825|16.848|
+691 46|Ladná|48.805|16.872|
+691 51|Lanžhot|48.724|16.967|
+691 52|Kostice|48.747|16.979|
+691 53|Tvrdonice|48.761|16.994|
+691 54|Týnec|48.779|17.013|
+691 55|Moravská Nová Ves|48.803|17.014|
+691 56|Hrušky|48.793|16.974|
+691 62|Uherčice|48.968|16.653|
+691 63|Velké Němčice|48.992|16.672|
+691 64|Nosislav|48.855|16.777|
+691 65|Křepice|49.000|16.720|
+691 67|Šakvice|48.898|16.714|
+691 71|Diváky|48.989|16.792|
+691 72|Bohumilice,Kašnice,Morkůvky,Klobouky u Brna|49.018|16.895|
+691 73|Krumvíř|48.989|16.910|
+691 74|Velké Hostěrádky|49.033|16.870|
+691 75|Borkovany|49.028|16.810|
+691 76|Šitbořice|49.014|16.780|
+691 81|Dobré Pole,Březí|48.824|16.535|
+691 82|Nový Přerov,Novosedly|48.810|16.494|
+691 83|Drnholec,Jevišovka|48.858|16.486|
+691 85|Dolní Dunajovice|48.855|16.593|
+691 86|Perná|48.852|16.624|
+691 88|Milovice|48.852|16.698|
+691 89|Bulhary|48.831|16.749|
+692 01|Horní Věstonice,Klentnice,Bavory,Brod nad Dyjí,Mikulov,Nové Mlýny,Pavlov,Strachotín|48.875|16.626|
+693 01|Nikolčice,Starovice,Horní Bojanovice,Hustopeče,Starovičky,Kurdějov|48.993|16.754|
+695 01|Hodonín|48.849|17.132|
+696 01|Rohatec|48.880|17.183|
+696 02|Ratíškovice|48.920|17.166|
+696 03|Dubňany|48.917|17.090|
+696 04|Svatobořice,Svatobořice-Mistřín,Mistřín|48.984|17.095|
+696 05|Milotice|48.955|17.142|
+696 06|Vacenovice|48.945|17.174|
+696 11|Mutěnice|48.904|17.029|
+696 12|Hovorany|48.955|16.994|
+696 13|Šardice|48.964|17.028|
+696 14|Terezín,Čejč,Karlín|48.956|16.943|
+696 15|Čejkovice|48.906|16.942|
+696 16|Nový Poddvorov,Starý Poddvorov|48.868|16.961|
+696 17|Dolní Bojanovice|48.859|17.029|
+696 18|Lužice|48.841|17.071|
+696 19|Mikulčice,Těšice|48.816|17.051|
+696 21|Prušánky,Josefov|48.828|16.981|
+696 31|Bukovany,Ostrovánky,Nechvalín|49.042|17.101|
+696 32|Ždánice|49.067|17.027|
+696 33|Archlebov,Dražůvky|49.044|17.005|
+696 34|Zdravá Voda,Uhřice,Silničná,Žarošice|49.069|16.950|
+696 35|Dambořice|49.038|16.918|
+696 36|Násedlovice|49.012|16.960|
+696 37|Nenkovice,Želetice|49.003|17.011|
+696 38|Stavěšice,Strážovice|49.002|17.030|
+696 39|Lovčice|49.064|17.054|
+696 41|Vlkoš,Skoronice|48.990|17.164|
+696 42|Vracov|48.975|17.211|
+696 47|Žeravice|49.023|17.237|
+696 48|Ježov,Skalka|49.027|17.210|
+696 49|Kelčany,Žádovice|49.005|17.174|
+696 50|Moravany,Hýsly|49.040|17.169|
+696 51|Kostelec,Čeložnice|49.027|17.153|
+696 55|Bohuslavice|49.052|17.121|
+696 61|Vnorovy,Lidéřovice|48.931|17.351|
+696 62|Strážnice|48.901|17.317|
+696 63|Hroznová Lhota,Tasov,Žeraviny,Kozojídky|48.908|17.417|
+696 64|Kněždub,Tvarožná Lhota|48.887|17.395|
+696 65|Petrov|48.882|17.278|
+696 66|Sudoměřice|48.867|17.257|
+696 67|Radějov|48.859|17.345|
+696 71|Blatnice pod Svatým Antonínkem,Blatnička,Suchov|48.947|17.464|
+696 72|Lipov|48.905|17.462|
+696 73|Malá Vrbka,Hrubá Vrbka,Kuželov|48.869|17.459|
+696 74|Nová Lhota,Velká nad Veličkou,Vápenky,Javorník|48.861|17.593|
+696 76|Louka|48.915|17.489|
+696 81|Bzenec|48.973|17.267|
+696 83|Domanín|49.002|17.285|
+696 84|Těmice,Syrovín|49.002|17.265|
+696 85|Moravský Písek|48.990|17.333|
+697 01|Labuty,Sobůlky,Vřesovice,Kyjov,Nětčice,Věteřov,Boršov|49.047|17.215|
+698 01|Zarazice,Veselí nad Moravou,Milokošť|48.940|17.364|
+700 30|Ostrava-Hrabůvka,Ostrava-Jih,Ostrava-Zábřeh,Ostrava-Výškovice,Hrabůvka,Ostrava-Bělský Les,Dubina,Výškovice,Zábřeh,Bělský Les|49.783|18.267|
+702 00|Moravská Ostrava,Ostrava-Moravská Ostrava,Ostrava-Přívoz,Přívoz|49.843|18.267|
+702 50|Ostrava 50|49.847|18.264|
+703 00|Ostrava-Vítkovice,Vítkovice|49.815|18.268|
+708 00|Ostrava-Poruba,Ostrava-Pustkovec,Pustkovec,Poruba|49.838|18.157|
+709 00|Nová Ves,Ostrava-Nová Ves,Ostrava-Hulváky,Mariánské Hory,Hulváky,Ostrava-Mariánské Hory|49.823|18.225|
+710 00|Ostrava-Slezská Ostrava,Slezská Ostrava|49.837|18.311|
+711 00|Ostrava-Antošovice,Koblov,Antošovice,Ostrava-Hrušov,Hrušov,Ostrava-Koblov|49.904|18.314|
+712 00|Muglinov,Ostrava-Muglinov|49.859|18.306|
+713 00|Heřmanice,Ostrava-Heřmanice|49.859|18.333|
+714 00|Ostrava 14|49.806|18.228|
+715 00|Ostrava-Michálkovice,Michálkovice|49.845|18.362|
+716 00|Radvanice,Ostrava-Radvanice|49.815|18.340|
+717 00|Bartovice,Ostrava-Bartovice|49.798|18.345|
+718 00|Ostrava-Kunčičky,Kunčičky|49.807|18.296|
+719 00|Ostrava-Kunčice,Kunčice|49.790|18.292|
+720 00|Hrabová,Ostrava-Hrabová|49.771|18.284|
+721 00|Ostrava-Svinov,Svinov|49.821|18.202|
+722 00|Ostrava-Třebovice,Třebovice|49.831|18.194|
+723 00|Martinov,Ostrava-Martinov|49.857|18.178|
+724 00|Ostrava-Proskovice,Stará Bělá,Ostrava-Nová Bělá,Proskovice,Nová Bělá,Ostrava-Stará Bělá|49.753|18.198|
+725 25|Polanka nad Odrou,Ostrava-Polanka nad Odrou|49.783|18.167|
+725 26|Ostrava-Krásné Pole,Krásné Pole|49.844|18.123|
+725 27|Plesná,Ostrava-Plesná|49.806|18.228|
+725 28|Ostrava-Hošťálkovice,Ostrava-Lhotka,Hošťálkovice,Lhotka|49.849|18.214|
+725 29|Ostrava-Petřkovice,Petřkovice|49.876|18.276|
+733 01|Fryštát,Karviná-Hranice,Karviná-Louky,Karviná-Fryštát,Karviná-Staré Město,Louky,Staré Město,Hranice|49.854|18.542|
+734 01|Karviná-Ráj,Ráj,Mizerov,Karviná-Mizerov|49.846|18.571|
+735 03|Darkov,Karviná-Lázně Darkov|49.838|18.555|
+735 06|Karviná-Nové Město,Karviná-Doly,Doly,Nové Město|49.828|18.477|
+735 11|Orlová (Město),Lazy|49.833|18.433|
+735 14|Lutyně,Poruba|49.862|18.428|
+735 31|Skřečoň,Bohumín-Skřečoň|49.903|18.381|
+735 32|Rychvald|49.866|18.376|
+735 33|Doubrava|49.859|18.480|
+735 34|Stonava|49.817|18.525|
+735 35|Horní Suchá|49.798|18.482|
+735 41|Petřvald|49.831|18.389|
+735 42|Hradiště,Horní Těrlicko,Těrlicko,Dolní Těrlicko|49.738|18.526|
+735 43|Albrechtice|49.786|18.524|
+735 51|Bohumín-Pudlov,Vrbice,Bohumín-Vrbice,Pudlov|49.895|18.332|
+735 52|Bohumín-Záblatí,Záblatí|49.883|18.371|
+735 53|Věřňovice,Dolní Lutyně|49.927|18.415|
+735 61|Chotěbuz|49.769|18.569|
+735 62|Mosty,Stanislavice,Mistřovice,Koňákov|49.751|18.592|
+735 64|Dolní Suchá,Prostřední suchá|49.810|18.440|
+735 71|Dětmarovice,Koukolná|49.894|18.461|
+735 72|Petrovice u Karviné,Závada,Prstná,Dolní Marklovice|49.896|18.548|
+735 81|Bohumín-Starý Bohumín,Šunychl,Bohumín-Nový Bohumín,Nový Bohumín,Bohumín-Šunychl,Starý Bohumín|49.917|18.336|
+735 83|Bohumín 6|49.915|18.347|
+736 01|Životice,Havířov (Město),Podlesí,Šumbark,Dolní Datyně,Bludovice|49.770|18.476|
+737 01|Dolní Žukov,Horní Žukov,Český Těšín|49.720|18.591|
+738 01|Místek,Lískovec,Frýdek,Staré Město|49.667|18.333|
+739 01|Kunčičky u Bašky,Hodoňovice,Baška|49.646|18.363|
+739 04|Morávka,Krásná,Raškovice,Pražmo|49.596|18.525|
+739 08|Skalice|49.653|18.405|
+739 11|Janovice,Frýdlant nad Ostravicí,Pržno,Malenovice,Lubno,Pstruží,Nová Ves|49.621|18.406|
+739 12|Čeladná|49.549|18.338|
+739 13|Kunčice pod Ondřejníkem|49.551|18.261|
+739 14|Ostravice|49.535|18.392|
+739 15|Bílá,Staré Hamry|49.442|18.453|
+739 21|Paskov,Oprechtice|49.732|18.290|
+739 23|Stará Ves nad Ondřejnicí,Košatka|49.595|18.497|
+739 24|Krmelín|49.729|18.235|
+739 25|Sviadnov,Žabeň|49.689|18.328|
+739 32|Horní Datyně,Vratimov,Řepiště|49.595|18.497|
+739 34|Václavovice,Šenov|49.742|18.387|
+739 36|Bruzovice,Kaňovice,Sedliště|49.717|18.410|
+739 37|Žermanice,Horní Bludovice,Prostřední Bludovice|49.739|18.443|
+739 38|Dolní Domaslavice,Soběšovice|49.710|18.477|
+739 39|Lučina|49.721|18.448|
+739 41|Palkovice,Myslík|49.635|18.315|
+739 42|Zelinkovice,Lysůvky,Chlebovice|49.663|18.292|
+739 43|Staříč|49.686|18.273|
+739 44|Brušperk|49.700|18.222|
+739 45|Fryčovice,Ptáčník|49.667|18.223|
+739 46|Rychaltice,Hukvaldy,Dolní Sklenov,Horní Sklenov|49.640|18.217|
+739 47|Kozlovice,Lhotka,Měrkovice|49.590|18.257|
+739 49|Metylovice|49.607|18.339|
+739 51|Nižní Lhoty,Dobrá,Horní Domaslavice,Pazderna,Dobratice,Vyšní Lhoty,Vojkovice,Nošovice|49.646|18.437|
+739 53|Dolní Tošanovice,Komorní Lhotka,Třanovice,Horní Tošanovice,Hnojník|49.684|18.488|
+739 55|Smilovice,Řeka,Guty|49.661|18.572|
+739 59|Střítež,Vělopolí|49.679|18.569|
+739 61|Ropice,Nebory,Konská,Tyra,Horní Líštná,Kojkovice,Osůvky,Dolní Líštná,Kanada,Třinec (Staré Město)|49.705|18.613|
+739 81|Milíkov,Košařiska|49.586|18.719|
+739 84|Písek,Bukovec|49.559|18.802|
+739 91|Bocanovice,Dolní Lomná,Horní Lomná,Písečná,Jablunkov|49.569|18.738|
+739 92|Návsí|49.587|18.759|
+739 94|Vendryně,Karpentná|49.667|18.713|
+739 95|Nýdek,Bystřice|49.656|18.757|
+739 97|Hrádek|49.617|18.737|
+739 98|Hrčava,Mosty u Jablunkova|49.520|18.832|
+741 01|Nový Jičín,Žilina,Dub,Polouvsí,Heřmanice,Palačov,Bernartice nad Odrou,Janovice,Jičina,Starojická Lhota|49.594|18.010|
+742 01|Suchdol nad Odrou,Kletné|49.657|17.927|
+742 13|Butovice,Hukovice,Studénka,Nová Horka|49.717|18.033|
+742 21|Vlčovice,Lubina,Závišice,Mniší,Kopřivnice|49.592|18.192|
+742 31|Vlčnov,Starý Jičín|49.579|17.955|
+742 33|Jeseník nad Odrou|49.612|17.905|
+742 35|Emauzy,Kamenka,Heřmanice u Oder,Mankovice,Veselí,Pohoř,Vítovka,Heltínov,Hynčice,Klokočůvek|49.636|17.833|
+742 36|Loučky,Jakubčovice nad Odrou|49.680|17.810|
+742 37|Spálov|49.704|17.722|
+742 42|Šenov u Nového Jičína|49.613|17.995|
+742 43|Pustějov|49.700|18.004|
+742 45|Kostelec,Stachovice,Vrchy,Jílovec,Vlkovice,Dolejší Kunčice,Děrné,Kujavy,Lukavec,Pohořílky|49.724|17.933|
+742 47|Hladké Životice|49.683|17.957|
+742 51|Mošnov|49.689|18.133|
+742 53|Kunín|49.634|17.990|
+742 54|Bartošovice|49.669|18.055|
+742 55|Albrechtičky|49.702|18.096|
+742 56|Sedlnice|49.658|18.087|
+742 57|Libhošť|49.624|18.074|
+742 58|Trnávka,Skotnice,Prchalov,Kateřinice,Hájov,Příbor|49.685|18.178|
+742 60|Petřvald 1-Petřvald,Petřvald 2-Petřvaldík,Petřvaldík-Petřvald 2|49.585|18.100|
+742 65|Rybí|49.601|18.076|
+742 66|Štramberk|49.592|18.117|
+742 67|Ženklava|49.564|18.107|
+742 71|Hodslavice|49.539|18.024|
+742 72|Životice u Nového Jičína,Mořkov|49.560|18.045|
+742 73|Veřovice|49.539|18.114|
+742 74|Tichá|49.570|18.221|
+742 75|Lichnov|49.564|18.169|
+742 81|Bravantice|49.757|18.083|
+742 82|Jistebník|49.754|18.131|
+742 83|Olbramice,Zbyslavice,Hýlov,Václavovice,Josefovice,Klimkovice,Janovice|49.651|18.003|
+742 85|Vřesina|49.651|18.003|
+742 91|Velké Albrechtice|49.750|18.044|
+742 92|Lubojaty|49.781|18.050|
+742 93|Slatina|49.791|17.980|
+743 01|Ohrada,Bílovec,Lhotka,Karlovice,Stará Ves,Výškovice,Nový Svět,Bravinné,Tísek,Bítov|49.786|17.956|
+744 01|Bordovice,Trojanovice,Frenštát pod Radhoštěm|49.547|18.153|
+746 01|Opava-Předměstí,Milostovice,Opava-Město,Zlatníky,Nový Dvůr,Jamnice,Vlaštovičky|49.893|17.887|
+747 05|Malé Hoštice,Kateřinky|49.940|17.945|
+747 06|Chvalíkovice,Kylešovice,Podvihov,Komárovské Chaloupky,Nové Sedlice|49.886|17.911|
+747 07|Jaktař|49.950|17.868|
+747 11|Kozmice|49.913|18.156|
+747 14|Ludgeřovice,Markvartovice|49.890|18.240|
+747 15|Šilheřovice|49.926|18.270|
+747 16|Hať|49.946|18.239|
+747 17|Darkovice|49.936|18.222|
+747 18|Píšť|49.979|18.194|
+747 19|Bohuslavice|49.942|18.129|
+747 20|Vřesina|49.946|18.190|
+747 21|Dvořisko,Kouty,Kravaře|49.925|18.008|
+747 22|Dolní Benešov,Zábřeh|49.921|18.108|
+747 23|Bělá,Závada,Borová,Bolatice|49.972|18.145|
+747 24|Strahovice,Chuchelná|50.002|18.087|
+747 25|Sudice,Třebom,Rohov|50.032|18.068|
+747 27|Kobeřice|49.986|18.052|
+747 28|Štěpánkovice,Bílá Bříza,Pusté Jakartice,Vrbka,Svoboda,Služovice|49.957|18.037|
+747 31|Velké Hoštice,Chlebičov|49.936|17.974|
+747 33|Oldřišov|49.991|17.961|
+747 35|Hněvošice|50.003|18.008|
+747 41|Hradec nad Moravicí,Jakubčovice,Žimrovice,Domoradovice,Branka u Opavy,Bohučovice,Benkovice,Hrabství,Kajlovec|49.870|17.878|
+747 43|Větřkovice|49.781|17.820|
+747 44|Březová|49.792|17.866|
+747 45|Skřipov|49.819|17.910|
+747 47|Klokočov|49.748|17.741|
+747 51|Stěbořice|49.937|17.805|
+747 52|Bratříkovice,Hlavnice|49.933|17.688|
+747 53|Jakartovice|49.915|17.684|
+747 54|Mladecko|49.898|17.708|
+747 55|Hertice,Bohdanovice,Hořejší Kunčice,Litultovice,Jezdkovice,Deštné,Lhotka u Litultovic|49.907|17.801|
+747 56|Dolní Životice|49.897|17.780|
+747 57|Slavkov|49.922|17.836|
+747 61|Vršovice,Raduň|49.885|17.935|
+747 62|Mokré Lazce|49.905|18.029|
+747 63|Hrabyně|49.883|18.055|
+747 64|Budišovice,Josefovice,Těškovice,Velká Polom,Čavisov,Horní Lhota|49.861|18.040|
+747 66|Dolní Lhota|49.893|17.887|
+747 67|Hrabyně|49.883|18.055|
+747 68|Kyjovice|49.832|18.042|
+747 69|Pustá Polom,Hlubočec|49.849|17.998|
+747 70|Komárov|49.917|17.967|
+747 71|Brumovice|50.015|17.750|
+747 73|Vávrovice|49.977|17.861|
+747 74|Skrochovice,Neplachovice,Holasovice,Pustý Mlýn,Pocheň,Kamenec,Loděnice,Kolná,Zadky,Úblo|50.016|17.779|
+747 75|Malé Heraltice,Tábor,Košetice,Sádek,Velké Heraltice|49.982|17.687|
+747 81|Otice|49.917|17.870|
+747 82|Štáblovice|49.880|17.819|
+747 84|Mikolajice,Moravice,Radkov,Filipovice,Melč,Lipina,Uhlířov|49.877|17.793|
+747 86|Kružberk|49.832|17.683|
+747 87|Svatoňovice,Podlesí,Staré Oldřůvky,Guntramovice,Budišov nad Budišovkou|49.794|17.667|
+747 91|Štítina|49.915|18.012|
+747 92|Jilešovice,Háj ve Slezsku,Smolkov,Chabičov,Lhota,Dobroslavice|49.896|18.141|
+747 94|Děhylov|49.869|18.163|
+747 95|Suché Lazce|49.903|17.987|
+748 01|Darkovičky,Bobrovníky,Hlučín|49.921|18.202|
+749 01|Gručovice,Leskovec,Lesní Albrechtice,Staré Těchanovice,Jančí,Lhotka,Vítkov,Podhradí,Nové Těchanovice,Čermná ve Slezsku|49.776|17.875|
+750 02|Újezdec-Přerov VI,Lověšice-Přerov III,Bochoř,Přerov V - Dluhonice,Žeravice-Přerov XII,Přerov VI - Újezdec,Přerov VIII - Henčlov,Přerov XII - Žeravice,Kozlovice-Přerov IV,Přerov IV - Kozlovice|49.402|17.477|
+750 03|Přerov 3|49.402|17.477|
+751 01|Oplocany,Tovačov II - Annín,Lobodice,Annín-Tovačov II,Chrbov,Tovačov I - Město,Cvrčov|49.410|17.260|
+751 02|Troubky|49.432|17.349|
+751 03|Majetín,Citov,Luková,Čelechovice,Brodek u Přerova,Císařov,Nelešovice|49.483|17.329|
+751 04|Rokytnice|49.466|17.391|
+751 05|Kokory|49.495|17.375|
+751 11|Radslavice,Hradčany,Pavlovice u Přerova,Oldřichov,Sušice,Šišma|49.478|17.517|
+751 14|Radkovy,Turovice,Lipová,Radkova Lhota,Dřevohostice,Křtomil,Nahošovice|49.436|17.615|
+751 15|Domaželice,Prusy,Čechy,Líšná|49.428|17.546|
+751 16|Želatovice,Podolí,Tučín|49.444|17.506|
+751 17|Horní Moštěnice|49.412|17.459|
+751 18|Říkovice|49.382|17.451|
+751 19|Věžky,Vlkoš,Kanovsko|49.405|17.423|
+751 21|Sobíšky,Buk,Radvanice,Grymov,Prosenice|49.504|17.451|
+751 22|Osek nad Bečvou|49.511|17.528|
+751 23|Dolní Újezd|49.546|17.535|
+751 24|Lýsky-Přerov IX,Přerov VII - Čekyně,Popovice-Přerov X,Přerov II - Předmostí,Přerov IX - Lýsky,Vinary-Přerov XI,Předmostí-Přerov II,Čekyně-Přerov VII,Lhotka,Přerov X - Popovice|49.500|17.410|
+751 25|Výkleky,Lazníčky,Tupec,Lazníky,Skoky,Veselíčko,Svrčov,Staměřice|49.555|17.476|
+751 27|Penčice-Přerov XIII,Přerov XIII - Penčice,Zábeštní Lhota|49.512|17.431|
+751 31|Slavkov,Bohuslávky,Hlinsko,Kladníky,Trnávka-Lipník nad Bečvou VII,Lipník nad Bečvou VII - Trnávka,Lipník nad Bečvou VI - Loučka,Lipník nad Bečvou III - Nové Dvory,Lipník nad Bečvou I - Město,Lipník nad Bečvou V - Podhoří|49.570|17.567|
+751 44|Polkovice|49.392|17.259|
+752 01|Křenovice,Uhřičice,Kojetín III - Kovalovice,Popůvky-Kojetín II,Kojetín II - Popůvky,Kojetín I - Město,Stříbrnice,Kovalovice-Kojetín III,Měrovice nad Hanou|49.330|17.273|
+753 01|Hranice III - Velká,Olšovec,Velká-Hranice III,Hranice I - Město,Lhotka-Hranice II,Hranice II - Lhotka,Teplice nad Bečvou,Zámrsky,Boňkov,Radíkov|49.578|17.728|
+753 52|Skalička|49.515|17.796|
+753 53|Rouské,Býškovice,Všechovice,Provodovice,Horní Těšice,Horní Újezd,Malhotice,Dolní Těšice|49.472|17.779|
+753 54|Bezuchov,Soběchleby,Žákovice,Oprostovice,Rakov,Horní Nětčice,Dolní Nětčice,Hranice VI - Valšovice,Radotín,Valšovice-Hranice VI|49.463|17.609|
+753 55|Paršovice|49.501|17.709|
+753 56|Opatovice|49.499|17.739|
+753 61|Drahotuše-Hranice IV,Uhřínov-Hranice IX,Hranice VIII - Středolesí,Slavíč-Hranice VII,Rybáře-Hranice V,Hranice IX - Uhřínov,Hranice V - Rybáře,Klokočí,Hranice VII - Slavíč,Milenov|49.561|17.675|
+753 62|Luboměř pod Strážnou,Potštát,Boškov,Kyžlířov,Kovářov,Lipná|49.658|17.467|
+753 63|Střítež nad Ludinou|49.609|17.739|
+753 64|Nejdek,Kunčice,Bělotín,Polom,Lučice|49.612|17.781|
+753 66|Špičky,Hranické Loučky,Vysoká,Poruba,Hustopeče nad Bečvou|49.548|17.808|
+753 67|Milotice nad Bečvou|49.536|17.840|
+753 68|Hluzov,Černotín|49.543|17.779|
+755 01|Horní Jasenka,Ústí,Janová,Lhota u Vsetína,Semetín,Rokytnice,Vsetín|49.324|17.986|
+756 01|Hovězí|49.304|18.061|
+756 02|Huslenky|49.325|18.187|
+756 03|Halenkov|49.317|18.148|
+756 04|Nový Hrozenkov|49.337|18.198|
+756 05|Karolinka|49.351|18.240|
+756 06|Malé Karlovice,Velké Karlovice|49.347|18.299|
+756 07|Zděchov|49.261|18.078|
+756 11|Lužná,Pozděchov,Prlov,Seninka,Leskovec,Valašská Polanka|49.240|18.020|
+756 12|Pulčín,Lačnov,Střelná,Študlov,Valašské Příkazy,Horní Lideč,Lidečko|49.220|18.079|
+756 14|Valašská Senice,Francova Lhota|49.225|18.117|
+756 21|Kateřinice,Ratiboř|49.382|17.886|
+756 22|Hošťálková|49.355|17.869|
+756 23|Jablůnka,Pržno|49.384|17.950|
+756 24|Oznice,Mikulůvka,Bystřička|49.432|17.917|
+756 25|Růžďka|49.394|17.996|
+756 27|Malá Bystřice,Valašská Bystřice|49.409|18.049|
+756 31|Liptál|49.291|17.922|
+756 41|Lešná,Perná,Příluky,Vysoká,Jasenice,Lhotka nad Bečvou|49.521|17.930|
+756 42|Lhota,Choryně|49.371|18.078|
+756 43|Lhota,Kelč,Němetice,Kladeruby,Babice,Komárovice|49.371|18.078|
+756 44|Police,Loučka,Lázy,Podolí,Kunovice|49.457|17.867|
+756 45|Branky|49.461|17.893|
+756 51|Zašová,Veselá|49.474|18.044|
+756 52|Střítež nad Bečvou|49.459|18.051|
+756 53|Vidče|49.441|18.095|
+756 54|Zubří|49.466|18.093|
+756 55|Dolní Bečva|49.455|18.194|
+756 56|Prostřední Bečva|49.436|18.252|
+756 57|Horní Bečva|49.432|18.289|
+756 61|Vigantice,Rožnov pod Radhoštěm|49.444|18.184|
+756 62|Solanec pod Soláněm,Hutisko,Hutisko-Solanec|49.423|18.222|
+756 63|Krhová|49.488|18.003|
+757 01|Mštěnovice,Poličná,Krásno nad Bečvou,Hrachovec,Bynina,Velká Lhota,Valašské Meziříčí,Podlesí,Malá Lhota,Jarcová|49.507|17.957|
+760 01|Kudlov,Zlín,Březnice,Jaroslavice,Prštné,Racková,Mladcová,Příluky,Zlínské Paseky|49.204|17.683|
+760 05|Zlín (Jižní Svahy)|49.224|17.667|
+763 01|Machová,Mysločovice,Hostišová,Sazovice|49.254|17.545|
+763 02|Louky,Lhotka,Chlum,Tečovice,Karlovice,Lhota,Malenovice|49.218|17.615|
+763 07|Hřivínův Újezd,Velký Ořechov,Dobrkovice,Kelníky|49.124|17.692|
+763 11|Želechovice nad Dřevnicí,Ostrata,Klečůvka,Lužkovice,Lípa,Hvozdná|49.217|17.745|
+763 12|Lutonina,Ublo,Lhotsko,Vizovice,Zádveřice-Raková,Zádveřice,Bratřejov,Chrastěšov,Jasenná,Raková|49.239|17.883|
+763 14|Štípa,Kostelec,Velíková|49.269|17.731|
+763 15|Slušovice,Veselá,Všemina,Dešná,Neubuz,Březová,Hrobice|49.248|17.802|
+763 16|Lukoveček,Vítová,Horní Ves,Dolní Ves,Fryšták|49.303|17.669|
+763 17|Lukov|49.290|17.730|
+763 18|Trnava,Podkopná Lhota|49.296|17.842|
+763 19|Kašava,Držková,Vlčková|49.295|17.786|
+763 21|Hrádek na Vlárské dráze,Divnice,Rudimov,Slavičín,Petrůvka,Šanov,Lipová,Bohuslavice nad Vláří,Kochavec,Nevšová|49.082|17.879|
+763 23|Horní Lhota,Dolní Lhota,Sehradice,Slopné|49.154|17.804|
+763 24|Vlachovice,Haluzice,Vrbětice|49.124|17.940|
+763 25|Újezd,Vysoké Pole,Drnovice,Loučka|49.168|17.906|
+763 26|Kladná,Pozlovice,Řetechov,Žilín,Podhradí,Luhačovice|49.088|17.789|
+763 31|Brumov-Bylnice,Bylnice,Brumov|49.092|18.022|
+763 32|Nedašov,Návojná,Nedašova Lhota|49.108|18.070|
+763 33|Jestřabí,Štítná nad Vláří,Popov|49.068|17.956|
+763 34|Svatý Štěpán,Sidonie|49.048|18.031|
+763 41|Pradlisko,Ludkovice,Kaňovice,Polichno,Biskupice|49.136|17.733|
+763 45|Provodov,Březůvky,Doubravy|49.160|17.737|
+763 51|Salaš,Šarovy,Bohuslavice u Zlína|49.175|17.623|
+763 61|Komárov,Napajedla,Žlutava,Pohořelice,Oldřichovice|49.151|17.569|
+763 62|Tlumačov|49.254|17.496|
+763 63|Halenkovice|49.171|17.472|
+763 64|Spytihněv|49.141|17.498|
+765 02|Otrokovice,Kvítkovice|49.209|17.539|
+766 01|Valašské Klobouky,Tichov,Lipina,Mirošov,Poteč,Smolina,Vlachova Lhota,Křekov|49.141|18.008|
+767 01|Lhotka,Šelešovice,Újezdsko,Bařice,Vážany,Lubná,Bílany,Velké Těšany,Těšnovice,Trávník|49.227|17.376|
+768 01|Jarohněvice|49.267|17.378|
+768 02|Lebedov,Milovice,Troubky-Zdislavice,Cetechovice,Nětčice,Soběsuky,Zdislavice,Cvrčovice,Těšánky,Zdounky|49.212|17.289|
+768 03|Roštín|49.189|17.286|
+768 04|Střílky|49.140|17.215|
+768 05|Chvalnov-Lísky,Zástřizly,Chvalnov,Koryčany,Lísky,Blišice,Lískovec,Jestřabice|49.133|17.189|
+768 11|Záříčí,Chropyně,Kyselovice,Plešovec|49.383|17.353|
+768 12|Popovice,Rataje,Sobělice|49.279|17.331|
+768 13|Honětice,Kunkovice,Strabenice,Litenčice,Hoštice,Nítkovice|49.204|17.253|
+768 21|Střížovice,Kvasice,Bělov,Sulimov,Karolín,Nová Dědina,Vrbka|49.257|17.450|
+768 23|Břest,Žalkovice|49.351|17.441|
+768 24|Záhlinice,Chrášťany,Hulín,Pravčice|49.290|17.487|
+768 31|Bojanovice,Zlobice|49.310|17.313|
+768 32|Zborovice|49.249|17.285|
+768 33|Slížany,Prasklice,Uhřice,Pornice,Dřínov,Počenice-Tetětice,Počenice,Tetětice,Morkovice-Slížany,Vlčí Doly|49.247|17.211|
+768 34|Pačlavice,Lhota|49.260|17.169|
+768 41|Hlinsko pod Hostýnem,Rusava|49.372|17.629|
+768 42|Prusinovice|49.379|17.587|
+768 43|Němčice,Pacetluky,Karlovice,Kostelec u Holešova,Roštění|49.365|17.498|
+768 52|Kurovice,Míškovice,Lechotice,Ludslavice|49.289|17.516|
+768 61|Libosváry,Brusné,Mrlínek,Bílavsko,Slavkov pod Hostýnem,Rychlov,Osíčko,Bystřice pod Hostýnem,Blazice,Vítonice|49.431|17.714|
+768 71|Podhradní Lhota,Rajnochovice,Komárno|49.421|17.795|
+768 72|Chvalčov|49.389|17.712|
+768 75|Loukov|49.422|17.721|
+769 01|Rymice,Holešov,Martinice,Bořenovice,Všetuly,Přílepy,Žeranovice,Horní Lapač,Količín,Třebětice|49.342|17.526|
+772 00|Olomouc,Daskabát,Lazce,Svatý Kopeček,Žerůvky,Pavlovičky,Černovír,Bystročice,Droždín,Krčmaň|49.596|17.252|
+779 00|Nové Sady,Hejčín,Nová Ulice,Řepčín,Povel|49.572|17.259|
+783 01|Slavonín,Nemilany|49.569|17.235|
+783 05|Horní Loděnice|49.771|17.377|
+783 06|Město Libavá,Hraničné Petrovice,Domašov nad Bystřicí,Heroltovice|49.722|17.520|
+783 13|Liboš,Štěpánov,Moravská Huzová,Březce|49.692|17.225|
+783 14|Štarnov,Bohuňovice,Lašťany-Bělkovice,Hlušovice|49.686|17.273|
+783 16|Tovéř,Bělkovice-Lašťany,Dolany,Jívová,Pohořany,Véska|49.640|17.319|
+783 21|Červená Lhota,Mladeč,Víska,Nasobůrky,Chudobín,Měník,Hrabí,Myslechovice,Sobáčov,Bílá Lhota|49.716|16.970|
+783 22|Vilémov,Cholina,Dubčany,Odrlice,Olbramice,Loučka,Bílsko|49.636|16.995|
+783 23|Cakov|49.627|17.024|
+783 24|Březina,Luká,Javoříčko,Střemeníčko,Slavětín,Měrotín,Savín,Veselíčko,Ješov,Hradečná|49.665|16.919|
+783 25|Kovářov,Bezděkov,Hvozdečko,Kadeřín,Jeřmaň,Obectov,Doly,Olešnice,Podolí,Svojanov|49.685|16.951|
+783 32|Náklo,Lhota nad Moravou,Mezice,Střeň|49.655|17.130|
+783 33|Příkazy,Hynkov|49.644|17.143|
+783 35|Chomoutov,Horka nad Moravou,Skrbeň|49.639|17.232|
+783 36|Křelov,Břuchotín,Křelov-Břuchotín|49.615|17.198|
+783 42|Slatinky,Slatinice,Třebčín,Lípy|49.555|17.097|
+783 44|Ludéřov,Kníničky,Náměšť na Hané,Drahanovice,Loučany,Lhota pod Kosířem,Střížov|49.579|17.050|
+783 45|Senice na Hané,Senička|49.624|17.086|
+783 46|Těšetice,Vojnice,Ústín,Luběnice,Rataje|49.593|17.126|
+783 47|Hněvotín|49.572|17.180|
+783 49|Lutín|49.559|17.136|
+783 53|Velká Bystřice|49.595|17.365|
+783 54|Svésedlice,Přáslavice|49.573|17.380|
+783 55|Kozlov,Velký Újezd|49.604|17.536|
+783 56|Kocourovec,Doloplazy|49.583|17.411|
+783 57|Hostkovice,Vacanovice,Suchonice,Zákřov,Lipňany,Přestavlky,Tršice|49.548|17.375|
+783 61|Hrubá Voda,Hlubočky|49.670|17.420|
+783 65|Posluchov,Mariánské Údolí,Mrsklesy|49.633|17.394|
+783 71|Holice|49.574|17.295|
+783 72|Velký Týnec,Vsisko,Čechovice|49.550|17.334|
+783 73|Grygov|49.538|17.309|
+783 75|Bolelouc,Tučapy,Nenakonice,Blatec,Rakodavy,Čertoryje,Tážaly,Dub nad Moravou,Charváty,Kožušany|49.497|17.269|
+783 83|Nová Hradečná,Dědinka,Lazce,Troubelice,Pískov,Lipinka|49.827|17.059|
+783 85|Šumvald,Břevenec|49.831|17.133|
+783 86|Dlouhá Loučka,Plinkout,Křivá,Karlov|49.680|17.283|
+783 91|Želechovice,Zadní Újezd,Benkov,Uničov,Králová,Brníčko,Nová Dědina,Renoty,Horní Sukolom,Dětřichov|49.754|17.144|
+783 96|Újezd,Rybníček,Haukovice|49.764|17.180|
+783 97|Pasecký Žleb,Paseka|49.796|17.223|
+784 01|Žerotín,Pňovice,Litovel,Strukov,Tři Dvory,Březové,Nové Zámky,Rozvadovice,Červenka,Unčovice|49.724|17.187|
+785 01|Těšíkov,Řídeč,Domašov u Šternberka,Lipina,Hnojice,Dalov,Šternberk,Krakořice,Babice,Mladějovice|49.738|17.348|
+787 01|Bratrušov,Šumperk,Osikov,Rejchartice|50.009|16.950|
+788 01|Třemešek,Bedřichov,Oskava,Mostkov|49.919|17.121|
+788 03|Nový Malín,Plechy,Mladoňov|49.943|17.032|
+788 04|Horní Olešná,Loučky,Dolní Olešná,Hrabišín|49.911|17.021|
+788 05|Libina,Dolní Libina|49.858|17.107|
+788 11|Rejhotice,Přemyslov,Kociánov,Kouty nad Desnou,Filipová,Loučná nad Desnou|50.088|17.092|
+788 13|Vikýřovice|49.978|17.012|
+788 14|Rapotín,Terezín,Petrov nad Desnou|50.011|17.031|
+788 15|Žárová,Hraběšice,Bukovice,Ludvíkov,Vernířovice,Maršíkov,Velké Losiny|50.057|17.009|
+788 16|Rudoltice,Klepáčov,Sobotín|49.983|17.100|
+788 20|Králec,Dolní Studénky|49.940|16.985|
+788 21|Sudkov,Kolšov|49.919|16.945|
+788 23|Habartice,Pusté Žibřidovice,Jindřichov,Nové Losiny|50.110|16.952|
+788 25|Vikantice,Branná,Šléglov,Alojzov,Petříkov,Ostružná,Ramzová|50.169|17.020|
+788 32|Vysoké Žibřidovice,Chrastice,Nová Seninka,Kunčice,Stříbrnice,Staré Město|50.121|16.925|
+788 33|Vysoký Potok,Zlatý Potok,Křivá Voda,Hynčice nad Moravou,Vlaské,Vysoká,Vojtíškov,Kopřivná,Sklené,Potůčník|50.077|16.840|
+789 01|Krchleby,Chromeč,Javoří,Horní Studénky,Pivonín,Jestřebí,Slavoňov,Václavov,Hynčina,Pobučí|49.821|16.834|
+789 61|Bludov|49.941|16.928|
+789 62|Klášterec,Bušín,Olšany,Bohutín|49.954|16.866|
+789 63|Ruda nad Moravou,Hrabenov,Hostice,Štědrákova Lhota,Bartoňov,Radomilov|49.981|16.878|
+789 64|Komňátka,Raškov,Bohdíkov|50.012|16.891|
+789 69|Postřelmov|49.908|16.912|
+789 71|Leština|49.869|16.927|
+789 72|Bohuslavice,Dubicko|49.826|16.941|
+789 73|Bezděkov u Úsova,Police,Úsov,Stavenice,Klopina,Veleboř,Třeština|49.835|16.997|
+789 74|Janoslavice,Rohle,Nedvězí,Kamenná,Obědné|49.849|16.994|
+789 75|Strupšín,Brníčko|49.889|16.996|
+789 82|Mitrovice,Doubravice,Moravičany|49.741|16.981|
+789 83|Loštice,Palonín,Žádlovice|49.745|16.929|
+789 85|Veselí,Radnice,Podolí,Paseky,Křemačov,Újezd,Květín,Líšnice,Libivá,Řepová|49.730|16.847|
+789 91|Písařov,Bukovice,Březná,Heroltice,Jakubovice,Štíty,Janoušov|50.005|16.802|
+790 01|Jeseník,Domašov,Adolfovice,Filipovice,Dětřichov,Bukovice,Bělá|50.229|17.205|
+790 03|Jeseník-Lázně|50.242|17.188|
+790 51|Supíkovice|50.298|17.255|
+790 52|Velké Kunětice|50.322|17.264|
+790 53|Stará Červená Voda,Nová Červená Voda|50.329|17.201|
+790 54|Černá Voda|50.308|17.147|
+790 55|Vidnava|50.372|17.186|
+790 57|Horní Heřmanice,Bernartice,Buková|50.278|17.148|
+790 58|Velká Kraš|50.363|17.146|
+790 61|Bobrovník,Lipová-lázně|50.221|17.172|
+790 63|Horní Lipová|50.225|17.092|
+790 64|Vápenná,Polka|50.283|17.098|
+790 65|Vojtovice,Bergov,Dolní Les,Tomíkovice,Žulová,Kobylá nad Vidnavkou,Skorošice,Petrovice,Vlčice|50.323|17.035|
+790 69|Městys Bílá Voda,Bílá Voda,Ves Bílá Voda,Kamenička|50.442|16.916|
+790 70|Hraničky,Travná,Bílý Potok,Javorník,Červený Důl,Horní Fořt,Uhelná,Dolní Fořt,Nové Vilémovice,Horní Hoštice|50.317|16.975|
+790 81|Česká Ves|50.257|17.228|
+790 82|Chebzí,Studený Zejf,Písečná|50.248|17.266|
+790 84|Hradec-Nová Ves,Kolnovice,Mikulovice,Široký Brod|50.297|17.310|
+792 01|Mezina,Skrbovice,Široká Niva,Karlovec,Slezský Kočov,Oborná,Razová,Nové Heřminovy,Moravský Kočov,Moravskoslezský Kočov|49.959|17.477|
+793 02|Tylov,Lomnice|49.894|17.427|
+793 03|Dětřichov nad Bystřicí|49.834|17.402|
+793 05|Moravský Beroun,Trhavice,Krahulčí,Norberčany,Stará Libavá,Čabová,Sedm Dvorů,Nové Valteřice,Ondrášov,Nová Véska|50.042|17.460|
+793 12|Svobodné Heřmanice,Horní Životice,Horní Benešov,Sosnová,Staré Heřminovy,Luhy|49.946|17.674|
+793 15|Lichnov|50.008|17.626|
+793 16|Loučky,Čaková,Zátor|50.045|17.591|
+793 23|Karlovice|50.106|17.446|
+793 24|Karlova Studánka|50.073|17.307|
+793 26|Ludvíkov,Vidly,Zadní Ves,Bílý Potok,Mnichov,Železná,Vrbno pod Pradědem|50.105|17.342|
+793 31|Dětřichovice,Stará Voda,Andělská Hora,Pustá Rudná,Světlá,Stará Rudná,Podlesí,Suchá Rudná,Světlá Hora,Nová Rudná|50.054|17.441|
+793 36|Karlov pod Pradědem,Malá Morávka|50.019|17.287|
+793 42|Janovice|49.949|17.249|
+793 44|Dobřečov,Stříbrné Hory,Skály,Tvrdkov,Ruda,Mirotínek,Rešov,Horní Město|49.918|17.178|
+793 51|Mutkov,Arnoltice,Jiříkov,Stránské,Sovinec,Těchanov,Křížov,Veveří,Břidličná,Kněžpole|49.922|17.373|
+793 56|Ryžoviště|49.876|17.358|
+793 68|Rejchartice,Dvorce,Májůvka,Bílčice,Leskovec nad Moravicí,Slezská Harta,Křišťanovice|49.811|17.523|
+793 71|Holčovice,Dlouhá Ves,Hejnov,Komora,Jelení,Spálené|50.149|17.482|
+793 74|Heřmanovice|50.193|17.398|
+793 76|Dolní Údolí,Ondřejovice,Horní Údolí,Salisov,Zlaté Hory,Rožmitál,Rejvíz|50.240|17.346|
+793 82|Rudíkovy,Třemešná,Damašek|50.187|17.580|
+793 83|Jindřichov,Arnultovice|50.252|17.519|
+793 84|Petrovice,Janov|50.239|17.448|
+793 91|Úvalno|50.047|17.745|
+793 93|Brantice|50.063|17.629|
+793 95|Město Albrechtice,Dlouhá Voda,Žáry,Hynčice,Opavice,Linhartovy,Burkvíz,Valštejn,Piskořov,Česká Ves|50.163|17.575|
+793 97|Víno,Koberno,Matějovice,Slezské Rudoltice,Rusín,Hrozová,Amalín,Ostrá Hora|50.191|17.654|
+793 99|Slezské Pavlovice,Liptaň,Pitárné,Bartultovice,Horní Povelice,Dívčí Hrad,Osoblaha,Bohušov,Hlinka,Vysoká|50.312|17.703|
+794 01|Vraclávek,Staré Purkartice,Krnov,Radim,Dubnice,Hošťálkovy,Býkov,Krásné Loučky,Pod Cvilínem,Láryšov|50.126|17.565|
+795 01|Ondřejov,Rýmařov,Nová Ves,Harrachov,Dolní Moravice,Horní Moravice,Edrovice,Stará Ves,Žďárský Potok,Malá Štáhle|49.918|17.287|
+796 01|Krasice,Žešov,Prostějov|49.455|17.112|
+796 03|Prostějov|49.472|17.112|
+796 04|Čechovice,Prostějov,Domamyslice|49.468|17.084|
+796 07|Držovice|49.491|17.134|
+798 02|Mostkovice|49.472|17.052|
+798 03|Žárovice,Stínava,Krumsín,Soběsuky,Okluky,Hamry,Prostějovičky,Ohrozim,Vícov,Plumlov|49.462|16.985|
+798 04|Seloutky,Vincencov,Kobylničky,Určice,Křenůvky,Dětkovice,Alojzov|49.441|17.063|
+798 05|Myslejovice|49.406|17.028|
+798 06|Otaslavice|49.388|17.071|
+798 07|Sněhotice,Dobrochov,Želeč,Brodek u Prostějova,Hradčany,Ondratice,Kobeřice|49.367|17.067|
+798 08|Kelčice,Vranovice|49.400|17.117|
+798 09|Vřesovice,Výšovice|49.402|17.139|
+798 11|Čechůvky,Vrahovice|49.473|17.162|
+798 12|Hablov,Kraličky,Hrdibořice,Štětovice,Dubany,Kralice na Hané,Biskupice|49.530|17.180|
+798 13|Vrbátky|49.508|17.200|
+798 14|Olšany u Prostějova|49.536|17.165|
+798 16|Čelechovice na Hané,Studenec|49.516|17.094|
+798 17|Smržice|49.506|17.107|
+798 21|Otonovice,Bedihošť,Klopotovice,Hrubčice,Čehovice|49.438|17.186|
+798 23|Obědkovice,Tvorovice,Klenovice na Hané,Ivaň,Čelčice|49.394|17.226|
+798 24|Skalka,Pivín|49.403|17.170|
+798 25|Dobromilice|49.358|17.142|
+798 26|Poličky,Nezamyslice,Hradčany-Kobeřice,Doloplazy,Těšice,Víceměřice,Dřevnovice|49.354|17.165|
+798 27|Němčice nad Hanou,Unčice,Dlouhá Ves,Vitčice,Hruška,Vrchoslavice,Srbce|49.342|17.206|
+798 28|Mořice|49.331|17.197|
+798 29|Koválovice u Tištína,Tištín,Osíčany,Koválovice-Osíčany|49.286|17.169|
+798 30|Pavlovice u Kojetína|49.302|17.212|
+798 41|Hluchov,Lutotín,Služín,Kaple,Bílovice,Stařechovice,Kostelec na Hané|49.541|16.997|
+798 42|Lešany|49.500|17.024|
+798 43|Růžov,Ptení,Zdětín,Ptenský Dvorek|49.550|16.950|
+798 44|Maleny,Stražisko|49.551|16.918|
+798 45|Labutice,Lhota u Konice,Hrochov,Lipová,Seč,Suchdol,Jednov|49.547|16.862|
+798 46|Brodek u Konice|49.549|16.833|
+798 47|Horní Štěpánov,Pohora,Nové Sady|49.549|16.791|
+798 48|Protivanov,Buková|49.483|16.836|
+798 49|Malé Hradisko|49.493|16.877|
+798 51|Přemyslovice|49.556|16.956|
+798 52|Runářov,Chobyně,Křemenec,Ponikev,Ochoz,Skřípov,Ladín,Čunín,Nová Dědina,Březsko|49.573|16.877|
+798 53|Dzbel,Jesenec|49.613|16.851|
+798 54|Kladky|49.650|16.836|
+798 55|Vojtěchov,Ludmírov,Milkov,Polomí,Ospělov,Hačky,Otročkov,Hvozd,Dětkovice|49.652|16.907|
+798 56|Bohuslavice|49.621|16.957|
+798 57|Laškov,Dvorek,Kandia,Rakůvka,Pěnčín,Krakovec,Raková u Konice|49.584|17.002|
+798 58|Čechy pod Kosířem|49.551|17.038|
+798 61|Repechy,Bousín,Baldovec,Niva,Drahany,Otinoves|49.467|16.875|
+798 62|Rozstání|49.398|16.840|
