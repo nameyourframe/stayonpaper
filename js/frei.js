@@ -3,14 +3,17 @@
 (function (W) {
   'use strict';
   const MERK = 'koberfrei', hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''), vonHex = t => Uint8Array.from(t.match(/../g) || [], x => parseInt(x, 16));
-  let bits = null;
+  // Aus dem Schlüsselwert entsteht je Seite ein eigener Schlüssel. Nach einem Kauf kommt nur der Schlüssel dieser einen Seite von der Kasse.
+  let schluessel = null; const hmac = async (k, t) => new Uint8Array(await crypto.subtle.sign('HMAC', await crypto.subtle.importKey('raw', k, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']), new TextEncoder().encode(t))), jeSeite = async (b, id) => { schluessel = await hmac(await hmac(b.slice(0, 32), 'kasse'), 'seite:' + id); };
   const passt = async (b, q) => hex(await crypto.subtle.digest('SHA-256', b.slice(32))) === q.h;
   const F = W.FREI = {
     an: false,
-    async pruefe(code, q) { const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(String(code).trim().toLowerCase().normalize('NFC')), 'PBKDF2', false, ['deriveBits']), b = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-512', salt: vonHex(q.s), iterations: q.n }, k, 512)); if (!await passt(b, q)) return false; bits = b; F.an = true; try { sessionStorage.setItem(MERK, hex(b)); } catch (e) { /* ohne Merken */ } return true; },
+    async pruefe(code, q) { const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(String(code).trim().toLowerCase().normalize('NFC')), 'PBKDF2', false, ['deriveBits']), b = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-512', salt: vonHex(q.s), iterations: q.n }, k, 512)); if (!await passt(b, q)) return false; await jeSeite(b, q.id); F.an = true; try { sessionStorage.setItem(MERK, hex(b)); } catch (e) { /* ohne Merken */ } return true; },
     // Im selben Tab schon eingelöst? Gilt für alle Seiten unter dieser Adresse
-    async erinnere(q) { let t = ''; try { t = sessionStorage.getItem(MERK) || ''; } catch (e) { return false; } if (!/^[0-9a-f]{128}$/.test(t)) return false; const b = vonHex(t); if (!await passt(b, q)) return false; bits = b; F.an = true; return true; },
-    async lade(adresse) { const r = await fetch(adresse); if (!r.ok) throw Error('laden'); const d = new Uint8Array(await r.arrayBuffer()), k = await crypto.subtle.importKey('raw', bits.slice(0, 32), 'AES-GCM', false, ['decrypt']); return new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: d.slice(0, 12) }, k, d.slice(12))); },
+    async erinnere(q) { let t = ''; try { t = sessionStorage.getItem(MERK) || ''; } catch (e) { return false; } if (!/^[0-9a-f]{128}$/.test(t)) return false; const b = vonHex(t); if (!await passt(b, q)) return false; await jeSeite(b, q.id); F.an = true; return true; },
+    // Gekauft: Schlüssel der Kasse übernehmen
+    async setze(h) { if (!/^[0-9a-f]{64}$/.test(h)) throw Error('Schlüssel'); schluessel = vonHex(h); F.an = true; },
+    async lade(adresse) { const r = await fetch(adresse); if (!r.ok) throw Error('laden'); const d = new Uint8Array(await r.arrayBuffer()), k = await crypto.subtle.importKey('raw', schluessel, 'AES-GCM', false, ['decrypt']); return new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: d.slice(0, 12) }, k, d.slice(12))); },
     async daten(adresse) { return JSON.parse(new TextDecoder().decode(await F.lade(adresse))); },
     sichere(blob, name) { const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); },
     // ZIP ohne Verdichtung: [[Name, Blob], …]
