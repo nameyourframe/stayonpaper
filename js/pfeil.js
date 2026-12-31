@@ -34,7 +34,7 @@
   function schildecken(dreh) { var c = Math.cos(dreh), s = Math.sin(dreh), X = SPITZE[0] + .13, Y = SPITZE[1] - .07; return [[-SW * .22, 0], [SW * .78, 0], [SW * .78, SH], [-SW * .22, SH]].map(function (p) { return [X + p[0] * c - p[1] * s, Y + p[0] * s + p[1] * c]; }); }
   function umriss(x, L, klein, dreh) { vieleck(x, schildecken(dreh)); KOERPER.forEach(function (q) { vieleck(x, stueck(L, q, 'auf').P); }); for (var i = 0; i < 4; i++) vieleck(x, blatt(L, i, 'auf', klein)); }
   function schild(x, dreh, q) {
-    if (q <= 0) return; var WORT = { de: 'ENTWURF', en: 'DRAFT', es: 'BORRADOR', fr: 'ÉBAUCHE' }[document.documentElement.lang], X = SPITZE[0] + .13, Y = SPITZE[1] - .07; x.save(); x.globalAlpha *= Math.min(1, q * 1.6); x.translate(X, Y); x.rotate(dreh); x.scale(.6 + .4 * q, .6 + .4 * q);
+    if (q <= 0) return; var WORT = { de: 'ENTWURF', en: 'DRAFT', es: 'BORRADOR', fr: 'ÉBAUCHE', nl: 'CONCEPT', pt: 'RASCUNHO' }[document.documentElement.lang], X = SPITZE[0] + .13, Y = SPITZE[1] - .07; x.save(); x.globalAlpha *= Math.min(1, q * 1.6); x.translate(X, Y); x.rotate(dreh); x.scale(.6 + .4 * q, .6 + .4 * q);
     x.save(); x.shadowColor = 'rgba(20,18,26,.45)'; x.shadowBlur = 9; x.shadowOffsetY = 4; x.fillStyle = '#1b1a1f'; x.fillRect(-SW * .22, 0, SW, SH); x.restore(); x.strokeStyle = '#ffcf1a'; x.lineWidth = .02; x.strokeRect(-SW * .22 + .025, .025, SW - .05, SH - .05);
     x.scale(.01, .01); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = '#ffcf1a'; x.font = "400 19px Dela,'Arial Black',sans-serif"; x.fillText(WORT, SW * 28, SH * 53, SW * 86); x.restore();
   }

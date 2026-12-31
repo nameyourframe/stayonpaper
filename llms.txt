@@ -43,7 +43,7 @@ It stays in your browser. The code is computed on your device and is not sent an
 Yes. “Save details” stores your texts as a file on your device. Next time you load it and change only what is new.
 
 ### In how many languages can I get the book?
-In up to three languages. You can choose from English, German, Spanish and French. You get a complete book for each language. Headings, notes and the emergency page are translated. Your own texts you write in each language.
+In up to three languages. You can choose from English, German, Spanish, French, Dutch and Portuguese. You get a complete book for each language. Headings, notes and the emergency page are translated. Your own texts you write in each language.
 
 ### Can I add my logo or my own photos?
 Yes. A logo or photo goes on the cover. Up to twelve more photos fit on their own pages or next to a topic, such as a picture of the key box on the arrival page. The pictures stay on your device. Only use pictures you have the rights to.
@@ -59,3 +59,5 @@ One rental. For each further place you design a separate book with its own Wi-Fi
 - Deutsch: https://nameyourframe.github.io/stayonpaper/de.html
 - Español: https://nameyourframe.github.io/stayonpaper/es.html
 - Français: https://nameyourframe.github.io/stayonpaper/fr.html
+- Nederlands: https://nameyourframe.github.io/stayonpaper/nl.html
+- Português: https://nameyourframe.github.io/stayonpaper/pt.html
