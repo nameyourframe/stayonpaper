@@ -1,19 +1,19 @@
-Landschaftsfotos der Urlaubsregionen, Quelle: Wikimedia Commons, geprüft am 30.12.2026
+Landschaftsfotos der Urlaubsregionen, Quelle: Wikimedia Commons, geprüft am 31.12.2026
 Region | Titel | Urheber | Lizenz | Fundstelle
 
 aachen | Aachen Germany Imperial-Cathedral-01 | CEphoto, Uwe Aranas | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg
 ahrtal | Burg Are qtl1 | Quartl | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Burg_Are_qtl1.jpg
-allgaeu | Schloss Neuschwanstein (45 mm) | AuHaidhausen | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_%2845_mm%29.jpg
+allgaeu | Füssen - Hopfen a S v NW, Hopfensee, Ammergebirge | Flodur63 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:F%C3%BCssen_-_Hopfen_a_S_v_NW%2C_Hopfensee%2C_Ammergebirge.jpg
 altesland | Bürgerei 8, Jork, Landkreis Stade | Pauli-Pirat | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:B%C3%BCrgerei_8%2C_Jork%2C_Landkreis_Stade.jpg
 altmark | Stendal Marienkirche 2011-09-17 | Schiwago | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Stendal_Marienkirche_2011-09-17.jpg
 altmuehltal | Holzbrücke Essing P1230044 | Fischer.H | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Holzbr%C3%BCcke_Essing_P1230044.jpg
 ammerland | Bad Zwischenahn - Querensteder Mühle mit Hotel & Restaurant (2024) | JoachimKohler-HB | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Bad_Zwischenahn_-_Querensteder_M%C3%BChle_mit_Hotel_%26_Restaurant_%282024%29.jpg
-anhalt | Wörlitzer Park, Hohe Brücke (September 2023) | Romzig | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:W%C3%B6rlitzer_Park%2C_Hohe_Br%C3%BCcke_%28September_2023%29.jpg
-barnim | Khorin Monastery, Germany, 20230813 1201 7925 | Jakub Hałun | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Khorin_Monastery%2C_Germany%2C_20230813_1201_7925.jpg
+anhalt | Aken-Dessau,Elbe,Radweg | M_H.DE | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Aken-Dessau%2CElbe%2CRadweg.jpg
+barnim | Werbellinsee 007 | M.Minderhoud | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Werbellinsee_007.jpg
 bayerischerwald | Arber-Plateau | Rosa-Maria Rinkl | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Arber-Plateau.jpg
 bayerjura | Kloster Weltenburg Luftbild | SimonWaldherr | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kloster_Weltenburg_Luftbild.jpg
 bayschwaben | Aerial image of the Harburg Castle (view from the southeast) | Carsten Steger | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Harburg_Castle_%28view_from_the_southeast%29.jpg
-bentheim | Bad Bentheim, Burg Bentheim -- 2014 -- 9547 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Bad_Bentheim%2C_Burg_Bentheim_--_2014_--_9547.jpg
+bentheim | Mündung der Lee in die Vechte bei Berge Hoogstede 01 | Crademaker | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:M%C3%BCndung_der_Lee_in_die_Vechte_bei_Berge_Hoogstede_01.jpg
 berchtesgaden | Koenigssee - Hirschau Peninsula 03 | Martin Falbisoner | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Koenigssee_-_Hirschau_Peninsula_03.jpg
 bergischesland | Altenberger Dom, Chor-9130 | Raimond Spekking | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Altenberger_Dom%2C_Chor-9130.jpg
 bergstrasse | Melibokus von Schloss Auerbach | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Melibokus_von_Schloss_Auerbach.jpg
@@ -33,18 +33,17 @@ dahmeseen | Teupitzer See | Wusel007 | CC BY-SA 3.0 creativecommons.org/licenses
 darss | Hohes Ufer, Ahrenshoop (20260111-P1074783) | Matti Blume | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0/deed.en | https://commons.wikimedia.org/wiki/File:Hohes_Ufer%2C_Ahrenshoop_%2820260111-P1074783%29.jpg
 dithmarschen | Heide Marktplatz mit Kandelaber | RaumplanungTV | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Heide_Marktplatz_mit_Kandelaber.jpg
 dresden | 33065-Dresden-2005-Brühlsche Terrasse, Vollbild QF-Brück & Sohn Kunstverlag | Brück & Sohn | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:33065-Dresden-2005-Br%C3%BChlsche_Terrasse%2C_Vollbild_QF-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg
-duesseldorf | Düsseldorf, der Rheinturm, die Hafenbrücke, die Rheinkniebrücke en der Neue Zollhof IMG 8800 2019-03-22 15.54 | Michielverbeek | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf%2C_der_Rheinturm%2C_die_Hafenbr%C3%BCcke%2C_die_Rheinkniebr%C3%BCcke_en_der_Neue_Zollhof_IMG_8800_2019-03-22_15.54.jpg
+duesseldorf | Düsseldorf, Rheinkniebrücke -- 2015 -- 8165 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf%2C_Rheinkniebr%C3%BCcke_--_2015_--_8165.jpg
 eichsfeld | Heiligenstadt Luftbild-20230928-RM-171935 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Heiligenstadt_Luftbild-20230928-RM-171935.jpg
 eifel | Monschau, Rur -- 2021 -- 184134 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Monschau%2C_Rur_--_2021_--_184134.jpg
-elbeelster | L00 970 Förderbrücke F60 | Falk2 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:L00_970_F%C3%B6rderbr%C3%BCcke_F60.jpg
-elbland | Schloss Moritzburg September 2014 | Felix König | CC BY 3.0 creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Schloss_Moritzburg_September_2014.jpg
-emsland | SchlossClemenswerthPavillon | Allie_Caulfield | CC BY 2.0 creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:SchlossClemenswerthPavillon.jpg
+elbeelster | Hauptschradengraben 1 | S. John, Elsterwerda | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Hauptschradengraben_1.jpg
+elbland | 20090923300DR Niederlommatzsch - Fähre - Diesbar-Seußlitz | Jörg Blobelt | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:20090923300DR_Niederlommatzsch_-_F%C3%A4hre_-_Diesbar-Seu%C3%9Flitz.jpg
 erfurt | Dom und Severikirche in Erfurt | Oliver Kurmis | CC BY 2.0 creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Dom_und_Severikirche_in_Erfurt.JPG
 erzgebirge | Seiffen Kirche und Friedhof | Harke | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Seiffen_Kirche_und_Friedhof.jpg
 fehmarn | Fehmarnsundbrücke 059a | S.Möller | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Fehmarnsundbr%C3%BCcke_059a.jpg
 fichtelgebirge | Blick von der Kalten Staude östlich von Birnstengel zum Ochsenkopf | Stephan van Helden | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Blick_von_der_Kalten_Staude_%C3%B6stlich_von_Birnstengel_zum_Ochsenkopf.jpg
-flaeming | 20030711240DR Raben (Fläming) Burg Rabenstein | Jörg Blobelt | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:20030711240DR_Raben_%28Fl%C3%A4ming%29_Burg_Rabenstein.jpg
-flensburg | Schloss Gluecksburg msu 2018 -7111 | Matthias Süßen | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Schloss_Gluecksburg_msu_2018_-7111.jpg
+flaeming | Foggy sunrise in High Fläming Nature Park2 | Karl-Sebastian Schulte | CC BY 2.0 creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Foggy_sunrise_in_High_Fl%C3%A4ming_Nature_Park2.jpg
+flensburg | LSG 59-SL-13 Flensburger Förde - Ohrfeldhaff (33) | Lotte76 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:LSG_59-SL-13_Flensburger_F%C3%B6rde_-_Ohrfeldhaff_%2833%29.jpg
 fraenkschweiz | Tuechersfeld sk | Simon Koopmann | CC BY-SA 3.0 de creativecommons.org/licenses/by-sa/3.0/de | https://commons.wikimedia.org/wiki/File:Tuechersfeld_sk.jpg
 fraenkseen | MS Brombachsee | NobbiUSA, Germany | CC BY-SA 2.0 creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:MS_Brombachsee.jpg
 frankenalb | Burg Veldenstein 001 | Wolkenkratzer | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Burg_Veldenstein_001.jpg
@@ -55,7 +54,7 @@ halle | Burg Giebichenstein (Oktober 2026) 3 | Romzig | CC0 creativecommons.org/
 hallertau | Humulus Lupulus Hopfendolde-mit-hopfengarten | LuckyStarr | CC BY 2.5 creativecommons.org/licenses/by/2.5 | https://commons.wikimedia.org/wiki/File:Humulus_Lupulus_Hopfendolde-mit-hopfengarten.jpg
 hamburg | Hamburg, Speicherstadt, Wasserschloss -- 2016 -- 3265-71 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_3265-71.jpg
 hannover | 20230321 Neues Rathaus Hannover 03 | Flocci Nivis | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:20230321_Neues_Rathaus_Hannover_03.jpg
-harz | Dampfzug am Brocken in Winterlandschaft (2) | Markus Trienke | CC BY-SA 2.0 creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:Dampfzug_am_Brocken_in_Winterlandschaft_%282%29.jpg
+harz | NP Harz - Blick vom Brocken nach Norden (7) | Ragnar1904 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:NP_Harz_-_Blick_vom_Brocken_nach_Norden_%287%29.jpg
 hassberge | Haßberge fields PB060078 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Ha%C3%9Fberge_fields_PB060078.jpg
 havelland | Ribbeck Schloss lub 2026-03-01 img15 | Lukas Beck | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Ribbeck_Schloss_lub_2026-03-01_img15.jpg
 hegau | Hohentwiel | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Hohentwiel.jpg
@@ -72,10 +71,10 @@ kielerbucht | 0139 Thor Heyerdal in Kiel V-P | Virtual-Pano | CC BY-SA 4.0 creat
 koeln | Kennedy-Ufer - Köln (valo139) | Valo139 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kennedy-Ufer_-_K%C3%B6ln_%28valo139%29.jpg
 kraichgau | Brackenheim - Stockheim, Haberschlacht - Weinberge im Oktober von Osten (1) | Roman Eisele | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Brackenheim_-_Stockheim%2C_Haberschlacht_-_Weinberge_im_Oktober_von_Osten_%281%29.jpg
 kurpfalz | Heidelberg Altstadt Schloss Luftbild | Schlurcher | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Heidelberg_Altstadt_Schloss_Luftbild.JPG
-kyffhaeuser | Kyffhäuserdenkmal 20210914 HOF05972 RAW-Export 20220415002107corr Kopie | PantheraLeo1359531 | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4userdenkmal_20210914_HOF05972_RAW-Export_20220415002107corr_Kopie.jpg
+kyffhaeuser | Kelbra-Staudamm | ProfessorX | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Kelbra-Staudamm.jpg
 lahntal | Cathedral Limburg - Limburger Dom - October 26th 2013 - 06 | Norbert Nagel | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Cathedral_Limburg_-_Limburger_Dom_-_October_26th_2013_-_06.jpg
 lauenburg | Ratzeburg Domsee Herrenhaus Dom 2010-01-25 006 | Niteshift | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Ratzeburg_Domsee_Herrenhaus_Dom_2010-01-25_006.jpg
-lausitz | Branitzer Park Landpyramide–01 2023-09-04 | Eandré | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Branitzer_Park_Landpyramide%E2%80%9301_2023-09-04.jpg
+lausitz | Ausblick aussichtsturm senftenberger see | LeonRascal | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Ausblick_aussichtsturm_senftenberger_see.JPG
 leipzig | Old city hall of Leipzig (17) | Krzysztof Golik | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Old_city_hall_of_Leipzig_%2817%29.jpg
 luebeckerbucht | Holstentor in Lübeck 2015 | Christian Wolf (www.c-w-design.de) | CC BY-SA 3.0 de creativecommons.org/licenses/by-sa/3.0/de | https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_2015.jpg
 lueneburgerheide | Wilseder Berg 006 | Willow | CC BY 2.5 creativecommons.org/licenses/by/2.5 | https://commons.wikimedia.org/wiki/File:Wilseder_Berg_006.jpg
@@ -88,28 +87,28 @@ mittelholstein | Hochbrucke, Rendsburg (P1100486) | Matti Blume | CC BY-SA 4.0 c
 mittelrhein | Burg-Katz-JR-G6-4716-2010-06-05 | Johannes Robalotoff | CC BY-SA 3.0 de creativecommons.org/licenses/by-sa/3.0/de | https://commons.wikimedia.org/wiki/File:Burg-Katz-JR-G6-4716-2010-06-05.jpg
 mittelschwarzwald | Schiltach Marktplatz (2) | Harke | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Schiltach_Marktplatz_%282%29.jpg
 mittelweser | Nienburg Weser Rathaus alt | PaulT (Gunther Tschuch) | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Nienburg_Weser_Rathaus_alt.jpg
-mosel | Cochem, Reichsburg -- 2018 -- 0099 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Cochem%2C_Reichsburg_--_2018_--_0099.jpg
+mosel | Moselschleife Bremm, Rheinland-Pfalz, Germany (21476475103) | Kiefer. from Frankfurt, Germany | CC BY 2.0 creativecommons.org/licenses/by/2.0 | https://commons.wikimedia.org/wiki/File:Moselschleife_Bremm%2C_Rheinland-Pfalz%2C_Germany_%2821476475103%29.jpg
 muenchen | Frauenkirche and Neues Rathaus Munich March 2013 | Martin Falbisoner | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Frauenkirche_and_Neues_Rathaus_Munich_March_2013.JPG
-muensterland | Nordkirchen, Schloss Nordkirchen -- 2015 -- 7797 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Nordkirchen%2C_Schloss_Nordkirchen_--_2015_--_7797.jpg
-muensterlandnord | Münchhausenscheune im Museumsdorf Cloppenburg (2023) | JoachimKohler-HB | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:M%C3%BCnchhausenscheune_im_Museumsdorf_Cloppenburg_%282023%29.jpg
+muensterland | Nottuln, Baumberge, Bäume -- 2022 -- 4551-5 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Nottuln%2C_Baumberge%2C_B%C3%A4ume_--_2022_--_4551-5.jpg
+muensterlandnord | Thülsfelder Talsperre Normalfüllung | Corradox | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Th%C3%BClsfelder_Talsperre_Normalf%C3%BCllung.JPG
 muldental | Grimma Mulde | Joeb07 | CC BY 3.0 creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Grimma_Mulde.jpg
 naheland | Rotenfels und Ebernburg | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Rotenfels_und_Ebernburg.jpg
 neuseenland | Zöbigker Hafen, Cospudener See, Markkleeberg, 1709102012, ako | Ansgar Koreng | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Z%C3%B6bigker_Hafen%2C_Cospudener_See%2C_Markkleeberg%2C_1709102012%2C_ako.jpg
-niederrhein | Xanten, Archäologischer Park, Hafentempel, 2018-08 CN-04 | Steffen Schmitz (Carschten) | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Xanten%2C_Arch%C3%A4ologischer_Park%2C_Hafentempel%2C_2018-08_CN-04.jpg
+niederrhein | NSG Rheinaue Bislich-Vahnum, Wesel-Bislich, Rheinkilometer 824, 2013 | Dorit Mundt | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:NSG_Rheinaue_Bislich-Vahnum%2C_Wesel-Bislich%2C_Rheinkilometer_824%2C_2013.jpg
 nordfriesinseln | Amrum - Weg durch die Dünen zum Strand bei Nebel | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Amrum_-_Weg_durch_die_D%C3%BCnen_zum_Strand_bei_Nebel.jpg
 nordfriesland | Leuchtturm in Westerheversand | Marco Leiter | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Leuchtturm_in_Westerheversand.jpg
-nordhessen | Herkules Oktogon West | Rabax63 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Herkules_Oktogon_West.jpg
+nordhessen | 20041022 huehnerfelderg naturpark muenden | Michael Paetzold | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:20041022_huehnerfelderg_naturpark_muenden.jpg
 nordschwarzwald | Calw-Hirsau Marienkapelle3 | MSeses | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Calw-Hirsau_Marienkapelle3.jpg
-nuernberg | Nürnberg Sinwellturm Aussicht Ost 01 | Uoaei1 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Sinwellturm_Aussicht_Ost_01.jpg
+nuernberg | Pegnitz in der westlichen Altstadt von Nürnberg 032 | DALIBRI | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Pegnitz_in_der_westlichen_Altstadt_von_N%C3%BCrnberg_032.jpg
 oberlausitz | Bautzen Altstadt 61 | Jan-Herm Janßen | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Bautzen_Altstadt_61.jpg
 obermain | Vierzehnheiligen Basilika Luftbild-20220304-RM-115017 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Vierzehnheiligen_Basilika_Luftbild-20220304-RM-115017.jpg
 oberpfaelzerwald | Burgruine Flossenbürg, Ansicht von Süden | Sven-121 | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Burgruine_Flossenb%C3%BCrg%2C_Ansicht_von_S%C3%BCden.jpg
 oberschwaben | Biberach Marktplatz 02 | Helmlechner | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Biberach_Marktplatz_02.jpg
 odenwald | Torhaus Mainbrücke Miltenberg 2012 | Felix König | CC BY 3.0 creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Torhaus_Mainbr%C3%BCcke_Miltenberg_2012.JPG
-oderland | Neuhardenberg - 2015-07-03 - Schloss Neuhardenberg (32) | Tsungam | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Neuhardenberg_-_2015-07-03_-_Schloss_Neuhardenberg_%2832%29.jpg
+oderland | Oderbruch bei Lindendorf | Gemiwala | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Oderbruch_bei_Lindendorf.jpg
 oderspree | Neuzelle Klosterteich | PetrusSilesius | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Neuzelle_Klosterteich.jpg
 oldenburgerland | Oldenburg (Oldenburg) - Schloss | Franzfoto | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Oldenburg_%28Oldenburg%29_-_Schloss.JPG
-ortenau | 2014.08.09.-10-Durbach--Weingut Schloss Staufenberg | Andreas Eichler | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:2014.08.09.-10-Durbach--Weingut_Schloss_Staufenberg.jpg
+ortenau | Durbach-Hespengrund-Reben-02-2025-gje | Gerd Eichmann | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Durbach-Hespengrund-Reben-02-2025-gje.jpg
 osnabrueck | Bad Iburg - Schloss -BT- 01 | Basotxerri | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Bad_Iburg_-_Schloss_-BT-_01.jpg
 ostfriesinseln | Juist, Strandkörbe -- 2005 -- 1454 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Juist%2C_Strandk%C3%B6rbe_--_2005_--_1454.jpg
 ostfriesland | Krummhörn, Greetsiel, Windmühlen -- 2025 -- 9832 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Krummh%C3%B6rn%2C_Greetsiel%2C_Windm%C3%BChlen_--_2025_--_9832.jpg
@@ -117,33 +116,33 @@ passau | Passau, Dreiflüsseeck von Oberhaus 2 | Aisano | CC BY-SA 3.0 creativec
 pfaelzerbergland | Meisenheim Untertorbrücke | TeKaBe | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Meisenheim_Untertorbr%C3%BCcke.jpg
 pfaelzerwald | Reichsburg Trifels 02 | Llez | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Reichsburg_Trifels_02.jpg
 pfaffenwinkel | Wieskirche 04 | Llez | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Wieskirche_04.jpg
-potsdam | Schloss Sanssouci November 2013 | Arild Vågen | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_November_2013.jpg
-prignitz | Burg Lenzen | Anaconda74 | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Burg_Lenzen.JPG
-rheingau | Schloss Johannisberg, South view 20220806 2 | DXR | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Schloss_Johannisberg%2C_South_view_20220806_2.jpg
+potsdam | Templiner See Potsdam during sunrise Photowalk WikiCon 2025-10-04 32 | Leonhard Lenz | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Templiner_See_Potsdam_during_sunrise_Photowalk_WikiCon_2025-10-04_32.jpg
+prignitz | Elberadweg (Labská cyklostezka), Cumlosen, spolek obcí Amt Lenzen-Elbtalaue, Zemský okres Prignitz, Braniborsko, Německo 2026 01 | Fry72 (Karel Frydrýšek) | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Elberadweg_%28Labsk%C3%A1_cyklostezka%29%2C_Cumlosen%2C_spolek_obc%C3%AD_Amt_Lenzen-Elbtalaue%2C_Zemsk%C3%BD_okres_Prignitz%2C_Braniborsko%2C_N%C4%9Bmecko_2026_01.jpg
+rheingau | Weinberge am Rhein bei Rüdesheim UNESO Welterbe Mitelrheintal | Kurt Möbus | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Weinberge_am_Rhein_bei_R%C3%BCdesheim_UNESO_Welterbe_Mitelrheintal.jpg
 rheinhessen | Saulheim, Weinberge | Dguendel | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Saulheim%2C_Weinberge.jpg
 rhoen | Milseburg und Stellberg | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Milseburg_und_Stellberg.jpg
 rottal | Altötting Kapellplatz 38 | Rudolph Buch | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Alt%C3%B6tting_Kapellplatz_38.JPG
 ruegen | Kreidefelsen Rügen in spring | NilsMargott | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kreidefelsen_R%C3%BCgen_in_spring.jpg
-ruhrgebiet | Essen (DE), Zeche Zollverein, Schacht XII -- 2022 -- 0026 | Anil Öztas | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Essen_%28DE%29%2C_Zeche_Zollverein%2C_Schacht_XII_--_2022_--_0026.jpg
-ruppin | 20030701260DR Rheinsberg (Mark) Schloß Theater | Jörg Blobelt | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:20030701260DR_Rheinsberg_%28Mark%29_Schlo%C3%9F_Theater.jpg
-saaleland | Dornburg an der Saale, Renaissance-Schloss | MichaelWE | CC BY-SA 3.0 de creativecommons.org/licenses/by-sa/3.0/de | https://commons.wikimedia.org/wiki/File:Dornburg_an_der_Saale%2C_Renaissance-Schloss.JPG
-saaleunstrut | Schloss Neuenburg (August 2024) | Romzig | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Schloss_Neuenburg_%28August_2024%29.jpg
+ruhrgebiet | NRW, Essen - Baldeneysee 01 | Островский Александр, Киев | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:NRW%2C_Essen_-_Baldeneysee_01.jpg
+ruppin | OPR Wustrau Ruppiner See | A.Savin | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:OPR_Wustrau_Ruppiner_See.jpg
+saaleland | Göschwitz-Saaletal-0640 | Mars 2002 | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:G%C3%B6schwitz-Saaletal-0640.jpg
+saaleunstrut | Weinberge Freyburg | Michael Sander | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Weinberge_Freyburg.JPG
 saarbruecken | 20201019 Alte Brücke Saarbrücken | Flocci Nivis | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:20201019_Alte_Br%C3%BCcke_Saarbr%C3%BCcken.jpg
 saarschleife | Mettlach - Saarschleife an der Cloef | Franzfoto | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Mettlach_-_Saarschleife_an_der_Cloef.jpg
 saechsschweiz | Rathen and Lilienstein in Saxony | Pudelek | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Rathen_and_Lilienstein_in_Saxony.jpg
 sauerland | Dünnekenberg | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:D%C3%BCnnekenberg.jpg
 schlei | Arnis, Fähranleger -- 2023 -- 1089 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Arnis%2C_F%C3%A4hranleger_--_2023_--_1089.jpg
-schwaebischealb | Burg Hohenzollern ak | A. Kniesel | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Burg_Hohenzollern_ak.jpg
+schwaebischealb | Natur direkt an der Lauter im Biosphärengebiet Schwäbische Alb, Lautertal bei Gomadingen | OlgaStein | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Natur_direkt_an_der_Lauter_im_Biosph%C3%A4rengebiet_Schw%C3%A4bische_Alb%2C_Lautertal_bei_Gomadingen.jpg
 schwaebischerwald | Spiegelberg - Jux - Juxkopfturm von Westen mit Schnee | Roman Eisele | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Spiegelberg_-_Jux_-_Juxkopfturm_von_Westen_mit_Schnee.jpg
 schwerin | 2018 - Schweriner Schloss - 1 | Moahim | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:2018_-_Schweriner_Schloss_-_1.jpg
 seenplatte | Waren (Müritz) (September 2024) 1 | Romzig | CC0 creativecommons.org/publicdomain/zero/1.0/deed.en | https://commons.wikimedia.org/wiki/File:Waren_%28M%C3%BCritz%29_%28September_2024%29_1.jpg
 siebengebirge | 20130816 Drachenfels | Dmitry Tonkonog and Ksenia Fedosova | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:20130816_Drachenfels.jpg
 siegerland | Freudenberg, Alter Flecken (10847805096) | Heribert Pohl | CC BY-SA 2.0 creativecommons.org/licenses/by-sa/2.0 | https://commons.wikimedia.org/wiki/File:Freudenberg%2C_Alter_Flecken_%2810847805096%29.jpg
 solling | Hann Muenden Downtown | Michael Paetzold | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Hann_Muenden_Downtown.jpg
-spessart | Wasserschloss Mespelbrunn, 6 | Rainer Lippert | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Wasserschloss_Mespelbrunn%2C_6.jpg
+spessart | Kahlgrund1 | Freak-Line-Community | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Kahlgrund1.JPG
 spreewald | Kahn boats in Lübbenau canal | TricksterWildcat | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kahn_boats_in_L%C3%BCbbenau_canal.jpg
-steigerwald | Pommersfelden Schloss Weissenstein-20210801-RM-170531 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Pommersfelden_Schloss_Weissenstein-20210801-RM-170531.jpg
-steinhude | Steinhuder Meer, Skulptur Tanz der Winde (2) | Hydro | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Steinhuder_Meer%2C_Skulptur_Tanz_der_Winde_%282%29.jpg
+steigerwald | Steigerwald Landschaft-20160703-RM-163005 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Steigerwald_Landschaft-20160703-RM-163005.jpg
+steinhude | Steinhuder Meer, Steg alternative Perspektive | Kevin Kepa | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Steinhuder_Meer%2C_Steg_alternative_Perspektive.jpg
 stuttgart | Schlossplatzspringbrunnen Schlossplatz Stuttgart 2015 01 | Julian Herzog | CC BY 4.0 creativecommons.org/licenses/by/4.0 | https://commons.wikimedia.org/wiki/File:Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_01.jpg
 stwendel | Bostalsee Bootsverleih | Xocolatl | gemeinfrei (Public Domain) | https://commons.wikimedia.org/wiki/File:Bostalsee_Bootsverleih.jpg
 suedschwarzwald | Schluchsee Aug 2010 a | Cayambe | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Schluchsee_Aug_2010_a.jpg
@@ -155,17 +154,17 @@ teutoburgerwald | Externsteine pano | Daniel Schwen | CC BY-SA 2.5 creativecommo
 thueringersee | Linkenmühle Mühlenfähre 8132360 | Reinhold Möller | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Linkenm%C3%BChle_M%C3%BChlenf%C3%A4hre_8132360.jpg
 thueringerwald | Großer Hermannsberg | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Hermannsberg.jpg
 toelzerland | Kloster Benediktbeuern 04 | H.Helmlechner | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kloster_Benediktbeuern_04.jpg
-uckermark | Schloss Boitzenburg (2016) | PommesundCurry | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Schloss_Boitzenburg_%282016%29.jpg
+uckermark | Mühlgraben am Möllensee bei Strehlow - Haasefotografie.de3 | Dirk Haase/Haasefotografie.de | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:M%C3%BChlgraben_am_M%C3%B6llensee_bei_Strehlow_-_Haasefotografie.de3.jpg
 usedom | Seebrücke Ahlbeck - panoramio | Löwe 48 | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Seebr%C3%BCcke_Ahlbeck_-_panoramio.jpg
 vogelsberg | Schotten15-007 | Bytfisch | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Schotten15-007.jpg
 vogtland | Göltzschtalbrücke von der Mühle aus 0654 | Ermell | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:G%C3%B6ltzschtalbr%C3%BCcke_von_der_M%C3%BChle_aus_0654.jpg
-vorpommern | L06 302 Stralsund Hafen, »Gorch Fock« | Falk2 | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:L06_302_Stralsund_Hafen%2C_%C2%BBGorch_Fock%C2%AB.jpg
+vorpommern | Germany Görmin Trissow Peene Wasserwanderrastplatz 2019 | Sven Segler | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Germany_G%C3%B6rmin_Trissow_Peene_Wasserwanderrastplatz_2019.jpg
 vulkaneifel | Weinfelder Maar oder auch Weinfelder Maar - panoramio | Edgar El | CC BY 3.0 creativecommons.org/licenses/by/3.0 | https://commons.wikimedia.org/wiki/File:Weinfelder_Maar_oder_auch_Weinfelder_Maar_-_panoramio.jpg
 waldeck | Kanzelblick auf Waldeck | Jörg Braukmann | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Kanzelblick_auf_Waldeck.jpg
-wartburg | Outside view of Wartburg Castle (4) | Krzysztof Golik | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Outside_view_of_Wartburg_Castle_%284%29.jpg
+wartburg | Drachenschlucht Weg Durch Die Schlucht 2 | Artem Dontsov | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Drachenschlucht_Weg_Durch_Die_Schlucht_2.JPG
 weimarerland | Marktplatz in Weimar 04 | Krzysztof Golik | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Marktplatz_in_Weimar_04.jpg
 weinfranken | Würzburg, Festung Marienberg -- 2018 -- 0219 | Dietmar Rabich | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg%2C_Festung_Marienberg_--_2018_--_0219.jpg
-weinstrasse | 2025-09-19 D500-0686 Achim-Lammerts Hambacher-Schloss-NO | Achim Lammerts (Syntaxys) | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:2025-09-19_D500-0686_Achim-Lammerts_Hambacher-Schloss-NO.jpg
+weinstrasse | 2013-07-19 DSC0832 Achim Lammerts Göcklingen | Achim Lammerts (Syntaxys) | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:2013-07-19_DSC0832_Achim_Lammerts_G%C3%B6cklingen.jpg
 wendland | Hitzacker- Altstadt und Elbaue vom Weinberg | Franzfoto | CC BY-SA 3.0 creativecommons.org/licenses/by-sa/3.0 | https://commons.wikimedia.org/wiki/File:Hitzacker-_Altstadt_und_Elbaue_vom_Weinberg.jpg
 werratal | Bad Sooden-Allendorf, Riverside, July 2019 | Mathieu Chollet | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Bad_Sooden-Allendorf%2C_Riverside%2C_July_2019.jpg
 weserbergland | Ascent, way to the ruin Bramburg, valley of the river Weser near Hemeln | Nemracc | CC BY-SA 4.0 creativecommons.org/licenses/by-sa/4.0 | https://commons.wikimedia.org/wiki/File:Ascent%2C_way_to_the_ruin_Bramburg%2C_valley_of_the_river_Weser_near_Hemeln.jpg
