@@ -25,7 +25,7 @@ It follows the design of Westerwald Touristik-Service and uses the data of the W
 For restaurants, sights and more: from OpenStreetMap, a free map whose data may also be used commercially. For the Westerwald region the details come from the Westerwald app, and charging stations from the register of the German Bundesnetzagentur. Restaurants only appear with a complete address and phone number. All sources and licences are printed in the book.
 
 ### Which pages are in the book?
-Cover, welcome, Wi-Fi, arrival and departure, house rules, appliances, waste, emergency, tips, nearby places, photos and a guest book page. You choose the ones you need.
+Cover, welcome, Wi-Fi, arrival and departure, house rules, appliances, waste, emergency, tips, sights, food, hikes, cycling tours and more from the area, photos and a guest book page. You choose the ones you need.
 
 ### Are the details about nearby places correct?
 Volunteers enter them, so entries may be missing or out of date. Check phone numbers and addresses before you print.

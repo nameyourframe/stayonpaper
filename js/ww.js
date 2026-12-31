@@ -22,7 +22,7 @@
 
   // Innenseite: hellgrüner Seitenstreifen, Kopfzeile rechts, Überschrift in Versalien
   const rahmen = (a, w1, b, h, nr) => `<rect width="9" height="${z(h)}" fill="${HELL}"/>` + txt(4.5, 15, String(nr), 3.4, { sch: SCH, fett: 1, f: '#fff' }) + `<path d="M1.5 17.4H9" stroke="#fff" stroke-width=".3"/>` + txt(b - 18, 14.2, w1.mappe.toLocaleUpperCase(a.sprache), 2.8, { sch: SCH, a: 'end', f: GRAU }) + `<path d="M${z(b - 16.6)} 13.2H${z(b)}M${z(b - 16.6)} ${z(h - 10)}H${z(b)}" stroke="${DUNKEL}" stroke-width=".3"/>` + txt(b - 18, h - 9, (a.name || '').slice(0, 70).toLocaleUpperCase(a.sprache), 2.8, { sch: SCH, a: 'end', f: GRAU });
-  const kopf = (a, titel, x, B) => { const t = titel.toLocaleUpperCase(a.sprache); return [txt(x, 31, t, passend(t, B, 7.4, 1), { sch: SCH, fett: 1, a: 'start', f: DUNKEL, ls: '.01em' }), 44]; };
+  const kopf = (a, titel, x, B) => { const t = titel.toLocaleUpperCase(a.sprache); return [txt(x, 31, t, passend(t, B, 8.6, 1), { sch: SCH, fett: 1, a: 'start', f: DUNKEL, ls: '.01em' }), 44]; };
 
   // Notfallseite: gleiche Angaben wie in der Westerwald-App
   const NOT = [['leben', '112'], ['rettung', '112'], ['polizei', '110'], ['apotheke', '0800 0022833', 'aponet.de'], ['arzt', '116 117'], ['praxis', '116117.de'], ['gift', '06131 19240', 'Giftinformationszentrum Mainz'], ['zahn', '116117.de', 'zahn2'], ['seele', '0800 111 0 111', '0800 111 0 222']];

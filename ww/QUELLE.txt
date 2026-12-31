@@ -11,3 +11,7 @@ ziele.json
 wege.json
  tanken, bus: (c) OpenStreetMap-Mitwirkende, https://www.openstreetmap.org/copyright. Diese Teile sind eine abgeleitete Datenbank und stehen unter der Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
  laden: Ladesäulenregister, Bundesnetzagentur.de, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, Stand 01.09.2026. Geändert: je Standort zusammengefasst.
+
+touren.json
+ wandern, rad: DataHub Rheinland-Pfalz (Rheinland-Pfalz Tourismus GmbH, https://data.rlp-tourismus.de), Westerwald Touristik-Service und Partner, Stand 30.12.2026.
+   Nur Tatsachen: Name, Länge, Dauer, Höhenmeter, Rundweg, Startpunkt, Fundstelle im Tourenplaner Rheinland-Pfalz. Keine Beschreibungen, Bilder oder Wegverläufe.
