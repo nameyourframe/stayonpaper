@@ -41,7 +41,7 @@
   const frei = async () => { knoepfe.forEach(b => { b.textContent = T.a.holen; }); gs.hidden = true; hol.hidden = false; gst.textContent = T.a.gut_ok; if (FAM.beiFrei) await FAM.beiFrei(); $('.famform').dispatchEvent(new Event('change')); };
   knoepfe.forEach(b => { b.onclick = () => $('#bestellen').showModal(); });
   gs.addEventListener('submit', async e => { e.preventDefault(); const k = $('button', gs); k.disabled = true; gst.textContent = T.a.gut_prueft; let ok = false; try { ok = await FREI.pruefe(gs.elements.gutschein.value, T.frei); } catch (x) { ok = false; } k.disabled = false; if (ok) await frei(); else gst.textContent = T.a.gut_nein; });
-  hol.onclick = async () => { hol.disabled = true; try { await (FAM.hole || FAM.datei)(); gst.textContent = T.a.pdffertig; } catch (x) { gst.textContent = T.a.pdffehler; } hol.disabled = false; };
+  hol.onclick = async () => { hol.disabled = true; try { await (FAM.hole || FAM.datei)(); gst.textContent = T.a.pdffertig; } catch (x) { gst.textContent = (x && x.hinweis) || T.a.pdffehler; } hol.disabled = false; };
   FAM.bereit = FREI.erinnere(T.frei).catch(() => false);
   // ---------- Handy: Angaben und Vorschau im Wechsel
   const st = $('.famstudio'), teil = t => { st.dataset.teil = t; document.querySelectorAll('[data-teilknopf]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.teilknopf === t); }); scrollTo(0, 0); if (FAM.pass) FAM.pass(); };

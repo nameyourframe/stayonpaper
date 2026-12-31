@@ -4,7 +4,7 @@ ziele.json
  essen, ausflug, termine: DataHub Rheinland-Pfalz (Rheinland-Pfalz Tourismus GmbH, https://data.rlp-tourismus.de), Westerwald Touristik-Service und Partner.
    Ausflugsziele nur aus Einträgen mit offener Lizenz, jeweils in der letzten Spalte vermerkt:
    CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
-   Geändert: auf Name, Art, Anschrift, Kontakt und Lage gekürzt, Schreibweisen vereinheitlicht.
+   Geändert: auf Name, Art, Anschrift, Telefon, Internetseite und Lage gekürzt, Schreibweisen vereinheitlicht.
  natur: Veranstaltungen „Westerwälder NaturErlebnisse 2027“ der Westerwald-App.
  schatz: Wäller Schätze der Westerwald-App, https://wirtschaftsfoerderung-ak.de/wwapp/
 
