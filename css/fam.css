@@ -147,3 +147,7 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 .pakete[hidden],.paketregel[hidden]{display:none}
 .knopf.rand.weiss{background:#fff}.preiskopf[hidden]{display:none}.paketknoepfe .linkknopf{justify-self:start}
 .paketregel{margin-bottom:14px!important}
+@media(max-width:350px){.sprache{gap:0}.sprache img{width:18px;height:12px}.sprache a{padding:7px 3px}.kopf .marke{font-size:12.4px}.kopf{gap:6px}}
+@media(min-width:1001px) and (max-width:1100px){.menue{gap:14px}.sprache{gap:2px}}
+@media(max-width:350px){#daten table{font-size:.84rem;table-layout:fixed;width:100%}#daten :is(td,th){padding-left:5px;padding-right:5px;overflow-wrap:anywhere;hyphens:auto}.fam p,main p,main a{overflow-wrap:anywhere}}
+@media(max-width:350px){.werda{gap:9px}.werda p{min-width:0;overflow-wrap:anywhere}.werda a{font-size:.95em}.werda img{width:44px;height:auto}}
