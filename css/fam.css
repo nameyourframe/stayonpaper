@@ -68,7 +68,7 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 .dingzeile b{overflow-wrap:anywhere}
 .machleiste{margin:22px 0 10px}.machleiste .knopf{margin-top:8px}.machleiste .knopf[disabled]{opacity:.45}
 
-/* Chatgenerator: Fotos der Personen */
+/* ChatToClip: Fotos der Personen */
 .nebenein>*{min-width:0}@media (max-width:360px){.nebenein{grid-template-columns:1fr}}
 
 /* StayOnPaper: Sprachen, Umkreis */
@@ -115,7 +115,7 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
  .famstudio[data-teil=schau] .famform,.famstudio[data-teil=schau] .bestellteil,.famstudio[data-teil=bestellen] .famform,.famstudio[data-teil=bestellen] .famschau,.famstudio[data-teil=form] .bestellteil{display:none}.famstudio[data-teil=bestellen] .bestellteil{display:block}.famschau{height:calc(100dvh - var(--kopf) - 62px - 78px - env(safe-area-inset-bottom));margin-top:12px}.blaettern{grid-template-columns:56px minmax(0,1fr) 56px;padding:8px 14px}.blaettern [data-bestellen]{display:none}.blaettern span{min-height:2.9em;font-size:.98rem}.im-studio .sprache{display:none}.im-studio .fuss{padding-bottom:100px}}
 @media(max-width:360px){.schrittband{gap:3px}.schrittband button{height:32px;font-size:.92rem}}
 .nurrueck{display:none}.mitfotos .nurrueck{display:block;margin-bottom:14px}#eigenliste button{margin-top:2px}
-/* Chatgenerator: eckiges Fotofeld neben dem Namen, Vorschaubilder der Gestaltungen */
+/* ChatToClip: eckiges Fotofeld neben dem Namen, Vorschaubilder der Gestaltungen */
 .wer{display:grid;gap:10px;margin-top:12px}.werzeile{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}.mitfotos .werzeile{grid-template-columns:72px minmax(0,1fr) auto}.werzeile small{display:block;color:var(--grau);font-size:.86rem;margin-top:3px}.werzeile input{min-height:72px!important;font-size:1.1rem!important;font-weight:700}
 .fotoknopf{display:none;position:relative;width:72px;height:72px;padding:0;border:2px solid var(--tinte);background:var(--gelb);color:var(--tinte);font:700 1rem/1.1 Figtree,sans-serif;cursor:pointer}.mitfotos .fotoknopf{display:block}.fotoknopf canvas{width:100%;height:100%;display:block}.fotoknopf.mitbild::after{content:"×";position:absolute;right:-2px;top:-2px;width:26px;height:26px;background:var(--tinte);color:var(--gelb);font:700 20px/25px Figtree,sans-serif;text-align:center}
 .werweg{width:44px;height:72px;border:2px solid var(--tinte);background:#fff;font:700 24px/1 Figtree,sans-serif;cursor:pointer}#mehrwer{width:100%;margin-top:12px}
@@ -124,7 +124,7 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 #rueckschau .blaettern{grid-template-columns:minmax(6.4rem,max-content) minmax(0,1fr) minmax(6.4rem,max-content)}@media(min-width:1001px){#rueckschau .blaettern{grid-template-columns:minmax(7rem,max-content) minmax(0,16rem) minmax(7rem,max-content) max-content}}
 @media(max-width:1000px){.famform,.bestellteil{min-height:calc(100dvh - var(--kopf) - 60px)}}
 
-/* Chatgenerator: Bild für die Wand */
+/* ChatToClip: Bild für die Wand */
 .wandkarte{display:grid;grid-template-columns:minmax(120px,42%) minmax(0,1fr);gap:14px;align-items:start;border:2px solid var(--tinte);padding:12px;margin:0 0 14px;background:#fff}.wandkarte[hidden]{display:none}.hinweis+.wandkarte{margin-top:14px}.wandkarte canvas{display:block;width:100%;height:auto;border:2px solid var(--tinte)}.wandkarte canvas[hidden]{display:none}.wandkarte.fehlt{grid-template-columns:1fr}.wandkarte h3{margin:0;font:400 1.08rem/1.2 Dela,sans-serif}.wandpreis{margin:4px 0 10px;font-weight:700}.wandkarte .knopf{margin:0 0 8px;padding-inline:10px}.wandkarte .meldung{margin:0;font-size:.94rem}.wandkarte .meldung:empty{display:none}
 .wandweg{list-style:none;counter-reset:w;margin:0 0 12px;padding:0;display:grid;gap:8px}.wandweg li{counter-increment:w;display:flex;gap:10px;align-items:center;font-weight:700}.wandweg li::before{content:counter(w);flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--tinte);color:var(--gelb);font:400 1rem/1 Dela}
 .filmwand{position:absolute;left:50%;bottom:3.4%;transform:translateX(-50%);z-index:4;white-space:nowrap;border:2px solid var(--tinte)!important;min-height:44px;font-size:1rem}.filmwand[hidden]{display:none}@media(max-width:420px){.wandkarte{grid-template-columns:1fr}.wandkarte canvas{max-width:260px;margin:0 auto}}
@@ -151,3 +151,6 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 @media(min-width:1001px) and (max-width:1100px){.menue{gap:14px}.sprache{gap:2px}}
 @media(max-width:350px){#daten table{font-size:.84rem;table-layout:fixed;width:100%}#daten :is(td,th){padding-left:5px;padding-right:5px;overflow-wrap:anywhere;hyphens:auto}.fam p,main p,main a{overflow-wrap:anywhere}}
 @media(max-width:350px){.werda{gap:9px}.werda p{min-width:0;overflow-wrap:anywhere}.werda a{font-size:.95em}.werda img{width:44px;height:auto}}
+
+/* Preise stehen direkt unter dem Kopfbild */
+section.preisvorn{padding:clamp(22px,3vw,44px) clamp(16px,4vw,48px) clamp(20px,3vw,40px)}.preisvorn .preise{margin-top:0}
