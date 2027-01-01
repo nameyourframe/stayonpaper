@@ -154,3 +154,16 @@ section.dreischritt{padding-bottom:clamp(30px,4vw,60px)}.preise td{width:1%}
 
 /* Preise stehen direkt unter dem Kopfbild */
 section.preisvorn{padding:clamp(22px,3vw,44px) clamp(16px,4vw,48px) clamp(20px,3vw,40px)}.preisvorn .preise{margin-top:0}
+/* Bewegung im Studio: Der neue Schritt schiebt sich in Leserichtung ins Bild, beim Zurückgehen von der anderen Seite. Nichts verschiebt sich dabei im Layout. */
+.schrittband button{box-shadow:0 0 0 var(--tinte)}.schrittband [aria-current]{box-shadow:0 4px 0 var(--tinte)}
+@media screen and (prefers-reduced-motion:no-preference){
+.famstudio section[data-schritt]:not([hidden]){animation:schrittvor .3s cubic-bezier(.2,.7,.2,1)}
+.famstudio[data-richtung=zurueck] section[data-schritt]:not([hidden]){animation-name:schrittzurueck}
+@keyframes schrittvor{from{clip-path:inset(0 100% 0 0);opacity:.35}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes schrittzurueck{from{clip-path:inset(0 0 0 100%);opacity:.35}to{clip-path:inset(0 0 0 0);opacity:1}}
+.schrittband button{transition:background-color .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease}
+@supports (animation-timeline:view()){.zeigspur a{animation:rueckt linear both;animation-timeline:view(inline);animation-range:entry 0% entry 90%}}
+@keyframes rueckt{from{opacity:.45;scale:.94}to{opacity:1;scale:1}}
+.famdialog[open]{animation:dialogauf .2s ease}.famdialog[open]::backdrop{animation:dialogauf .2s ease}
+@keyframes dialogauf{from{opacity:0}to{opacity:1}}
+}
